@@ -1,0 +1,9 @@
+{
+  "name": "attendance-assistant-mp",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "devDependencies": {
+    "sass": "^1.77.0"
+  }
+}

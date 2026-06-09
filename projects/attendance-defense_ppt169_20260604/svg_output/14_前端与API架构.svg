@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <g id="bg"><rect width="1280" height="720" fill="#FFFFFF"/></g>
+  <g id="header">
+    <rect x="0" y="0" width="1280" height="4" fill="#1e40af"/>
+    <text x="60" y="55" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="36" font-weight="bold" fill="#1E293B">前端与 API 架构</text>
+    <text x="60" y="82" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="15" fill="#64748B">React 模块划分 · 约 80 端点 · 10 业务域 · 统一 apiClient.ts</text>
+  </g>
+  <!-- Top: React Frontend Modules SVG -->
+  <g id="diagram-top">
+    <rect x="30" y="100" width="1220" height="225" rx="10" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+    <image href="../images/02-react-frontend-modules.svg" x="50" y="108" width="1180" height="210" preserveAspectRatio="xMidYMid meet"/>
+  </g>
+  <!-- Bottom: Monolith API Domains SVG -->
+  <g id="diagram-bottom">
+    <rect x="30" y="340" width="1220" height="225" rx="10" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+    <image href="../images/03-monolith-api-domains.svg" x="50" y="348" width="1180" height="210" preserveAspectRatio="xMidYMid meet"/>
+  </g>
+  <!-- Key points at bottom -->
+  <g id="key-points">
+    <rect x="30" y="580" width="1220" height="40" rx="8" fill="#EEF2FF"/>
+    <text x="640" y="606" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="15" fill="#1e40af">
+      10 业务域：认证 · 员工/部门 · 考勤 · 看板 · 申请 · 审批 · 薪资 · 消息/公告 · 报表 · 健康检查  |  统一入口 apiClient.ts → JWT Bearer · 401/403 自动处理
+    </text>
+  </g>
+  <g id="footer">
+    <text x="1220" y="705" text-anchor="end" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="11" fill="#94A3B8">企业考勤管理系统 · 前端与API架构</text>
+  </g>
+</svg>

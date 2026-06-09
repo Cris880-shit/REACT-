@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <defs>
+    <filter id="cardShadow" x="-15%" y="-15%" width="130%" height="130%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="5" />
+      <feOffset dx="0" dy="3" result="offsetblur" />
+      <feFlood flood-color="#0F172A" flood-opacity="0.06" result="shadowColor" />
+      <feComposite in="shadowColor" in2="offsetblur" operator="in" result="shadow" />
+      <feMerge><feMergeNode in="shadow" /><feMergeNode in="SourceGraphic" /></feMerge>
+    </filter>
+  </defs>
+  <g id="bg"><rect width="1280" height="720" fill="#F8FAFC" /></g>
+  <g id="header">
+    <rect x="0" y="0" width="1280" height="4" fill="#1e40af" />
+    <text x="60" y="55" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="36" font-weight="bold" fill="#1E293B">管理端 · 审批中心</text>
+    <text x="60" y="82" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="15" fill="#64748B">五类待办统一聚合 · 幂等机制 · 事务回写 · 消息通知</text>
+  </g>
+  
+  <g id="flow-section">
+    <path fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" filter="url(#cardShadow)" d="M59,105 H1221 A14,14 0 0 1 1235,119 V231 A14,14 0 0 1 1221,245 H59 A14,14 0 0 1 45,231 V119 A14,14 0 0 1 59,105 Z" />
+    <text x="70" y="135" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="18" font-weight="bold" fill="#1E293B">审批流程</text>
+    
+    <g transform="translate(70, 160)">
+      <path fill="#1e40af" d="M25,0 H125 A25,25 0 0 1 150,25 V25 A25,25 0 0 1 125,50 H25 A25,25 0 0 1 0,25 V25 A25,25 0 0 1 25,0 Z" />
+      <text x="75" y="30" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="16" font-weight="bold" fill="#FFFFFF">员工提交申请</text>
+      <text x="180" y="30" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="22" fill="#64748B">→</text>
+      <path fill="#3b82f6" d="M235,0 H355 A25,25 0 0 1 380,25 V25 A25,25 0 0 1 355,50 H235 A25,25 0 0 1 210,25 V25 A25,25 0 0 1 235,0 Z" />
+      <text x="295" y="30" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="16" font-weight="bold" fill="#FFFFFF">管理员审批</text>
+      <text x="410" y="30" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="22" fill="#64748B">→</text>
+      <path fill="#0d9488" d="M465,0 H595 A25,25 0 0 1 620,25 V25 A25,25 0 0 1 595,50 H465 A25,25 0 0 1 440,25 V25 A25,25 0 0 1 465,0 Z" />
+      <text x="530" y="30" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="16" font-weight="bold" fill="#FFFFFF">回写考勤记录</text>
+      <text x="650" y="30" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="22" fill="#64748B">→</text>
+      <path fill="#F59E0B" d="M705,0 H835 A25,25 0 0 1 860,25 V25 A25,25 0 0 1 835,50 H705 A25,25 0 0 1 680,25 V25 A25,25 0 0 1 705,0 Z" />
+      <text x="770" y="30" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="16" font-weight="bold" fill="#FFFFFF">推送通知消息</text>
+    </g>
+  </g>
+  
+  <g id="approval-cards">
+    <text x="60" y="290" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="bold" fill="#1E293B">五类待办 — 统一入口 GET /api/admin/approvals/pending</text>
+    
+    <g id="card-leave" filter="url(#cardShadow)">
+      <path fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" d="M57,315 H258 A12,12 0 0 1 270,327 V453 A12,12 0 0 1 258,465 H57 A12,12 0 0 1 45,453 V327 A12,12 0 0 1 57,315 Z" />
+      <path fill="#1e40af" d="M48,315 H267 A3,3 0 0 1 270,318 V318 A3,3 0 0 1 267,321 H48 A3,3 0 0 1 45,318 V318 A3,3 0 0 1 48,315 Z" />
+      
+  <g transform="translate(65.0, 335.0) scale(1.5)" fill="#1e40af">
+    <path d="M6 0H3V2H1V5H15V2H13V0H10V2H6V0Z" />
+    <path d="M15 7H1V15H15V7Z" />
+  </g>
+      <text x="100" y="353" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="17" font-weight="bold" fill="#1E293B">请假审批</text>
+      <text x="65" y="385" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="14" fill="#64748B">leave_requests</text>
+      <text x="65" y="410" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="14" fill="#64748B">支持续假 / 年假</text>
+    </g>
+    
+    <g id="card-correction" filter="url(#cardShadow)">
+      <path fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" d="M302,315 H503 A12,12 0 0 1 515,327 V453 A12,12 0 0 1 503,465 H302 A12,12 0 0 1 290,453 V327 A12,12 0 0 1 302,315 Z" />
+      <path fill="#3b82f6" d="M293,315 H512 A3,3 0 0 1 515,318 V318 A3,3 0 0 1 512,321 H293 A3,3 0 0 1 290,318 V318 A3,3 0 0 1 293,315 Z" />
+      
+  <g transform="translate(310.0, 335.0) scale(1.5)" fill="#3b82f6">
+    <path d="M15.4141 4.91424L5.99991 14.3285L0.585693 8.91424L3.41412 6.08582L5.99991 8.6716L12.5857 2.08582L15.4141 4.91424Z" />
+  </g>
+      <text x="345" y="353" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="17" font-weight="bold" fill="#1E293B">补卡审批</text>
+      <text x="310" y="385" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="14" fill="#64748B">correction_requests</text>
+      <text x="310" y="410" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="14" fill="#64748B">回写 attendance 表</text>
+    </g>
+    
+    <g id="card-appeal" filter="url(#cardShadow)">
+      <path fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" d="M547,315 H748 A12,12 0 0 1 760,327 V453 A12,12 0 0 1 748,465 H547 A12,12 0 0 1 535,453 V327 A12,12 0 0 1 547,315 Z" />
+      <path fill="#F59E0B" d="M538,315 H757 A3,3 0 0 1 760,318 V318 A3,3 0 0 1 757,321 H538 A3,3 0 0 1 535,318 V318 A3,3 0 0 1 538,315 Z" />
+      
+  <g transform="translate(555.0, 335.0) scale(1.5)" fill="#F59E0B">
+    <path d="M3 5C3 2.23858 5.23858 0 8 0C10.7614 0 13 2.23858 13 5V8L15 10V12H1V10L3 8V5Z" />
+    <path d="M7.99999 16C6.69378 16 5.58254 15.1652 5.1707 14H10.8293C10.4175 15.1652 9.30621 16 7.99999 16Z" />
+  </g>
+      <text x="590" y="353" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="17" font-weight="bold" fill="#1E293B">考勤申诉</text>
+      <text x="555" y="385" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="14" fill="#64748B">attendance_appeals</text>
+      <text x="555" y="410" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="14" fill="#64748B">仅异常状态可申诉</text>
+    </g>
+    
+    <g id="card-early" filter="url(#cardShadow)">
+      <path fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" d="M792,315 H993 A12,12 0 0 1 1005,327 V453 A12,12 0 0 1 993,465 H792 A12,12 0 0 1 780,453 V327 A12,12 0 0 1 792,315 Z" />
+      <path fill="#8B5CF6" d="M783,315 H1002 A3,3 0 0 1 1005,318 V318 A3,3 0 0 1 1002,321 H783 A3,3 0 0 1 780,318 V318 A3,3 0 0 1 783,315 Z" />
+      
+  <g transform="translate(800.0, 335.0) scale(1.5)" fill="#8B5CF6">
+    <path fill-rule="evenodd" clip-rule="evenodd" d="M8 16C12.4183 16 16 12.4183 16 8C16 3.58172 12.4183 0 8 0C3.58172 0 0 3.58172 0 8C0 12.4183 3.58172 16 8 16ZM7 3V8.41421L10.2929 11.7071L11.7071 10.2929L9 7.58579V3H7Z" />
+  </g>
+      <text x="835" y="353" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="17" font-weight="bold" fill="#1E293B">早退审批</text>
+      <text x="800" y="385" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="14" fill="#64748B">early_leave_requests</text>
+      <text x="800" y="410" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="14" fill="#64748B">approve/reject</text>
+    </g>
+    
+    <g id="card-overtime" filter="url(#cardShadow)">
+      <path fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" d="M1037,315 H1223 A12,12 0 0 1 1235,327 V453 A12,12 0 0 1 1223,465 H1037 A12,12 0 0 1 1025,453 V327 A12,12 0 0 1 1037,315 Z" />
+      <path fill="#0d9488" d="M1028,315 H1232 A3,3 0 0 1 1235,318 V318 A3,3 0 0 1 1232,321 H1028 A3,3 0 0 1 1025,318 V318 A3,3 0 0 1 1028,315 Z" />
+      
+  <g transform="translate(1045.0, 335.0) scale(1.5)" fill="#0d9488">
+    <path d="M9.00001 0H7.00001L5.51292 4.57681L0.700554 4.57682L0.0825195 6.47893L3.97581 9.30756L2.48873 13.8843L4.10677 15.0599L8.00002 12.2313L11.8933 15.0599L13.5113 13.8843L12.0242 9.30754L15.9175 6.47892L15.2994 4.57681L10.4871 4.57681L9.00001 0Z" />
+  </g>
+      <text x="1080" y="353" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="17" font-weight="bold" fill="#1E293B">加班审批</text>
+      <text x="1045" y="385" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="14" fill="#64748B">overtime_requests</text>
+      <text x="1045" y="410" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="14" fill="#64748B">flex / cash 模式</text>
+    </g>
+  </g>
+  
+  <g id="bottom-section">
+    <path fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" filter="url(#cardShadow)" d="M59,485 H1221 A14,14 0 0 1 1235,499 V661 A14,14 0 0 1 1221,675 H59 A14,14 0 0 1 45,661 V499 A14,14 0 0 1 59,485 Z" />
+    <text x="70" y="520" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="bold" fill="#1E293B">幂等机制与事务保障</text>
+    <g transform="translate(70, 545)">
+      <path fill="#EEF2FF" d="M6,0 H174 A6,6 0 0 1 180,6 V30 A6,6 0 0 1 174,36 H6 A6,6 0 0 1 0,30 V6 A6,6 0 0 1 6,0 Z" />
+      <text x="90" y="24" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="14" font-weight="bold" fill="#1e40af">仅 pending 可审批</text>
+      <text x="210" y="24" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="15" fill="#475569">非 pending 状态 → 返回"已被处理"</text>
+      <path fill="#F0FDFA" d="M6,50 H184 A6,6 0 0 1 190,56 V80 A6,6 0 0 1 184,86 H6 A6,6 0 0 1 0,80 V56 A6,6 0 0 1 6,50 Z" />
+      <text x="95" y="74" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="14" font-weight="bold" fill="#0d9488">UPDATE WHERE pending</text>
+      <text x="220" y="74" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="15" fill="#475569">changes === 0 同样拒绝，双重幂等保护</text>
+      <path fill="#FEF3C7" d="M6,100 H134 A6,6 0 0 1 140,106 V130 A6,6 0 0 1 134,136 H6 A6,6 0 0 1 0,130 V106 A6,6 0 0 1 6,100 Z" />
+      <text x="70" y="124" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="14" font-weight="bold" fill="#F59E0B">db.transaction()</text>
+      <text x="170" y="124" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="15" fill="#475569">审批更新 + 考勤回写 + 消息写入在同一事务中完成</text>
+    </g>
+  </g>
+  <g id="footer">
+    <text x="1220" y="705" text-anchor="end" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="11" fill="#94A3B8">企业考勤管理系统 · 审批中心</text>
+  </g>
+</svg>

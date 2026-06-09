@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <defs>
+    <filter id="cardShadow" x="-15%" y="-15%" width="130%" height="130%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="6" />
+      <feOffset dx="0" dy="4" result="offsetblur" />
+      <feFlood flood-color="#0F172A" flood-opacity="0.06" result="shadowColor" />
+      <feComposite in="shadowColor" in2="offsetblur" operator="in" result="shadow" />
+      <feMerge><feMergeNode in="shadow" /><feMergeNode in="SourceGraphic" /></feMerge>
+    </filter>
+  </defs>
+  <g id="bg"><rect width="1280" height="720" fill="#F8FAFC" /></g>
+  <g id="header">
+    <rect x="0" y="0" width="1280" height="4" fill="#1e40af" />
+    <text x="60" y="55" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="36" font-weight="bold" fill="#1E293B">管理端 · 仪表盘</text>
+    <text x="60" y="82" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="15" fill="#64748B">admin 登录首页 · 全局考勤概览</text>
+  </g>
+  
+  
+  <g id="kpi-1" filter="url(#cardShadow)">
+    <path fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" d="M74,110 H606 A14,14 0 0 1 620,124 V246 A14,14 0 0 1 606,260 H74 A14,14 0 0 1 60,246 V124 A14,14 0 0 1 74,110 Z" />
+    <path fill="#1e40af" d="M79,130 H79 A3,3 0 0 1 82,133 V187 A3,3 0 0 1 79,190 H79 A3,3 0 0 1 76,187 V133 A3,3 0 0 1 79,130 Z" />
+    
+  <g transform="translate(100.0, 145.0) scale(1.75)" fill="#1e40af">
+    <path d="M8 3.5C8 4.88071 6.88071 6 5.5 6C4.11929 6 3 4.88071 3 3.5C3 2.11929 4.11929 1 5.5 1C6.88071 1 8 2.11929 8 3.5Z" />
+    <path d="M3 8C1.34315 8 0 9.34315 0 11V15H8V8H3Z" />
+    <path d="M13 8H10V15H16V11C16 9.34315 14.6569 8 13 8Z" />
+    <path d="M12 6C13.1046 6 14 5.10457 14 4C14 2.89543 13.1046 2 12 2C10.8954 2 10 2.89543 10 4C10 5.10457 10.8954 6 12 6Z" />
+  </g>
+    <text x="140" y="165" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="16" fill="#64748B">员工总数</text>
+    <text x="100" y="235" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="48" font-weight="bold" fill="#0F172A">48</text>
+    <text x="200" y="235" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="18" fill="#64748B">人</text>
+  </g>
+  
+  <g id="kpi-2" filter="url(#cardShadow)">
+    <path fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" d="M674,110 H1206 A14,14 0 0 1 1220,124 V246 A14,14 0 0 1 1206,260 H674 A14,14 0 0 1 660,246 V124 A14,14 0 0 1 674,110 Z" />
+    <path fill="#10B981" d="M679,130 H679 A3,3 0 0 1 682,133 V187 A3,3 0 0 1 679,190 H679 A3,3 0 0 1 676,187 V133 A3,3 0 0 1 679,130 Z" />
+    
+  <g transform="translate(700.0, 145.0) scale(1.75)" fill="#10B981">
+    <path d="M7 0.0618896V9H15.9381C15.446 12.9463 12.0796 16 8 16C3.58172 16 0 12.4183 0 8C0 3.92038 3.05369 0.553988 7 0.0618896Z" />
+    <path d="M9 0.0618897V7H15.9381C15.4869 3.38128 12.6187 0.513137 9 0.0618897Z" />
+  </g>
+    <text x="740" y="165" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="16" fill="#64748B">今日到岗率</text>
+    <text x="700" y="235" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="48" font-weight="bold" fill="#0F172A">96.2</text>
+    <text x="810" y="235" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="18" fill="#64748B">%</text>
+    <text x="840" y="235" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="14" fill="#10B981">正常</text>
+  </g>
+  
+  <g id="kpi-3" filter="url(#cardShadow)">
+    <path fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" d="M74,285 H606 A14,14 0 0 1 620,299 V421 A14,14 0 0 1 606,435 H74 A14,14 0 0 1 60,421 V299 A14,14 0 0 1 74,285 Z" />
+    <path fill="#3b82f6" d="M79,305 H79 A3,3 0 0 1 82,308 V362 A3,3 0 0 1 79,365 H79 A3,3 0 0 1 76,362 V308 A3,3 0 0 1 79,305 Z" />
+    
+  <g transform="translate(100.0, 320.0) scale(1.75)" fill="#3b82f6">
+    <path fill-rule="evenodd" clip-rule="evenodd" d="M14 0H2V16H6V12H10V16H14V0ZM5 3H7V5H5V3ZM7 7H5V9H7V7ZM9 3H11V5H9V3ZM11 7H9V9H11V7Z" />
+  </g>
+    <text x="140" y="340" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="16" fill="#64748B">部门数量</text>
+    <text x="100" y="410" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="48" font-weight="bold" fill="#0F172A">8</text>
+    <text x="160" y="410" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="18" fill="#64748B">个</text>
+  </g>
+  
+  <g id="kpi-4" filter="url(#cardShadow)">
+    <path fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" d="M674,285 H1206 A14,14 0 0 1 1220,299 V421 A14,14 0 0 1 1206,435 H674 A14,14 0 0 1 660,421 V299 A14,14 0 0 1 674,285 Z" />
+    <path fill="#F59E0B" d="M679,305 H679 A3,3 0 0 1 682,308 V362 A3,3 0 0 1 679,365 H679 A3,3 0 0 1 676,362 V308 A3,3 0 0 1 679,305 Z" />
+    
+  <g transform="translate(700.0, 320.0) scale(1.75)" fill="#F59E0B">
+    <path d="M3.95706 1.45712L1.45706 3.95712L0.0428467 2.54291L2.54285 0.0429077L3.95706 1.45712Z" />
+    <path fill-rule="evenodd" clip-rule="evenodd" d="M14.4999 8.50003C14.4999 9.80523 14.1152 11.0206 13.453 12.0389L15.707 14.2929L14.2928 15.7071L12.1163 13.5307C10.9954 14.449 9.56199 15 7.99986 15C6.43776 15 5.00436 14.449 3.88344 13.5307L1.70701 15.7071L0.2928 14.2929L2.54678 12.0389C1.88457 11.0206 1.49986 9.80525 1.49986 8.50003C1.49986 4.91018 4.41001 2.00003 7.99986 2.00003C11.5897 2.00003 14.4999 4.91018 14.4999 8.50003ZM6.99995 5V9.41421L9.29285 11.7071L10.7071 10.2929L8.99995 8.58579V5H6.99995Z" />
+    <path d="M14.5428 3.95714L12.0428 1.45714L13.457 0.0429222L15.957 2.54292L14.5428 3.95714Z" />
+  </g>
+    <text x="740" y="340" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="16" fill="#64748B">异常预警</text>
+    <text x="700" y="410" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="48" font-weight="bold" fill="#0F172A">3</text>
+    <text x="760" y="410" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="18" fill="#64748B">人</text>
+    <text x="790" y="410" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="14" fill="#EF4444">需催办</text>
+  </g>
+  
+  <g id="right-section">
+    <path fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" filter="url(#cardShadow)" d="M74,460 H606 A14,14 0 0 1 620,474 V646 A14,14 0 0 1 606,660 H74 A14,14 0 0 1 60,646 V474 A14,14 0 0 1 74,460 Z" />
+    <text x="85" y="495" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="bold" fill="#1E293B">考勤状态分布</text>
+    <g transform="translate(85, 520)">
+      <path fill="#10B981" d="M2,0 H10 A2,2 0 0 1 12,2 V10 A2,2 0 0 1 10,12 H2 A2,2 0 0 1 0,10 V2 A2,2 0 0 1 2,0 Z" />
+      <text x="20" y="12" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="15" fill="#475569">正常 38人</text>
+      <path fill="#F59E0B" d="M162,0 H170 A2,2 0 0 1 172,2 V10 A2,2 0 0 1 170,12 H162 A2,2 0 0 1 160,10 V2 A2,2 0 0 1 162,0 Z" />
+      <text x="180" y="12" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="15" fill="#475569">迟到 2人</text>
+      <path fill="#EF4444" d="M322,0 H330 A2,2 0 0 1 332,2 V10 A2,2 0 0 1 330,12 H322 A2,2 0 0 1 320,10 V2 A2,2 0 0 1 322,0 Z" />
+      <text x="340" y="12" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="15" fill="#475569">缺勤 1人</text>
+      <path fill="#3b82f6" d="M2,30 H10 A2,2 0 0 1 12,32 V40 A2,2 0 0 1 10,42 H2 A2,2 0 0 1 0,40 V32 A2,2 0 0 1 2,30 Z" />
+      <text x="20" y="42" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="15" fill="#475569">请假 5人</text>
+      <path fill="#8B5CF6" d="M162,30 H170 A2,2 0 0 1 172,32 V40 A2,2 0 0 1 170,42 H162 A2,2 0 0 1 160,40 V32 A2,2 0 0 1 162,30 Z" />
+      <text x="180" y="42" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="15" fill="#475569">早退 0人</text>
+      <path fill="#94A3B8" d="M2,60 H10 A2,2 0 0 1 12,62 V70 A2,2 0 0 1 10,72 H2 A2,2 0 0 1 0,70 V62 A2,2 0 0 1 2,60 Z" />
+      <text x="20" y="72" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="15" fill="#475569">免打卡 (休假/产假) 2人</text>
+    </g>
+  </g>
+  <g id="right-features">
+    <path fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" filter="url(#cardShadow)" d="M674,460 H1206 A14,14 0 0 1 1220,474 V646 A14,14 0 0 1 1206,660 H674 A14,14 0 0 1 660,646 V474 A14,14 0 0 1 674,460 Z" />
+    <text x="685" y="495" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="bold" fill="#1E293B">核心操作</text>
+    <g transform="translate(685, 520)">
+      <text x="0" y="24" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="16" fill="#1E293B">• 异常预警列表：展示当日异常考勤记录</text>
+      <text x="0" y="54" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="16" fill="#1E293B">• 一键催办：向异常员工发送提醒通知</text>
+      <text x="0" y="84" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="16" fill="#1E293B">• 部门人数占比：各系人数分布可视化</text>
+      <text x="0" y="114" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="16" fill="#1E293B">• 实时联动：跳转考勤管理+审批中心</text>
+    </g>
+  </g>
+  <g id="footer">
+    <text x="1220" y="705" text-anchor="end" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="11" fill="#94A3B8">企业考勤管理系统 · 仪表盘</text>
+  </g>
+</svg>

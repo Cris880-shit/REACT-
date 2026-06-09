@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <defs>
+    <filter id="cardShadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="4" />
+      <feOffset dx="0" dy="2" result="offsetblur" />
+      <feFlood flood-color="#0F172A" flood-opacity="0.05" result="shadowColor" />
+      <feComposite in="shadowColor" in2="offsetblur" operator="in" result="shadow" />
+      <feMerge><feMergeNode in="shadow" /><feMergeNode in="SourceGraphic" /></feMerge>
+    </filter>
+  </defs>
+  <g id="bg"><rect width="1280" height="720" fill="#F8FAFC" /></g>
+  <g id="header">
+    <rect x="0" y="0" width="1280" height="4" fill="#1e40af" />
+    <text x="60" y="55" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="36" font-weight="bold" fill="#1E293B">管理端 · 组织与行政</text>
+    <text x="60" y="82" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="15" fill="#64748B">员工/部门管理 · 排班历法 · 公告 · 月度导出 · 系统设置</text>
+  </g>
+  
+  <g id="icon-grid">
+    
+    <g id="card-employee" filter="url(#cardShadow)">
+      <path fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" d="M57,110 H315 A12,12 0 0 1 327,122 V273 A12,12 0 0 1 315,285 H57 A12,12 0 0 1 45,273 V122 A12,12 0 0 1 57,110 Z" />
+      
+  <g transform="translate(70.0, 130.0) scale(2.0)" fill="#1e40af">
+    <path d="M8 3.5C8 4.88071 6.88071 6 5.5 6C4.11929 6 3 4.88071 3 3.5C3 2.11929 4.11929 1 5.5 1C6.88071 1 8 2.11929 8 3.5Z" />
+    <path d="M3 8C1.34315 8 0 9.34315 0 11V15H8V8H3Z" />
+    <path d="M13 8H10V15H16V11C16 9.34315 14.6569 8 13 8Z" />
+    <path d="M12 6C13.1046 6 14 5.10457 14 4C14 2.89543 13.1046 2 12 2C10.8954 2 10 2.89543 10 4C10 5.10457 10.8954 6 12 6Z" />
+  </g>
+      <text x="70" y="185" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="18" font-weight="bold" fill="#1E293B">员工管理</text>
+      <text x="70" y="212" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="14" fill="#64748B">CRUD · 搜索 · 头像上传</text>
+      <text x="70" y="235" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="13" fill="#94A3B8">multer → uploads/avatars/</text>
+    </g>
+    <g id="card-dept" filter="url(#cardShadow)">
+      <path fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" d="M359,110 H617 A12,12 0 0 1 629,122 V273 A12,12 0 0 1 617,285 H359 A12,12 0 0 1 347,273 V122 A12,12 0 0 1 359,110 Z" />
+      
+  <g transform="translate(372.0, 130.0) scale(2.0)" fill="#3b82f6">
+    <path fill-rule="evenodd" clip-rule="evenodd" d="M14 0H2V16H6V12H10V16H14V0ZM5 3H7V5H5V3ZM7 7H5V9H7V7ZM9 3H11V5H9V3ZM11 7H9V9H11V7Z" />
+  </g>
+      <text x="372" y="185" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="18" font-weight="bold" fill="#1E293B">部门管理</text>
+      <text x="372" y="212" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="14" fill="#64748B">部门 CRUD · 所属员工</text>
+    </g>
+    <g id="card-shift" filter="url(#cardShadow)">
+      <path fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" d="M661,110 H919 A12,12 0 0 1 931,122 V273 A12,12 0 0 1 919,285 H661 A12,12 0 0 1 649,273 V122 A12,12 0 0 1 661,110 Z" />
+      
+  <g transform="translate(674.0, 130.0) scale(2.0)" fill="#0d9488">
+    <path d="M6 0H3V2H1V5H15V2H13V0H10V2H6V0Z" />
+    <path d="M15 7H1V15H15V7Z" />
+  </g>
+      <text x="674" y="185" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="18" font-weight="bold" fill="#1E293B">排班设置</text>
+      <text x="674" y="212" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="14" fill="#64748B">班次 · 宽限分钟 · 节假日</text>
+      <text x="674" y="235" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="13" fill="#94A3B8">employee_shifts 分配</text>
+    </g>
+    <g id="card-calendar" filter="url(#cardShadow)">
+      <path fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" d="M963,110 H1221 A12,12 0 0 1 1233,122 V273 A12,12 0 0 1 1221,285 H963 A12,12 0 0 1 951,273 V122 A12,12 0 0 1 963,110 Z" />
+      
+  <g transform="translate(976.0, 130.0) scale(2.0)" fill="#8B5CF6">
+    <path d="M1.51967 3.30803C0.748393 4.37143 0.232465 5.63209 0.0618896 7L15.9381 7C15.7675 5.63208 15.2516 4.37142 14.4803 3.30801C14.4387 3.3313 14.3965 3.3546 14.3538 3.3779C12.8684 4.1881 10.7045 5 7.99997 5C5.29547 5 3.13149 4.1881 1.64611 3.3779C1.60342 3.35461 1.56127 3.33131 1.51967 3.30803Z" />
+    <path d="M13.0562 1.80011C11.8114 2.42548 10.0975 3 7.99997 3C5.90247 3 4.18861 2.42549 2.94376 1.80013C4.32185 0.674887 6.08211 0 8 0C9.91787 0 11.6781 0.674881 13.0562 1.80011Z" />
+    <path d="M0.0618896 9C0.232466 10.3679 0.748398 11.6286 1.51968 12.692C1.56128 12.6687 1.60344 12.6454 1.64614 12.6221C3.13152 11.8119 5.2955 11 8 11C10.7045 11 12.8685 11.8119 14.3538 12.6221C14.3966 12.6454 14.4387 12.6687 14.4803 12.692C15.2516 11.6286 15.7675 10.3679 15.9381 9L0.0618896 9Z" />
+    <path d="M8 16C6.08212 16 4.32186 15.3251 2.94377 14.1999C4.18862 13.5745 5.90249 13 8 13C10.0975 13 11.8114 13.5745 13.0562 14.1999C11.6781 15.3251 9.91788 16 8 16Z" />
+  </g>
+      <text x="976" y="185" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="18" font-weight="bold" fill="#1E293B">历法同步</text>
+      <text x="976" y="212" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="14" fill="#64748B">timor.tech API</text>
+      <text x="976" y="235" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="13" fill="#94A3B8">→ holiday_calendars 表</text>
+    </g>
+    
+    <g id="card-notice" filter="url(#cardShadow)">
+      <path fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" d="M57,310 H315 A12,12 0 0 1 327,322 V473 A12,12 0 0 1 315,485 H57 A12,12 0 0 1 45,473 V322 A12,12 0 0 1 57,310 Z" />
+      
+  <g transform="translate(70.0, 330.0) scale(2.0)" fill="#F59E0B">
+    <path d="M3 5C3 2.23858 5.23858 0 8 0C10.7614 0 13 2.23858 13 5V8L15 10V12H1V10L3 8V5Z" />
+    <path d="M7.99999 16C6.69378 16 5.58254 15.1652 5.1707 14H10.8293C10.4175 15.1652 9.30621 16 7.99999 16Z" />
+  </g>
+      <text x="70" y="385" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="18" font-weight="bold" fill="#1E293B">公告中心</text>
+      <text x="70" y="412" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="14" fill="#64748B">发布公告 · 已读统计</text>
+      <text x="70" y="435" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="13" fill="#94A3B8">notices + notice_reads</text>
+    </g>
+    <g id="card-export" filter="url(#cardShadow)">
+      <path fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" d="M359,310 H617 A12,12 0 0 1 629,322 V473 A12,12 0 0 1 617,485 H359 A12,12 0 0 1 347,473 V322 A12,12 0 0 1 359,310 Z" />
+      
+  <g transform="translate(372.0, 330.0) scale(2.0)" fill="#10B981">
+    <path d="M7 0H2V16H14V7H7V0Z" />
+    <path d="M9 0V5H14L9 0Z" />
+  </g>
+      <text x="372" y="385" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="18" font-weight="bold" fill="#1E293B">月度导出</text>
+      <text x="372" y="412" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="14" fill="#64748B">ExcelJS 生成 .xlsx</text>
+      <text x="372" y="435" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="13" fill="#94A3B8">含扣款 · 满勤 · 请假列</text>
+    </g>
+    <g id="card-settings" filter="url(#cardShadow)">
+      <path fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" d="M661,310 H919 A12,12 0 0 1 931,322 V473 A12,12 0 0 1 919,485 H661 A12,12 0 0 1 649,473 V322 A12,12 0 0 1 661,310 Z" />
+      
+  <g transform="translate(674.0, 330.0) scale(2.0)" fill="#64748B">
+    <path fill-rule="evenodd" clip-rule="evenodd" d="M6.50001 0H9.50001L10.0939 2.37548C10.7276 2.6115 11.3107 2.95155 11.8223 3.37488L14.1782 2.70096L15.6782 5.29904L13.9173 7.00166C13.9717 7.32634 14 7.65987 14 8C14 8.34013 13.9717 8.67366 13.9173 8.99834L15.6782 10.701L14.1782 13.299L11.8223 12.6251C11.3107 13.0484 10.7276 13.3885 10.0939 13.6245L9.50001 16H6.50001L5.90614 13.6245C5.27242 13.3885 4.68934 13.0484 4.17768 12.6251L1.82181 13.299L0.321808 10.701L2.08269 8.99834C2.02831 8.67366 2.00001 8.34013 2.00001 8C2.00001 7.65987 2.02831 7.32634 2.08269 7.00166L0.321808 5.29904L1.82181 2.70096L4.17768 3.37488C4.68934 2.95155 5.27241 2.6115 5.90614 2.37548L6.50001 0ZM8.00001 10C9.10458 10 10 9.10457 10 8C10 6.89543 9.10458 6 8.00001 6C6.89544 6 6.00001 6.89543 6.00001 8C6.00001 9.10457 6.89544 10 8.00001 10Z" />
+  </g>
+      <text x="674" y="385" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="18" font-weight="bold" fill="#1E293B">系统设置</text>
+      <text x="674" y="412" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="14" fill="#64748B">全局上下班时间</text>
+      <text x="674" y="435" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="13" fill="#94A3B8">system_settings 表</text>
+    </g>
+    <g id="card-audit" filter="url(#cardShadow)">
+      <path fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" d="M963,310 H1221 A12,12 0 0 1 1233,322 V473 A12,12 0 0 1 1221,485 H963 A12,12 0 0 1 951,473 V322 A12,12 0 0 1 963,310 Z" />
+      
+  <g transform="translate(976.0, 330.0) scale(2.0)" fill="#1e40af">
+    <path fill-rule="evenodd" clip-rule="evenodd" d="M8 16L4.35009 13.3929C2.24773 11.8912 1 9.46667 1 6.88306V3L8 0L15 3V6.88306C15 9.46667 13.7523 11.8912 11.6499 13.3929L8 16ZM12.2071 5.70711L10.7929 4.29289L7 8.08579L5.20711 6.29289L3.79289 7.70711L7 10.9142L12.2071 5.70711Z" />
+  </g>
+      <text x="976" y="385" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="18" font-weight="bold" fill="#1E293B">审计追踪</text>
+      <text x="976" y="412" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="14" fill="#64748B">audit_logs 操作记录</text>
+      <text x="976" y="435" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="13" fill="#94A3B8">operator · action · details</text>
+    </g>
+  </g>
+  
+  <g id="bottom-note">
+    <path fill="#EEF2FF" d="M55,510 H1225 A10,10 0 0 1 1235,520 V550 A10,10 0 0 1 1225,560 H55 A10,10 0 0 1 45,550 V520 A10,10 0 0 1 55,510 Z" />
+    <text x="640" y="542" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="15" fill="#1e40af">所有组织行政操作均记录在 audit_logs 表中，支持操作追溯</text>
+  </g>
+  <g id="footer">
+    <text x="1220" y="705" text-anchor="end" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="11" fill="#94A3B8">企业考勤管理系统 · 组织行政</text>
+  </g>
+</svg>

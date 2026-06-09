@@ -1,0 +1,90 @@
+services:
+  redis:
+    image: redis:7-alpine
+    container_name: attendance-redis
+    ports:
+      - "6379:6379"
+    networks:
+      - attendance-net
+
+  nacos:
+    image: nacos/nacos-server:v2.3.2
+    container_name: attendance-nacos
+    environment:
+      MODE: standalone
+      NACOS_AUTH_ENABLE: "false"
+      JVM_XMS: 256m
+      JVM_XMX: 256m
+    ports:
+      - "8848:8848"
+      - "9848:9848"
+    networks:
+      - attendance-net
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://127.0.0.1:8848/nacos/"]
+      interval: 10s
+      timeout: 5s
+      retries: 12
+
+  user-service:
+    build:
+      context: ./microservices
+      dockerfile: user-service/Dockerfile
+    container_name: user-service
+    depends_on:
+      nacos:
+        condition: service_healthy
+      redis:
+        condition: service_started
+    environment:
+      NACOS_SERVER_ADDR: nacos:8848
+      REDIS_HOST: redis
+      REDIS_PORT: 6379
+    ports:
+      - "8081:8081"
+    networks:
+      - attendance-net
+
+  attendance-service:
+    build:
+      context: ./microservices
+      dockerfile: attendance-service/Dockerfile
+    container_name: attendance-service
+    depends_on:
+      nacos:
+        condition: service_healthy
+      redis:
+        condition: service_started
+      salary-service:
+        condition: service_started
+    environment:
+      NACOS_SERVER_ADDR: nacos:8848
+      REDIS_HOST: redis
+      REDIS_PORT: 6379
+    ports:
+      - "8082:8082"
+    networks:
+      - attendance-net
+
+  salary-service:
+    build:
+      context: ./microservices
+      dockerfile: salary-service/Dockerfile
+    container_name: salary-service
+    depends_on:
+      nacos:
+        condition: service_healthy
+      redis:
+        condition: service_started
+    environment:
+      NACOS_SERVER_ADDR: nacos:8848
+      REDIS_HOST: redis
+      REDIS_PORT: 6379
+    ports:
+      - "8083:8083"
+    networks:
+      - attendance-net
+
+networks:
+  attendance-net:
+    driver: bridge

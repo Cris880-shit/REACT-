@@ -1,0 +1,189 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 900" width="1920" height="900">
+<defs>
+<filter id="s" x="-5%" y="-5%" width="115%" height="115%"><feDropShadow dx="1" dy="2" stdDeviation="3" flood-color="#00000020"/></filter>
+</defs>
+<rect width="1920" height="900" fill="#f8fafc"/>
+<text x="960" y="35" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="22" font-weight="bold" fill="#1e293b">企业考勤管理系统 - 数据库 ER 图</text>
+<rect x="760" y="60" width="400" height="146" rx="6" fill="#ffffff" stroke="#2563eb" stroke-width="1.5" filter="url(#s)"/>
+<rect x="760" y="60" width="400" height="24" rx="6" fill="#2563eb"/>
+<rect x="760" y="78" width="400" height="6" fill="#2563eb"/>
+<text x="960" y="76" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="11" fill="#ffffff" font-weight="bold">employees</text>
+<text x="768" y="102" font-family="Consolas, monospace" font-size="9" fill="#334155">PK  id</text>
+<text x="768" y="120" font-family="Consolas, monospace" font-size="9" fill="#334155">    name, position, department</text>
+<text x="768" y="138" font-family="Consolas, monospace" font-size="9" fill="#334155">    role (admin|employee)</text>
+<text x="768" y="156" font-family="Consolas, monospace" font-size="9" fill="#334155">    base_salary, status</text>
+<text x="768" y="174" font-family="Consolas, monospace" font-size="9" fill="#334155">    wx_openid, gender</text>
+<text x="768" y="192" font-family="Consolas, monospace" font-size="9" fill="#334155">    hire_date, password</text>
+<text x="768" y="210" font-family="Consolas, monospace" font-size="9" fill="#334155">    avatar_path, prior_work_years</text>
+<rect x="50" y="210" width="200" height="110" rx="6" fill="#ffffff" stroke="#059669" stroke-width="1.5" filter="url(#s)"/>
+<rect x="50" y="210" width="200" height="24" rx="6" fill="#059669"/>
+<rect x="50" y="228" width="200" height="6" fill="#059669"/>
+<text x="150" y="226" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="11" fill="#ffffff" font-weight="bold">attendance</text>
+<text x="58" y="252" font-family="Consolas, monospace" font-size="9" fill="#334155">PK,FK employee_id</text>
+<text x="58" y="270" font-family="Consolas, monospace" font-size="9" fill="#334155">PK  date</text>
+<text x="58" y="288" font-family="Consolas, monospace" font-size="9" fill="#334155">    clock_in, clock_out</text>
+<text x="58" y="306" font-family="Consolas, monospace" font-size="9" fill="#334155">    status</text>
+<text x="58" y="324" font-family="Consolas, monospace" font-size="9" fill="#334155">    status_in, status_out</text>
+<rect x="280" y="210" width="200" height="110" rx="6" fill="#ffffff" stroke="#2563eb" stroke-width="1.5" filter="url(#s)"/>
+<rect x="280" y="210" width="200" height="24" rx="6" fill="#2563eb"/>
+<rect x="280" y="228" width="200" height="6" fill="#2563eb"/>
+<text x="380" y="226" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="11" fill="#ffffff" font-weight="bold">leave_requests</text>
+<text x="288" y="252" font-family="Consolas, monospace" font-size="9" fill="#334155">PK  id</text>
+<text x="288" y="270" font-family="Consolas, monospace" font-size="9" fill="#334155">FK  employee_id</text>
+<text x="288" y="288" font-family="Consolas, monospace" font-size="9" fill="#334155">    type, start_date</text>
+<text x="288" y="306" font-family="Consolas, monospace" font-size="9" fill="#334155">    end_date</text>
+<text x="288" y="324" font-family="Consolas, monospace" font-size="9" fill="#334155">    status (pending|approved|rejected)</text>
+<rect x="510" y="210" width="200" height="110" rx="6" fill="#ffffff" stroke="#2563eb" stroke-width="1.5" filter="url(#s)"/>
+<rect x="510" y="210" width="200" height="24" rx="6" fill="#2563eb"/>
+<rect x="510" y="228" width="200" height="6" fill="#2563eb"/>
+<text x="610" y="226" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="11" fill="#ffffff" font-weight="bold">correction_requests</text>
+<text x="518" y="252" font-family="Consolas, monospace" font-size="9" fill="#334155">PK  id</text>
+<text x="518" y="270" font-family="Consolas, monospace" font-size="9" fill="#334155">FK  employee_id</text>
+<text x="518" y="288" font-family="Consolas, monospace" font-size="9" fill="#334155">    date</text>
+<text x="518" y="306" font-family="Consolas, monospace" font-size="9" fill="#334155">    reason</text>
+<text x="518" y="324" font-family="Consolas, monospace" font-size="9" fill="#334155">    status</text>
+<rect x="740" y="210" width="200" height="110" rx="6" fill="#ffffff" stroke="#2563eb" stroke-width="1.5" filter="url(#s)"/>
+<rect x="740" y="210" width="200" height="24" rx="6" fill="#2563eb"/>
+<rect x="740" y="228" width="200" height="6" fill="#2563eb"/>
+<text x="840" y="226" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="11" fill="#ffffff" font-weight="bold">attendance_appeals</text>
+<text x="748" y="252" font-family="Consolas, monospace" font-size="9" fill="#334155">PK  id</text>
+<text x="748" y="270" font-family="Consolas, monospace" font-size="9" fill="#334155">FK  employee_id</text>
+<text x="748" y="288" font-family="Consolas, monospace" font-size="9" fill="#334155">    date</text>
+<text x="748" y="306" font-family="Consolas, monospace" font-size="9" fill="#334155">    reason</text>
+<text x="748" y="324" font-family="Consolas, monospace" font-size="9" fill="#334155">    status</text>
+<rect x="970" y="210" width="200" height="110" rx="6" fill="#ffffff" stroke="#2563eb" stroke-width="1.5" filter="url(#s)"/>
+<rect x="970" y="210" width="200" height="24" rx="6" fill="#2563eb"/>
+<rect x="970" y="228" width="200" height="6" fill="#2563eb"/>
+<text x="1070" y="226" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="11" fill="#ffffff" font-weight="bold">early_leave_requests</text>
+<text x="978" y="252" font-family="Consolas, monospace" font-size="9" fill="#334155">PK  id</text>
+<text x="978" y="270" font-family="Consolas, monospace" font-size="9" fill="#334155">FK  employee_id</text>
+<text x="978" y="288" font-family="Consolas, monospace" font-size="9" fill="#334155">    date, time</text>
+<text x="978" y="306" font-family="Consolas, monospace" font-size="9" fill="#334155">    reason</text>
+<text x="978" y="324" font-family="Consolas, monospace" font-size="9" fill="#334155">    status</text>
+<rect x="1200" y="210" width="200" height="110" rx="6" fill="#ffffff" stroke="#2563eb" stroke-width="1.5" filter="url(#s)"/>
+<rect x="1200" y="210" width="200" height="24" rx="6" fill="#2563eb"/>
+<rect x="1200" y="228" width="200" height="6" fill="#2563eb"/>
+<text x="1300" y="226" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="11" fill="#ffffff" font-weight="bold">overtime_requests</text>
+<text x="1208" y="252" font-family="Consolas, monospace" font-size="9" fill="#334155">PK  id</text>
+<text x="1208" y="270" font-family="Consolas, monospace" font-size="9" fill="#334155">FK  employee_id</text>
+<text x="1208" y="288" font-family="Consolas, monospace" font-size="9" fill="#334155">    type (flex|cash)</text>
+<text x="1208" y="306" font-family="Consolas, monospace" font-size="9" fill="#334155">    date, hours</text>
+<text x="1208" y="324" font-family="Consolas, monospace" font-size="9" fill="#334155">    status</text>
+<rect x="1430" y="210" width="220" height="164" rx="6" fill="#ffffff" stroke="#ea580c" stroke-width="1.5" filter="url(#s)"/>
+<rect x="1430" y="210" width="220" height="24" rx="6" fill="#ea580c"/>
+<rect x="1430" y="228" width="220" height="6" fill="#ea580c"/>
+<text x="1540" y="226" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="11" fill="#ffffff" font-weight="bold">payroll_snapshots</text>
+<text x="1438" y="252" font-family="Consolas, monospace" font-size="9" fill="#334155">PK  id</text>
+<text x="1438" y="270" font-family="Consolas, monospace" font-size="9" fill="#334155">FK  employee_id</text>
+<text x="1438" y="288" font-family="Consolas, monospace" font-size="9" fill="#334155">    month, base_salary</text>
+<text x="1438" y="306" font-family="Consolas, monospace" font-size="9" fill="#334155">    late_deduction</text>
+<text x="1438" y="324" font-family="Consolas, monospace" font-size="9" fill="#334155">    absence_deduction</text>
+<text x="1438" y="342" font-family="Consolas, monospace" font-size="9" fill="#334155">    leave_deduction</text>
+<text x="1438" y="360" font-family="Consolas, monospace" font-size="9" fill="#334155">    full_attendance_bonus</text>
+<text x="1438" y="378" font-family="Consolas, monospace" font-size="9" fill="#334155">    estimated_income</text>
+<rect x="50" y="420" width="200" height="56" rx="6" fill="#ffffff" stroke="#0891b2" stroke-width="1.5" filter="url(#s)"/>
+<rect x="50" y="420" width="200" height="24" rx="6" fill="#0891b2"/>
+<rect x="50" y="438" width="200" height="6" fill="#0891b2"/>
+<text x="150" y="436" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="11" fill="#ffffff" font-weight="bold">departments</text>
+<text x="58" y="462" font-family="Consolas, monospace" font-size="9" fill="#334155">PK  id</text>
+<text x="58" y="480" font-family="Consolas, monospace" font-size="9" fill="#334155">    name</text>
+<rect x="280" y="420" width="200" height="110" rx="6" fill="#ffffff" stroke="#4f46e5" stroke-width="1.5" filter="url(#s)"/>
+<rect x="280" y="420" width="200" height="24" rx="6" fill="#4f46e5"/>
+<rect x="280" y="438" width="200" height="6" fill="#4f46e5"/>
+<text x="380" y="436" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="11" fill="#ffffff" font-weight="bold">shifts</text>
+<text x="288" y="462" font-family="Consolas, monospace" font-size="9" fill="#334155">PK  id</text>
+<text x="288" y="480" font-family="Consolas, monospace" font-size="9" fill="#334155">    name</text>
+<text x="288" y="498" font-family="Consolas, monospace" font-size="9" fill="#334155">    start_time</text>
+<text x="288" y="516" font-family="Consolas, monospace" font-size="9" fill="#334155">    end_time</text>
+<text x="288" y="534" font-family="Consolas, monospace" font-size="9" fill="#334155">    grace_minutes</text>
+<rect x="510" y="420" width="200" height="74" rx="6" fill="#ffffff" stroke="#4f46e5" stroke-width="1.5" filter="url(#s)"/>
+<rect x="510" y="420" width="200" height="24" rx="6" fill="#4f46e5"/>
+<rect x="510" y="438" width="200" height="6" fill="#4f46e5"/>
+<text x="610" y="436" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="11" fill="#ffffff" font-weight="bold">employee_shifts</text>
+<text x="518" y="462" font-family="Consolas, monospace" font-size="9" fill="#334155">PK,FK employee_id</text>
+<text x="518" y="480" font-family="Consolas, monospace" font-size="9" fill="#334155">PK,FK shift_id</text>
+<text x="518" y="498" font-family="Consolas, monospace" font-size="9" fill="#334155">    effective_date</text>
+<rect x="740" y="420" width="200" height="74" rx="6" fill="#ffffff" stroke="#ca8a04" stroke-width="1.5" filter="url(#s)"/>
+<rect x="740" y="420" width="200" height="24" rx="6" fill="#ca8a04"/>
+<rect x="740" y="438" width="200" height="6" fill="#ca8a04"/>
+<text x="840" y="436" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="11" fill="#ffffff" font-weight="bold">holidays</text>
+<text x="748" y="462" font-family="Consolas, monospace" font-size="9" fill="#334155">PK  id</text>
+<text x="748" y="480" font-family="Consolas, monospace" font-size="9" fill="#334155">    name</text>
+<text x="748" y="498" font-family="Consolas, monospace" font-size="9" fill="#334155">    date</text>
+<rect x="970" y="420" width="200" height="56" rx="6" fill="#ffffff" stroke="#ca8a04" stroke-width="1.5" filter="url(#s)"/>
+<rect x="970" y="420" width="200" height="24" rx="6" fill="#ca8a04"/>
+<rect x="970" y="438" width="200" height="6" fill="#ca8a04"/>
+<text x="1070" y="436" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="11" fill="#ffffff" font-weight="bold">holiday_calendars</text>
+<text x="978" y="462" font-family="Consolas, monospace" font-size="9" fill="#334155">PK  date</text>
+<text x="978" y="480" font-family="Consolas, monospace" font-size="9" fill="#334155">    type (holiday|workday)</text>
+<rect x="50" y="610" width="200" height="74" rx="6" fill="#ffffff" stroke="#db2777" stroke-width="1.5" filter="url(#s)"/>
+<rect x="50" y="610" width="200" height="24" rx="6" fill="#db2777"/>
+<rect x="50" y="628" width="200" height="6" fill="#db2777"/>
+<text x="150" y="626" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="11" fill="#ffffff" font-weight="bold">notices</text>
+<text x="58" y="652" font-family="Consolas, monospace" font-size="9" fill="#334155">PK  id</text>
+<text x="58" y="670" font-family="Consolas, monospace" font-size="9" fill="#334155">    title, content</text>
+<text x="58" y="688" font-family="Consolas, monospace" font-size="9" fill="#334155">    created_at</text>
+<rect x="280" y="610" width="200" height="74" rx="6" fill="#ffffff" stroke="#db2777" stroke-width="1.5" filter="url(#s)"/>
+<rect x="280" y="610" width="200" height="24" rx="6" fill="#db2777"/>
+<rect x="280" y="628" width="200" height="6" fill="#db2777"/>
+<text x="380" y="626" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="11" fill="#ffffff" font-weight="bold">notice_reads</text>
+<text x="288" y="652" font-family="Consolas, monospace" font-size="9" fill="#334155">PK,FK notice_id</text>
+<text x="288" y="670" font-family="Consolas, monospace" font-size="9" fill="#334155">PK,FK employee_id</text>
+<text x="288" y="688" font-family="Consolas, monospace" font-size="9" fill="#334155">    read_at</text>
+<rect x="510" y="610" width="200" height="92" rx="6" fill="#ffffff" stroke="#db2777" stroke-width="1.5" filter="url(#s)"/>
+<rect x="510" y="610" width="200" height="24" rx="6" fill="#db2777"/>
+<rect x="510" y="628" width="200" height="6" fill="#db2777"/>
+<text x="610" y="626" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="11" fill="#ffffff" font-weight="bold">employee_messages</text>
+<text x="518" y="652" font-family="Consolas, monospace" font-size="9" fill="#334155">PK  id</text>
+<text x="518" y="670" font-family="Consolas, monospace" font-size="9" fill="#334155">FK  employee_id</text>
+<text x="518" y="688" font-family="Consolas, monospace" font-size="9" fill="#334155">    content, is_read</text>
+<text x="518" y="706" font-family="Consolas, monospace" font-size="9" fill="#334155">    created_at</text>
+<rect x="740" y="610" width="200" height="110" rx="6" fill="#ffffff" stroke="#57534e" stroke-width="1.5" filter="url(#s)"/>
+<rect x="740" y="610" width="200" height="24" rx="6" fill="#57534e"/>
+<rect x="740" y="628" width="200" height="6" fill="#57534e"/>
+<text x="840" y="626" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="11" fill="#ffffff" font-weight="bold">audit_logs</text>
+<text x="748" y="652" font-family="Consolas, monospace" font-size="9" fill="#334155">PK  id</text>
+<text x="748" y="670" font-family="Consolas, monospace" font-size="9" fill="#334155">    operator, action</text>
+<text x="748" y="688" font-family="Consolas, monospace" font-size="9" fill="#334155">    before_data</text>
+<text x="748" y="706" font-family="Consolas, monospace" font-size="9" fill="#334155">    after_data</text>
+<text x="748" y="724" font-family="Consolas, monospace" font-size="9" fill="#334155">    created_at</text>
+<rect x="970" y="610" width="200" height="74" rx="6" fill="#ffffff" stroke="#57534e" stroke-width="1.5" filter="url(#s)"/>
+<rect x="970" y="610" width="200" height="24" rx="6" fill="#57534e"/>
+<rect x="970" y="628" width="200" height="6" fill="#57534e"/>
+<text x="1070" y="626" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="11" fill="#ffffff" font-weight="bold">system_settings</text>
+<text x="978" y="652" font-family="Consolas, monospace" font-size="9" fill="#334155">PK  key</text>
+<text x="978" y="670" font-family="Consolas, monospace" font-size="9" fill="#334155">    value</text>
+<text x="978" y="688" font-family="Consolas, monospace" font-size="9" fill="#334155">    description</text>
+<text x="720" y="190" font-family="Microsoft YaHei, sans-serif" font-size="9" fill="#64748b">employees 1:N attendance</text>
+<text x="900" y="190" font-family="Microsoft YaHei, sans-serif" font-size="9" fill="#64748b">employees 1:N leave_requests</text>
+<text x="1130" y="190" font-family="Microsoft YaHei, sans-serif" font-size="9" fill="#64748b">employees 1:N correction_requests</text>
+<text x="1360" y="190" font-family="Microsoft YaHei, sans-serif" font-size="9" fill="#64748b">employees 1:N appeals</text>
+<text x="1590" y="190" font-family="Microsoft YaHei, sans-serif" font-size="9" fill="#64748b">employees 1:N overtime</text>
+<text x="400" y="400" font-family="Microsoft YaHei, sans-serif" font-size="9" fill="#64748b">employees N:M shifts (via employee_shifts)</text>
+<text x="300" y="400" font-family="Microsoft YaHei, sans-serif" font-size="9" fill="#64748b">employees 1:1 departments</text>
+<text x="1350" y="190" font-family="Microsoft YaHei, sans-serif" font-size="9" fill="#64748b">employees 1:N payroll_snapshots</text>
+<text x="650" y="590" font-family="Microsoft YaHei, sans-serif" font-size="9" fill="#64748b">employees 1:N employee_messages</text>
+<text x="300" y="590" font-family="Microsoft YaHei, sans-serif" font-size="9" fill="#64748b">notices 1:N notice_reads</text>
+<line x1="860" y1="145" x2="150" y2="208" stroke="#94a3b8" stroke-width="1" stroke-dasharray="4,2"/>
+<line x1="920" y1="145" x2="380" y2="208" stroke="#94a3b8" stroke-width="1" stroke-dasharray="4,2"/>
+<line x1="980" y1="145" x2="610" y2="208" stroke="#94a3b8" stroke-width="1" stroke-dasharray="4,2"/>
+<line x1="1040" y1="145" x2="840" y2="208" stroke="#94a3b8" stroke-width="1" stroke-dasharray="4,2"/>
+<line x1="1100" y1="145" x2="1070" y2="208" stroke="#94a3b8" stroke-width="1" stroke-dasharray="4,2"/>
+<line x1="1160" y1="145" x2="1300" y2="208" stroke="#94a3b8" stroke-width="1" stroke-dasharray="4,2"/>
+<line x1="1220" y1="145" x2="1540" y2="208" stroke="#94a3b8" stroke-width="1" stroke-dasharray="4,2"/>
+<line x1="760" y1="145" x2="150" y2="418" stroke="#94a3b8" stroke-width="1" stroke-dasharray="4,2"/>
+<line x1="900" y1="145" x2="610" y2="418" stroke="#94a3b8" stroke-width="1" stroke-dasharray="4,2"/>
+<line x1="800" y1="145" x2="610" y2="608" stroke="#94a3b8" stroke-width="1" stroke-dasharray="4,2"/>
+<line x1="150" y1="634" x2="380" y2="634" stroke="#94a3b8" stroke-width="1" stroke-dasharray="4,2"/>
+<rect x="1250" y="610" width="350" height="80" rx="6" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<text x="1265" y="632" font-family="Microsoft YaHei, sans-serif" font-size="11" fill="#1e293b" font-weight="bold">图例</text>
+<line x1="1265" y1="652" x2="1325" y2="652" stroke="#94a3b8" stroke-width="1" stroke-dasharray="4,2"/>
+<text x="1335" y="656" font-family="Microsoft YaHei, sans-serif" font-size="9" fill="#64748b">关系连线 (1:N / N:M)</text>
+<rect x="1265" y="666" width="16" height="10" rx="2" fill="#2563eb"/>
+<text x="1290" y="675" font-family="Microsoft YaHei, sans-serif" font-size="9" fill="#64748b">PK = Primary Key, FK = Foreign Key</text>
+<rect x="1650" y="610" width="240" height="80" rx="6" fill="#1e293b"/>
+<text x="1770" y="638" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="14" fill="#ffffff" font-weight="bold">18 张数据表</text>
+<text x="1770" y="662" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="11" fill="#94a3b8">SQLite company.db</text>
+<text x="1770" y="682" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="11" fill="#94a3b8">better-sqlite3 同步驱动</text>
+</svg>

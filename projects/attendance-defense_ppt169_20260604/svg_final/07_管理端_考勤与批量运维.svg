@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <defs>
+    <filter id="cardShadow" x="-15%" y="-15%" width="130%" height="130%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="5" />
+      <feOffset dx="0" dy="3" result="offsetblur" />
+      <feFlood flood-color="#0F172A" flood-opacity="0.06" result="shadowColor" />
+      <feComposite in="shadowColor" in2="offsetblur" operator="in" result="shadow" />
+      <feMerge><feMergeNode in="shadow" /><feMergeNode in="SourceGraphic" /></feMerge>
+    </filter>
+  </defs>
+  <g id="bg"><rect width="1280" height="720" fill="#F8FAFC" /></g>
+  <g id="header">
+    <rect x="0" y="0" width="1280" height="4" fill="#1e40af" />
+    <text x="60" y="55" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="36" font-weight="bold" fill="#1E293B">管理端 · 考勤与批量运维</text>
+    <text x="60" y="82" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="15" fill="#64748B">查询筛选 · 单个操作 · 批量运维三种模式 · EMPLOYEE_ONLY_WHERE 过滤</text>
+  </g>
+  
+  <g id="top-section">
+    <path fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" filter="url(#cardShadow)" d="M59,110 H611 A14,14 0 0 1 625,124 V316 A14,14 0 0 1 611,330 H59 A14,14 0 0 1 45,316 V124 A14,14 0 0 1 59,110 Z" />
+    <path fill="#1e40af" d="M59,110 H611 A14,14 0 0 1 625,124 V140 A14,14 0 0 1 611,154 H59 A14,14 0 0 1 45,140 V124 A14,14 0 0 1 59,110 Z" />
+    <rect x="45" y="140" width="580" height="14" fill="#1e40af" />
+    <text x="70" y="140" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="bold" fill="#FFFFFF">考勤查询与单个操作</text>
+    <g transform="translate(70, 170)">
+      <text x="0" y="24" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="15" fill="#1E293B">• 查询筛选：按日期 / 部门 / 近一周灵活筛选</text>
+      <text x="0" y="56" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="15" fill="#1E293B">• 状态展示：正常 / 迟到 / 早退 / 缺勤 / 请假 / 已准假</text>
+      <text x="0" y="88" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="15" fill="#1E293B">• 补卡操作：管理员可修正单员工考勤记录</text>
+      <text x="0" y="120" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="15" fill="#1E293B">• 重置操作：清空单员工当日考勤数据</text>
+    </g>
+  </g>
+  
+  <g id="top-right">
+    <path fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" filter="url(#cardShadow)" d="M669,110 H1221 A14,14 0 0 1 1235,124 V316 A14,14 0 0 1 1221,330 H669 A14,14 0 0 1 655,316 V124 A14,14 0 0 1 669,110 Z" />
+    <path fill="#0d9488" d="M669,110 H1221 A14,14 0 0 1 1235,124 V140 A14,14 0 0 1 1221,154 H669 A14,14 0 0 1 655,140 V124 A14,14 0 0 1 669,110 Z" />
+    <rect x="655" y="140" width="580" height="14" fill="#0d9488" />
+    <text x="680" y="140" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="bold" fill="#FFFFFF">数据约束</text>
+    <g transform="translate(680, 170)">
+      <text x="0" y="24" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="15" fill="#1E293B">• EMPLOYEE_ONLY_WHERE：排除 admin 角色</text>
+      <text x="0" y="56" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="15" fill="#1E293B">• 排除 username='admin' 的内置管理账号</text>
+      <text x="0" y="88" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="15" fill="#1E293B">• admin 不参与考勤统计与批量运维</text>
+      <text x="0" y="120" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="15" fill="#1E293B">• 学生/教职工等临时人员数据独立管理</text>
+    </g>
+  </g>
+  
+  <g id="batch-title">
+    <text x="60" y="375" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="22" font-weight="bold" fill="#1e40af">批量运维 — 三种动作 (POST /api/attendance/batch-action)</text>
+  </g>
+  
+  <g id="batch-checkin" filter="url(#cardShadow)">
+    <path fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" d="M59,400 H411 A14,14 0 0 1 425,414 V656 A14,14 0 0 1 411,670 H59 A14,14 0 0 1 45,656 V414 A14,14 0 0 1 59,400 Z" />
+    <path fill="#10B981" d="M59,400 H411 A14,14 0 0 1 425,414 V436 A14,14 0 0 1 411,450 H59 A14,14 0 0 1 45,436 V414 A14,14 0 0 1 59,400 Z" />
+    <rect x="45" y="436" width="380" height="14" fill="#10B981" />
+    <text x="235" y="432" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="bold" fill="#FFFFFF">checkIn · 全员正常</text>
+    <g transform="translate(70, 470)">
+      <text x="0" y="24" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="15" fill="#475569">上班时间：09:00</text>
+      <text x="0" y="56" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="15" fill="#475569">下班时间：18:00</text>
+      <text x="0" y="88" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="15" fill="#475569">状态：status = '正常'</text>
+      <text x="0" y="120" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="15" fill="#475569">SQL：INSERT OR REPLACE INTO attendance</text>
+      <text x="0" y="152" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="15" fill="#475569">审计：batch_checkIn_attendance</text>
+    </g>
+  </g>
+  
+  <g id="batch-late" filter="url(#cardShadow)">
+    <path fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" d="M464,400 H816 A14,14 0 0 1 830,414 V656 A14,14 0 0 1 816,670 H464 A14,14 0 0 1 450,656 V414 A14,14 0 0 1 464,400 Z" />
+    <path fill="#F59E0B" d="M464,400 H816 A14,14 0 0 1 830,414 V436 A14,14 0 0 1 816,450 H464 A14,14 0 0 1 450,436 V414 A14,14 0 0 1 464,400 Z" />
+    <rect x="450" y="436" width="380" height="14" fill="#F59E0B" />
+    <text x="640" y="432" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="bold" fill="#FFFFFF">late · 全员迟到</text>
+    <g transform="translate(475, 470)">
+      <text x="0" y="24" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="15" fill="#475569">上班时间：09:15（延迟15分钟）</text>
+      <text x="0" y="56" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="15" fill="#475569">下班时间：18:00</text>
+      <text x="0" y="88" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="15" fill="#475569">状态：status = '迟到'</text>
+      <text x="0" y="120" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="15" fill="#475569">SQL：clock_in = '09:15:00'</text>
+      <text x="0" y="152" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="15" fill="#475569">审计：batch_late_attendance</text>
+    </g>
+  </g>
+  
+  <g id="batch-reset" filter="url(#cardShadow)">
+    <path fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" d="M869,400 H1221 A14,14 0 0 1 1235,414 V656 A14,14 0 0 1 1221,670 H869 A14,14 0 0 1 855,656 V414 A14,14 0 0 1 869,400 Z" />
+    <path fill="#EF4444" d="M869,400 H1221 A14,14 0 0 1 1235,414 V436 A14,14 0 0 1 1221,450 H869 A14,14 0 0 1 855,436 V414 A14,14 0 0 1 869,400 Z" />
+    <rect x="855" y="436" width="380" height="14" fill="#EF4444" />
+    <text x="1045" y="432" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="bold" fill="#FFFFFF">reset · 清空当日</text>
+    <g transform="translate(880, 470)">
+      <text x="0" y="24" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="15" fill="#475569">SQL：DELETE FROM attendance</text>
+      <text x="0" y="56" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="15" fill="#475569">条件：WHERE date = 指定日期</text>
+      <text x="0" y="88" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="15" fill="#475569">范围：按 EMPLOYEE_ONLY_WHERE 过滤</text>
+      <text x="0" y="120" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="15" fill="#475569">效果：当日全量清除，恢复初始状态</text>
+      <text x="0" y="152" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="15" fill="#475569">审计：batch_reset_attendance</text>
+    </g>
+  </g>
+  <g id="footer">
+    <text x="1220" y="705" text-anchor="end" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="11" fill="#94A3B8">企业考勤管理系统 · 考勤运维</text>
+  </g>
+</svg>

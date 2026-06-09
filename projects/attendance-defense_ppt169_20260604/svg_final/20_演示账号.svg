@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <g id="bg"><rect width="1280" height="720" fill="#FFFFFF" /></g>
+  <g id="header">
+    <rect x="0" y="0" width="1280" height="4" fill="#1e40af" />
+    <text x="60" y="55" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="36" font-weight="bold" fill="#1E293B">演示账号</text>
+    <text x="60" y="82" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="15" fill="#64748B">四组预置账号 · 覆盖四种员工状态 · 默认密码 123456</text>
+  </g>
+  
+  <g id="table-area" transform="translate(40, 120)">
+    <path fill="none" stroke="#CBD5E1" stroke-width="2" d="M8,0 H1192 A8,8 0 0 1 1200,8 V312 A8,8 0 0 1 1192,320 H8 A8,8 0 0 1 0,312 V8 A8,8 0 0 1 8,0 Z" />
+    
+    <rect x="0" y="0" width="1200" height="52" fill="#1e40af" />
+    <text x="30" y="33" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="16" font-weight="bold" fill="#FFFFFF">账号</text>
+    <text x="200" y="33" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="16" font-weight="bold" fill="#FFFFFF">密码</text>
+    <text x="420" y="33" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="16" font-weight="bold" fill="#FFFFFF">角色</text>
+    <text x="600" y="33" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="16" font-weight="bold" fill="#FFFFFF">说明</text>
+    <text x="900" y="33" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="16" font-weight="bold" fill="#FFFFFF">状态</text>
+    
+    <line x1="180" y1="0" x2="180" y2="320" stroke="#E2E8F0" stroke-width="1" />
+    <line x1="380" y1="0" x2="380" y2="320" stroke="#E2E8F0" stroke-width="1" />
+    <line x1="550" y1="0" x2="550" y2="320" stroke="#E2E8F0" stroke-width="1" />
+    <line x1="850" y1="0" x2="850" y2="320" stroke="#E2E8F0" stroke-width="1" />
+    
+    <rect x="0" y="52" width="1200" height="66" fill="#F8FAFC" />
+    <text x="30" y="92" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="18" font-weight="bold" fill="#1e40af">admin / 管理员</text>
+    <text x="200" y="92" font-family="Consolas, Courier New, monospace" font-size="16" fill="#1E293B">123456</text>
+    <path fill="#1e40af" d="M426,70 H504 A6,6 0 0 1 510,76 V94 A6,6 0 0 1 504,100 H426 A6,6 0 0 1 420,94 V76 A6,6 0 0 1 426,70 Z" />
+    <text x="465" y="91" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="15" font-weight="bold" fill="#FFFFFF">admin</text>
+    <text x="600" y="82" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="15" fill="#1E293B">Web 管理端</text>
+    <text x="600" y="104" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="13" fill="#94A3B8">内置账号 · 不参与考勤统计与批量运维</text>
+    <path fill="#EEF2FF" d="M913,72 H967 A13,13 0 0 1 980,85 V85 A13,13 0 0 1 967,98 H913 A13,13 0 0 1 900,85 V85 A13,13 0 0 1 913,72 Z" />
+    <text x="940" y="90" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="13" fill="#1e40af">内置</text>
+    <line x1="0" y1="118" x2="1200" y2="118" stroke="#E2E8F0" stroke-width="1" />
+    
+    <rect x="0" y="118" width="1200" height="66" fill="#FFFFFF" />
+    <text x="30" y="158" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="18" font-weight="bold" fill="#1E293B">王五</text>
+    <text x="200" y="158" font-family="Consolas, Courier New, monospace" font-size="16" fill="#1E293B">123456</text>
+    <path fill="#3b82f6" d="M426,136 H504 A6,6 0 0 1 510,142 V160 A6,6 0 0 1 504,166 H426 A6,6 0 0 1 420,160 V142 A6,6 0 0 1 426,136 Z" />
+    <text x="465" y="157" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="15" font-weight="bold" fill="#FFFFFF">employee</text>
+    <text x="600" y="148" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="15" fill="#1E293B">正常打卡 · Web + 小程序均可登录</text>
+    <text x="600" y="170" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="13" fill="#94A3B8">标准演示账号 · 完整功能验证</text>
+    <path fill="#DCFCE7" d="M913,138 H967 A13,13 0 0 1 980,151 V151 A13,13 0 0 1 967,164 H913 A13,13 0 0 1 900,151 V151 A13,13 0 0 1 913,138 Z" />
+    <text x="940" y="156" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="13" fill="#10B981">NORMAL</text>
+    <line x1="0" y1="184" x2="1200" y2="184" stroke="#E2E8F0" stroke-width="1" />
+    
+    <rect x="0" y="184" width="1200" height="66" fill="#F8FAFC" />
+    <text x="30" y="224" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="18" font-weight="bold" fill="#1E293B">钱七</text>
+    <text x="200" y="224" font-family="Consolas, Courier New, monospace" font-size="16" fill="#1E293B">123456</text>
+    <path fill="#3b82f6" d="M426,202 H504 A6,6 0 0 1 510,208 V226 A6,6 0 0 1 504,232 H426 A6,6 0 0 1 420,226 V208 A6,6 0 0 1 426,202 Z" />
+    <text x="465" y="223" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="15" font-weight="bold" fill="#FFFFFF">employee</text>
+    <text x="600" y="214" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="15" fill="#1E293B">休假中 · 免打卡 · 日历显示"放假/已准假"</text>
+    <text x="600" y="236" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="13" fill="#94A3B8">演示长期事假场景</text>
+    <path fill="#FEF3C7" d="M913,204 H967 A13,13 0 0 1 980,217 V217 A13,13 0 0 1 967,230 H913 A13,13 0 0 1 900,217 V217 A13,13 0 0 1 913,204 Z" />
+    <text x="940" y="222" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="13" fill="#F59E0B">ON_LEAVE</text>
+    <line x1="0" y1="250" x2="1200" y2="250" stroke="#E2E8F0" stroke-width="1" />
+    
+    <rect x="0" y="250" width="1200" height="70" fill="#FFFFFF" />
+    <text x="30" y="292" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="18" font-weight="bold" fill="#1E293B">孙八</text>
+    <text x="200" y="292" font-family="Consolas, Courier New, monospace" font-size="16" fill="#1E293B">123456</text>
+    <path fill="#3b82f6" d="M426,270 H504 A6,6 0 0 1 510,276 V294 A6,6 0 0 1 504,300 H426 A6,6 0 0 1 420,294 V276 A6,6 0 0 1 426,270 Z" />
+    <text x="465" y="291" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="15" font-weight="bold" fill="#FFFFFF">employee</text>
+    <text x="600" y="282" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="15" fill="#1E293B">产假中 · 免打卡</text>
+    <text x="600" y="304" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="13" fill="#94A3B8">演示孕产假场景</text>
+    <path fill="#FCE7F3" d="M913,272 H967 A13,13 0 0 1 980,285 V285 A13,13 0 0 1 967,298 H913 A13,13 0 0 1 900,285 V285 A13,13 0 0 1 913,272 Z" />
+    <text x="940" y="290" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="13" fill="#EC4899">PREGNANT</text>
+  </g>
+  
+  <g id="note">
+    <path fill="#EEF2FF" d="M50,470 H1230 A10,10 0 0 1 1240,480 V515 A10,10 0 0 1 1230,525 H50 A10,10 0 0 1 40,515 V480 A10,10 0 0 1 50,470 Z" />
+    <text x="640" y="504" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="16" fill="#1e40af">
+      四组账号分别覆盖管理员、正常员工、休假员工和产假员工四种状态 · 员工状态通过 employees.status 字段控制（NORMAL / ON_LEAVE / PREGNANT）
+    </text>
+  </g>
+  <g id="footer">
+    <text x="1220" y="705" text-anchor="end" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="11" fill="#94A3B8">企业考勤管理系统 · 演示账号</text>
+  </g>
+</svg>

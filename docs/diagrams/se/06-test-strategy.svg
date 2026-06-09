@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 900" width="1920" height="900">
+<defs>
+<filter id="s" x="-5%" y="-5%" width="115%" height="115%"><feDropShadow dx="1" dy="2" stdDeviation="3" flood-color="#00000020"/></filter>
+</defs>
+<rect width="1920" height="900" fill="#f8fafc"/>
+<text x="960" y="38" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="22" font-weight="bold" fill="#1e293b">企业考勤管理系统 - 软件测试策略</text>
+<rect x="30" y="60" width="700" height="820" rx="10" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1"/>
+<text x="380" y="85" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="16" fill="#1e293b" font-weight="bold">测试金字塔</text>
+<polygon points="380,120 80,370 680,370" fill="#fff7ed" stroke="#f97316" stroke-width="2"/>
+<text x="380" y="155" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="14" fill="#c2410c" font-weight="bold">端到端测试 (E2E)</text>
+<text x="380" y="185" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="9.5" fill="#9a3412">管理员完整审批流程</text>
+<text x="380" y="209" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="9.5" fill="#9a3412">打卡-异常-申诉-审批-薪资重算全链路</text>
+<text x="380" y="233" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="9.5" fill="#9a3412">小程序 GPS 打卡 - Web 管理端查看</text>
+<text x="380" y="257" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="9.5" fill="#9a3412">批量运维三模式 (checkIn/late/reset)</text>
+<polygon points="380,370 30,570 730,570" fill="#eff6ff" stroke="#3b82f6" stroke-width="2"/>
+<text x="380" y="400" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="14" fill="#1e40af" font-weight="bold">集成测试</text>
+<text x="380" y="430" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="9.5" fill="#1e3a8a">JWT 鉴权中间件 (401/403)</text>
+<text x="380" y="454" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="9.5" fill="#1e3a8a">db.transaction() 事务一致性</text>
+<text x="380" y="478" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="9.5" fill="#1e3a8a">请假+审批+消息通知联动</text>
+<text x="380" y="502" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="9.5" fill="#1e3a8a">薪资计算 accuracy (手工核算交叉验证)</text>
+<text x="380" y="526" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="9.5" fill="#1e3a8a">Excel 导出结构完整性</text>
+<text x="380" y="550" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="9.5" fill="#1e3a8a">timor.tech 历法同步外部接口</text>
+<polygon points="380,570 30,800 730,800" fill="#f0fdf4" stroke="#10b981" stroke-width="2"/>
+<text x="380" y="605" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="14" fill="#166534" font-weight="bold">单元测试</text>
+<text x="380" y="638" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="9.5" fill="#14532d">resolveAttendanceDisplayStatus() 状态解析</text>
+<text x="380" y="668" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="9.5" fill="#14532d">computeMonthlyPayrollBreakdown() 薪资计算</text>
+<text x="380" y="698" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="9.5" fill="#14532d">幂等审批防重复逻辑</text>
+<text x="380" y="728" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="9.5" fill="#14532d">resolvePunchMoment() 时刻判定</text>
+<text x="380" y="758" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="9.5" fill="#14532d">EMPLOYEE_ONLY_WHERE 过滤常量</text>
+<rect x="760" y="60" width="1130" height="600" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<text x="1325" y="88" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="15" fill="#1e293b" font-weight="bold">主流程验收清单</text>
+<rect x="780" y="100" width="420" height="26" fill="#1e293b"/>
+<rect x="1200" y="100" width="480" height="26" fill="#1e293b"/>
+<rect x="1680" y="100" width="190" height="26" fill="#1e293b"/>
+<text x="990" y="118" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="11" fill="#ffffff" font-weight="bold">测试场景</text>
+<text x="1440" y="118" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="11" fill="#ffffff" font-weight="bold">验证点</text>
+<text x="1775" y="118" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="11" fill="#ffffff" font-weight="bold">状态</text>
+<rect x="780" y="130" width="420" height="22" fill="#f8fafc"/>
+<rect x="1200" y="130" width="480" height="22" fill="#f8fafc"/>
+<rect x="1680" y="130" width="190" height="22" fill="#f8fafc"/>
+<text x="790" y="145" font-family="Microsoft YaHei, sans-serif" font-size="10.5" fill="#334155">管理员登录</text>
+<text x="1210" y="145" font-family="Microsoft YaHei, sans-serif" font-size="10.5" fill="#475569">JWT签发 + RoleGuard路由</text>
+<text x="1775" y="145" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="10.5" fill="#059669" font-weight="bold">通过</text>
+<rect x="780" y="153" width="420" height="22" fill="#ffffff"/>
+<rect x="1200" y="153" width="480" height="22" fill="#ffffff"/>
+<rect x="1680" y="153" width="190" height="22" fill="#ffffff"/>
+<text x="790" y="168" font-family="Microsoft YaHei, sans-serif" font-size="10.5" fill="#334155">员工打卡</text>
+<text x="1210" y="168" font-family="Microsoft YaHei, sans-serif" font-size="10.5" fill="#475569">正常/迟到/早退判定</text>
+<text x="1775" y="168" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="10.5" fill="#059669" font-weight="bold">通过</text>
+<rect x="780" y="176" width="420" height="22" fill="#f8fafc"/>
+<rect x="1200" y="176" width="480" height="22" fill="#f8fafc"/>
+<rect x="1680" y="176" width="190" height="22" fill="#f8fafc"/>
+<text x="790" y="191" font-family="Microsoft YaHei, sans-serif" font-size="10.5" fill="#334155">免打卡状态</text>
+<text x="1210" y="191" font-family="Microsoft YaHei, sans-serif" font-size="10.5" fill="#475569">ON_LEAVE / PREGNANT / 节假日</text>
+<text x="1775" y="191" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="10.5" fill="#059669" font-weight="bold">通过</text>
+<rect x="780" y="199" width="420" height="22" fill="#ffffff"/>
+<rect x="1200" y="199" width="480" height="22" fill="#ffffff"/>
+<rect x="1680" y="199" width="190" height="22" fill="#ffffff"/>
+<text x="790" y="214" font-family="Microsoft YaHei, sans-serif" font-size="10.5" fill="#334155">请假审批全流程</text>
+<text x="1210" y="214" font-family="Microsoft YaHei, sans-serif" font-size="10.5" fill="#475569">pending - approved</text>
+<text x="1775" y="214" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="10.5" fill="#059669" font-weight="bold">通过</text>
+<rect x="780" y="222" width="420" height="22" fill="#f8fafc"/>
+<rect x="1200" y="222" width="480" height="22" fill="#f8fafc"/>
+<rect x="1680" y="222" width="190" height="22" fill="#f8fafc"/>
+<text x="790" y="237" font-family="Microsoft YaHei, sans-serif" font-size="10.5" fill="#334155">续假锁定</text>
+<text x="1210" y="237" font-family="Microsoft YaHei, sans-serif" font-size="10.5" fill="#475569">起始日 = 上次结束日</text>
+<text x="1775" y="237" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="10.5" fill="#059669" font-weight="bold">通过</text>
+<rect x="780" y="245" width="420" height="22" fill="#ffffff"/>
+<rect x="1200" y="245" width="480" height="22" fill="#ffffff"/>
+<rect x="1680" y="245" width="190" height="22" fill="#ffffff"/>
+<text x="790" y="260" font-family="Microsoft YaHei, sans-serif" font-size="10.5" fill="#334155">补卡回写</text>
+<text x="1210" y="260" font-family="Microsoft YaHei, sans-serif" font-size="10.5" fill="#475569">attendance 字段更新</text>
+<text x="1775" y="260" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="10.5" fill="#059669" font-weight="bold">通过</text>
+<rect x="780" y="268" width="420" height="22" fill="#f8fafc"/>
+<rect x="1200" y="268" width="480" height="22" fill="#f8fafc"/>
+<rect x="1680" y="268" width="190" height="22" fill="#f8fafc"/>
+<text x="790" y="283" font-family="Microsoft YaHei, sans-serif" font-size="10.5" fill="#334155">批量运维三模式</text>
+<text x="1210" y="283" font-family="Microsoft YaHei, sans-serif" font-size="10.5" fill="#475569">checkIn / late / reset</text>
+<text x="1775" y="283" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="10.5" fill="#059669" font-weight="bold">通过</text>
+<rect x="780" y="291" width="420" height="22" fill="#ffffff"/>
+<rect x="1200" y="291" width="480" height="22" fill="#ffffff"/>
+<rect x="1680" y="291" width="190" height="22" fill="#ffffff"/>
+<text x="790" y="306" font-family="Microsoft YaHei, sans-serif" font-size="10.5" fill="#334155">部门出勤看板</text>
+<text x="1210" y="306" font-family="Microsoft YaHei, sans-serif" font-size="10.5" fill="#475569">环形图颜色分级 (100%绿/95%橙/80%红)</text>
+<text x="1775" y="306" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="10.5" fill="#059669" font-weight="bold">通过</text>
+<rect x="780" y="314" width="420" height="22" fill="#f8fafc"/>
+<rect x="1200" y="314" width="480" height="22" fill="#f8fafc"/>
+<rect x="1680" y="314" width="190" height="22" fill="#f8fafc"/>
+<text x="790" y="329" font-family="Microsoft YaHei, sans-serif" font-size="10.5" fill="#334155">薪资计算</text>
+<text x="1210" y="329" font-family="Microsoft YaHei, sans-serif" font-size="10.5" fill="#475569">扣除项 / 满勤奖励 / 预估收入</text>
+<text x="1775" y="329" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="10.5" fill="#059669" font-weight="bold">通过</text>
+<rect x="780" y="337" width="420" height="22" fill="#ffffff"/>
+<rect x="1200" y="337" width="480" height="22" fill="#ffffff"/>
+<rect x="1680" y="337" width="190" height="22" fill="#ffffff"/>
+<text x="790" y="352" font-family="Microsoft YaHei, sans-serif" font-size="10.5" fill="#334155">Excel 导出</text>
+<text x="1210" y="352" font-family="Microsoft YaHei, sans-serif" font-size="10.5" fill="#475569">24列 / 条件着色 / 隔行变色</text>
+<text x="1775" y="352" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="10.5" fill="#059669" font-weight="bold">通过</text>
+<rect x="780" y="360" width="420" height="22" fill="#f8fafc"/>
+<rect x="1200" y="360" width="480" height="22" fill="#f8fafc"/>
+<rect x="1680" y="360" width="190" height="22" fill="#f8fafc"/>
+<text x="790" y="375" font-family="Microsoft YaHei, sans-serif" font-size="10.5" fill="#334155">小程序联网</text>
+<text x="1210" y="375" font-family="Microsoft YaHei, sans-serif" font-size="10.5" fill="#475569">WLAN IP + 8s 超时</text>
+<text x="1775" y="375" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="10.5" fill="#059669" font-weight="bold">通过</text>
+<rect x="780" y="383" width="420" height="22" fill="#ffffff"/>
+<rect x="1200" y="383" width="480" height="22" fill="#ffffff"/>
+<rect x="1680" y="383" width="190" height="22" fill="#ffffff"/>
+<text x="790" y="398" font-family="Microsoft YaHei, sans-serif" font-size="10.5" fill="#334155">401 未授权</text>
+<text x="1210" y="398" font-family="Microsoft YaHei, sans-serif" font-size="10.5" fill="#475569">Token 过期清退</text>
+<text x="1775" y="398" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="10.5" fill="#059669" font-weight="bold">通过</text>
+<rect x="780" y="406" width="420" height="22" fill="#f8fafc"/>
+<rect x="1200" y="406" width="480" height="22" fill="#f8fafc"/>
+<rect x="1680" y="406" width="190" height="22" fill="#f8fafc"/>
+<text x="790" y="421" font-family="Microsoft YaHei, sans-serif" font-size="10.5" fill="#334155">审批幂等</text>
+<text x="1210" y="421" font-family="Microsoft YaHei, sans-serif" font-size="10.5" fill="#475569">重复操作拒绝</text>
+<text x="1775" y="421" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="10.5" fill="#059669" font-weight="bold">通过</text>
+<rect x="780" y="429" width="420" height="22" fill="#ffffff"/>
+<rect x="1200" y="429" width="480" height="22" fill="#ffffff"/>
+<rect x="1680" y="429" width="190" height="22" fill="#ffffff"/>
+<text x="790" y="444" font-family="Microsoft YaHei, sans-serif" font-size="10.5" fill="#334155">公告已读追踪</text>
+<text x="1210" y="444" font-family="Microsoft YaHei, sans-serif" font-size="10.5" fill="#475569">notice_reads 记录</text>
+<text x="1775" y="444" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="10.5" fill="#059669" font-weight="bold">通过</text>
+<rect x="760" y="685" width="1130" height="195" rx="10" fill="#fef2f2" stroke="#fecaca" stroke-width="1.5"/>
+<text x="1325" y="712" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="15" fill="#dc2626" font-weight="bold">已知限制与待改进项</text>
+<text x="780" y="740" font-family="Microsoft YaHei, sans-serif" font-size="12" fill="#991b1b" font-weight="bold">!</text>
+<text x="800" y="740" font-family="Microsoft YaHei, sans-serif" font-size="12" fill="#991b1b" font-weight="bold">密码明文存储</text>
+<text x="980" y="740" font-family="Microsoft YaHei, sans-serif" font-size="11" fill="#64748b">- 演示环境未启用 bcrypt 哈希，生产需改造</text>
+<text x="780" y="766" font-family="Microsoft YaHei, sans-serif" font-size="12" fill="#991b1b" font-weight="bold">!</text>
+<text x="800" y="766" font-family="Microsoft YaHei, sans-serif" font-size="12" fill="#991b1b" font-weight="bold">SQLite 单文件</text>
+<text x="980" y="766" font-family="Microsoft YaHei, sans-serif" font-size="11" fill="#64748b">- 不适合高并发场景，建议升级 PostgreSQL/MySQL</text>
+<text x="780" y="792" font-family="Microsoft YaHei, sans-serif" font-size="12" fill="#991b1b" font-weight="bold">!</text>
+<text x="800" y="792" font-family="Microsoft YaHei, sans-serif" font-size="12" fill="#991b1b" font-weight="bold">微服务数据隔离</text>
+<text x="980" y="792" font-family="Microsoft YaHei, sans-serif" font-size="11" fill="#64748b">- 微服务集群使用独立 H2，与单体 company.db 不互通</text>
+<text x="780" y="818" font-family="Microsoft YaHei, sans-serif" font-size="12" fill="#991b1b" font-weight="bold">!</text>
+<text x="800" y="818" font-family="Microsoft YaHei, sans-serif" font-size="12" fill="#991b1b" font-weight="bold">无图片压缩</text>
+<text x="980" y="818" font-family="Microsoft YaHei, sans-serif" font-size="11" fill="#64748b">- 头像上传未做尺寸/格式限制</text>
+<text x="780" y="844" font-family="Microsoft YaHei, sans-serif" font-size="12" fill="#991b1b" font-weight="bold">!</text>
+<text x="800" y="844" font-family="Microsoft YaHei, sans-serif" font-size="12" fill="#991b1b" font-weight="bold">无 CI/CD</text>
+<text x="980" y="844" font-family="Microsoft YaHei, sans-serif" font-size="11" fill="#64748b">- 缺少自动化测试流水线与部署脚本</text>
+<text x="780" y="870" font-family="Microsoft YaHei, sans-serif" font-size="12" fill="#991b1b" font-weight="bold">!</text>
+<text x="800" y="870" font-family="Microsoft YaHei, sans-serif" font-size="12" fill="#991b1b" font-weight="bold">无 HTTPS</text>
+<text x="980" y="870" font-family="Microsoft YaHei, sans-serif" font-size="11" fill="#64748b">- 局域网联调使用 HTTP 明文传输</text>
+</svg>

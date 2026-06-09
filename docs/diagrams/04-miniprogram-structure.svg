@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 900" width="1920" height="900">
+<defs><filter id="s" x="-5%" y="-5%" width="115%" height="115%"><feDropShadow dx="1" dy="2" stdDeviation="3" flood-color="#00000020"/></filter></defs>
+<rect width="1920" height="900" fill="#f8fafc"/>
+<text x="960" y="40" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="24" font-weight="bold" fill="#1e293b">微信小程序结构图 (考勤助手)</text>
+<rect x="200" y="60" width="1520" height="40" rx="6" fill="#10b981"/>
+<text x="960" y="86" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="14" fill="#ffffff" font-weight="bold">uni-app Vue3 | utils/auth.js (8s超时 + normalizeApiPayload) | utils/config.js (API_BASE_URL = WLAN IPv4:3001)</text>
+<rect x="30" y="120" width="600" height="360" rx="10" fill="#f0fdf4" stroke="#86efac" stroke-width="1.5"/>
+<text x="330" y="148" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="16" fill="#166534" font-weight="bold">底部 Tab 页 (员工端)</text>
+<rect x="50" y="170" width="560" height="88" rx="6" fill="#ffffff" stroke="#bbf7d0" stroke-width="1.5" filter="url(#s)"/>
+<text x="62" y="192" font-family="Microsoft YaHei, sans-serif" font-size="14" fill="#166534" font-weight="bold">考勤</text>
+<text x="62" y="214" font-family="Consolas, monospace" font-size="10" fill="#64748b">pages/index/index</text>
+<text x="62" y="232" font-family="Microsoft YaHei, sans-serif" font-size="11" fill="#475569">GPS定位打卡 / 今日状态</text>
+<text x="62" y="250" font-family="Consolas, monospace" font-size="9.5" fill="#10b981">POST /api/attendance/clockIn</text>
+<rect x="50" y="270" width="560" height="88" rx="6" fill="#ffffff" stroke="#bbf7d0" stroke-width="1.5" filter="url(#s)"/>
+<text x="62" y="292" font-family="Microsoft YaHei, sans-serif" font-size="14" fill="#166534" font-weight="bold">消息</text>
+<text x="62" y="314" font-family="Consolas, monospace" font-size="10" fill="#64748b">pages/message/message</text>
+<text x="62" y="332" font-family="Microsoft YaHei, sans-serif" font-size="11" fill="#475569">动态消息列表 / 审批通知</text>
+<text x="62" y="350" font-family="Consolas, monospace" font-size="9.5" fill="#10b981">GET /api/messages</text>
+<rect x="50" y="370" width="560" height="88" rx="6" fill="#ffffff" stroke="#bbf7d0" stroke-width="1.5" filter="url(#s)"/>
+<text x="62" y="392" font-family="Microsoft YaHei, sans-serif" font-size="14" fill="#166534" font-weight="bold">个人中心</text>
+<text x="62" y="414" font-family="Consolas, monospace" font-size="10" fill="#64748b">pages/profile/profile</text>
+<text x="62" y="432" font-family="Microsoft YaHei, sans-serif" font-size="11" fill="#475569">假期余额 / 历史薪资 / 个人信息</text>
+<text x="62" y="450" font-family="Consolas, monospace" font-size="9.5" fill="#10b981">GET vacation/balance, payroll</text>
+<rect x="660" y="120" width="600" height="200" rx="10" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.5"/>
+<text x="960" y="148" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="16" fill="#1e40af" font-weight="bold">登录页</text>
+<rect x="680" y="165" width="560" height="140" rx="6" fill="#ffffff" stroke="#bfdbfe" stroke-width="1.5" filter="url(#s)"/>
+<text x="695" y="188" font-family="Microsoft YaHei, sans-serif" font-size="13" fill="#1e40af" font-weight="bold">pages/login/login</text>
+<text x="695" y="210" font-family="Microsoft YaHei, sans-serif" font-size="11" fill="#475569">工号 + 密码登录 | 可选微信 code 绑定 (jscode2session)</text>
+<text x="695" y="230" font-family="Microsoft YaHei, sans-serif" font-size="11" fill="#475569">admin 登录后自动跳转 pages/admin/index</text>
+<text x="695" y="250" font-family="Microsoft YaHei, sans-serif" font-size="11" fill="#475569">仅 employee 可登录; admin 返回 403 "请使用Web端"</text>
+<text x="695" y="270" font-family="Consolas, monospace" font-size="10" fill="#64748b">POST /api/mp/login | navigationStyle: custom</text>
+<text x="695" y="290" font-family="Microsoft YaHei, sans-serif" font-size="10" fill="#94a3b8">开发环境: code换取失败不阻断密码登录</text>
+<rect x="1290" y="120" width="600" height="360" rx="10" fill="#faf5ff" stroke="#d8b4fe" stroke-width="1.5"/>
+<text x="1590" y="148" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="16" fill="#7c3aed" font-weight="bold">管理控制台 (admin 专属, 非 Tab)</text>
+<rect x="1310" y="170" width="560" height="295" rx="6" fill="#ffffff" stroke="#e9d5ff" stroke-width="1.5" filter="url(#s)"/>
+<text x="1325" y="195" font-family="Microsoft YaHei, sans-serif" font-size="14" fill="#7c3aed" font-weight="bold">pages/admin/index</text>
+<text x="1325" y="220" font-family="Microsoft YaHei, sans-serif" font-size="12" fill="#6b21a8">navigationBarBackgroundColor: #111827 (深色)</text>
+<rect x="1325" y="245" width="530" height="30" rx="4" fill="#faf5ff" stroke="#e9d5ff" stroke-width="0.5"/>
+<text x="1338" y="265" font-family="Microsoft YaHei, sans-serif" font-size="11" fill="#6b21a8">批量运维: 全员打卡 / 全员迟到 / 重置当日考勤</text>
+<rect x="1325" y="280" width="530" height="30" rx="4" fill="#faf5ff" stroke="#e9d5ff" stroke-width="0.5"/>
+<text x="1338" y="300" font-family="Microsoft YaHei, sans-serif" font-size="11" fill="#6b21a8">审批中心: 五类待办统一处理 (approve/reject)</text>
+<rect x="1325" y="315" width="530" height="30" rx="4" fill="#faf5ff" stroke="#e9d5ff" stroke-width="0.5"/>
+<text x="1338" y="335" font-family="Microsoft YaHei, sans-serif" font-size="11" fill="#6b21a8">部门考勤: 折叠面板 + 部门出勤率统计</text>
+<rect x="1325" y="350" width="530" height="30" rx="4" fill="#faf5ff" stroke="#e9d5ff" stroke-width="0.5"/>
+<text x="1338" y="370" font-family="Microsoft YaHei, sans-serif" font-size="11" fill="#6b21a8">Tab 角标: 待审批数量实时显示</text>
+<rect x="1325" y="385" width="530" height="30" rx="4" fill="#faf5ff" stroke="#e9d5ff" stroke-width="0.5"/>
+<text x="1338" y="405" font-family="Microsoft YaHei, sans-serif" font-size="11" fill="#6b21a8">共用 Web API: GET pending + POST :kind/:id/handle</text>
+<rect x="1325" y="420" width="530" height="30" rx="4" fill="#faf5ff" stroke="#e9d5ff" stroke-width="0.5"/>
+<text x="1338" y="440" font-family="Microsoft YaHei, sans-serif" font-size="11" fill="#6b21a8">POST batch-action (checkIn/late/reset)</text>
+<rect x="30" y="505" width="1860" height="150" rx="10" fill="#fef3c7" stroke="#fcd34d" stroke-width="1.5"/>
+<text x="960" y="533" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="16" fill="#92400e" font-weight="bold">网络配置与诊断注意点</text>
+<rect x="50" y="550" width="450" height="90" rx="6" fill="#ffffff" stroke="#fde68a" stroke-width="1.5" filter="url(#s)"/>
+<text x="62" y="572" font-family="Microsoft YaHei, sans-serif" font-size="13" fill="#92400e" font-weight="bold">config.js</text>
+<text x="62" y="594" font-family="Consolas, monospace" font-size="10" fill="#78716c">API_BASE_URL = WLAN IPv4:3001</text>
+<text x="62" y="616" font-family="Microsoft YaHei, sans-serif" font-size="11" fill="#a8a29e">禁止 localhost/127.0.0.1, 必须本机局域网IP</text>
+<rect x="520" y="550" width="450" height="90" rx="6" fill="#ffffff" stroke="#fde68a" stroke-width="1.5" filter="url(#s)"/>
+<text x="532" y="572" font-family="Microsoft YaHei, sans-serif" font-size="13" fill="#92400e" font-weight="bold">auth.js</text>
+<text x="532" y="594" font-family="Consolas, monospace" font-size="10" fill="#78716c">timeout: 8000ms</text>
+<text x="532" y="616" font-family="Microsoft YaHei, sans-serif" font-size="11" fill="#a8a29e">超时to '网络连接超时，请检查后端局域网服务'</text>
+<rect x="990" y="550" width="450" height="90" rx="6" fill="#ffffff" stroke="#fde68a" stroke-width="1.5" filter="url(#s)"/>
+<text x="1002" y="572" font-family="Microsoft YaHei, sans-serif" font-size="13" fill="#92400e" font-weight="bold">开发者工具</text>
+<text x="1002" y="594" font-family="Consolas, monospace" font-size="10" fill="#78716c">不校验合法域名</text>
+<text x="1002" y="616" font-family="Microsoft YaHei, sans-serif" font-size="11" fill="#a8a29e">详情 to 本地设置 to 勾选, 否则请求失败</text>
+<rect x="1460" y="550" width="450" height="90" rx="6" fill="#ffffff" stroke="#fde68a" stroke-width="1.5" filter="url(#s)"/>
+<text x="1472" y="572" font-family="Microsoft YaHei, sans-serif" font-size="13" fill="#92400e" font-weight="bold">重新编译</text>
+<text x="1472" y="594" font-family="Consolas, monospace" font-size="10" fill="#78716c">改config后必须重编译</text>
+<text x="1472" y="616" font-family="Microsoft YaHei, sans-serif" font-size="11" fill="#a8a29e">HBuilderX to 运行 to 微信开发者工具</text>
+<rect x="30" y="680" width="1860" height="50" rx="8" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1"/>
+<text x="960" y="702" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="12" fill="#64748b">错误处理: createNetworkError(超时) | showNetworkErrorModal(弹窗) | sendMpSafeError(200包裹, 兼容微信4xx清空body) | normalizeApiPayload(统一code/data解析)</text>
+<text x="960" y="722" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="11" fill="#94a3b8">pages.json: 5页面 (login/index/message/profile/admin) + 3 TabBar (考勤/消息/个人中心) + custom导航栏 login</text>
+</svg>

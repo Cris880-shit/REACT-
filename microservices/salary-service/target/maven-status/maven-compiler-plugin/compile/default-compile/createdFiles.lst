@@ -1,0 +1,6 @@
+com\attendance\salary\repository\PayrollSnapshotRepository.class
+com\attendance\salary\SalaryServiceApplication.class
+com\attendance\salary\service\PayrollService.class
+com\attendance\salary\service\PayrollService$1.class
+com\attendance\salary\controller\PayrollController.class
+com\attendance\salary\entity\PayrollSnapshot.class

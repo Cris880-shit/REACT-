@@ -1,0 +1,6 @@
+com\attendance\common\dto\ApiResult.class
+com\attendance\common\dto\PayrollRecalculateRequest.class
+com\attendance\common\feign\SalaryServiceClient.class
+com\attendance\common\feign\UserServiceClient.class
+com\attendance\common\config\OpenApiConfig.class
+com\attendance\common\dto\PayrollRecalculateResponse.class

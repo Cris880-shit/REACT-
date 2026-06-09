@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <defs>
+    <filter id="cardShadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="4" />
+      <feOffset dx="0" dy="2" result="offsetblur" />
+      <feFlood flood-color="#0F172A" flood-opacity="0.05" result="shadowColor" />
+      <feComposite in="shadowColor" in2="offsetblur" operator="in" result="shadow" />
+      <feMerge><feMergeNode in="shadow" /><feMergeNode in="SourceGraphic" /></feMerge>
+    </filter>
+  </defs>
+  <g id="bg"><rect width="1280" height="720" fill="#F8FAFC" /></g>
+  <g id="header">
+    <rect x="0" y="0" width="1280" height="4" fill="#1e40af" />
+    <text x="60" y="55" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="36" font-weight="bold" fill="#1E293B">环境要求与启动</text>
+    <text x="60" y="82" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="15" fill="#64748B">Node.js 18+ · 一条命令启动 · 前后端并发开发</text>
+  </g>
+  
+  <g id="steps-section">
+    <path fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" filter="url(#cardShadow)" d="M54,105 H726 A14,14 0 0 1 740,119 V531 A14,14 0 0 1 726,545 H54 A14,14 0 0 1 40,531 V119 A14,14 0 0 1 54,105 Z" />
+    <text x="70" y="140" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="22" font-weight="bold" fill="#1E293B">快速启动步骤</text>
+    <g transform="translate(70, 165)">
+      
+      <circle cx="18" cy="18" r="18" fill="#1e40af" />
+      <text x="18" y="24" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="16" font-weight="bold" fill="#FFFFFF">1</text>
+      <text x="50" y="18" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="16" font-weight="bold" fill="#1E293B">前置条件</text>
+      <text x="50" y="40" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="14" fill="#64748B">Node.js 18+ · npm · 微信开发者工具（小程序可选）</text>
+      
+      <circle cx="18" cy="85" r="18" fill="#3b82f6" />
+      <text x="18" y="91" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="16" font-weight="bold" fill="#FFFFFF">2</text>
+      <text x="50" y="85" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="16" font-weight="bold" fill="#1E293B">安装依赖</text>
+      <text x="50" y="107" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="14" fill="#64748B">npm install</text>
+      
+      <circle cx="18" cy="152" r="18" fill="#0d9488" />
+      <text x="18" y="158" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="16" font-weight="bold" fill="#FFFFFF">3</text>
+      <text x="50" y="152" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="16" font-weight="bold" fill="#1E293B">启动开发服务</text>
+      <text x="50" y="174" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="14" fill="#64748B">npm run dev → Vite :5173 + server.js :3001 并发启动</text>
+      <text x="50" y="195" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="13" fill="#94A3B8">或分别启动：npm run server（仅后端）</text>
+      
+      <circle cx="18" cy="230" r="18" fill="#10B981" />
+      <text x="18" y="236" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="16" font-weight="bold" fill="#FFFFFF">4</text>
+      <text x="50" y="230" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="16" font-weight="bold" fill="#1E293B">验证后端</text>
+      <text x="50" y="252" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="14" fill="#64748B">curl http://localhost:3001/api/health</text>
+      <text x="50" y="273" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="13" fill="#94A3B8">→ {"success":true,"data":{"service":"attendance-api"}}</text>
+      
+      <circle cx="18" cy="308" r="18" fill="#F59E0B" />
+      <text x="18" y="314" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="16" font-weight="bold" fill="#FFFFFF">5</text>
+      <text x="50" y="308" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="16" font-weight="bold" fill="#1E293B">浏览器访问</text>
+      <text x="50" y="330" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="14" fill="#64748B">http://localhost:5173 · 使用 admin / 123456 登录</text>
+    </g>
+  </g>
+  
+  <g id="right-section">
+    <path fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" filter="url(#cardShadow)" d="M774,105 H1226 A14,14 0 0 1 1240,119 V291 A14,14 0 0 1 1226,305 H774 A14,14 0 0 1 760,291 V119 A14,14 0 0 1 774,105 Z" />
+    
+  <g transform="translate(785.0, 125.0) scale(1.375)" fill="#1e40af">
+    <path d="M0 1H6L9 4H16V14H0V1Z" />
+  </g>
+    <text x="815" y="142" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="18" font-weight="bold" fill="#1E293B">项目结构</text>
+    <g transform="translate(785, 160)">
+      <text x="0" y="16" font-family="Consolas, Courier New, monospace" font-size="14" fill="#1e40af">server.js</text>
+      <text x="110" y="16" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="14" fill="#64748B">单体 API (~80端点)</text>
+      <text x="0" y="42" font-family="Consolas, Courier New, monospace" font-size="14" fill="#1e40af">src/</text>
+      <text x="110" y="42" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="14" fill="#64748B">React Web 应用</text>
+      <text x="0" y="68" font-family="Consolas, Courier New, monospace" font-size="14" fill="#1e40af">考勤助手/</text>
+      <text x="110" y="68" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="14" fill="#64748B">uni-app 小程序</text>
+      <text x="0" y="94" font-family="Consolas, Courier New, monospace" font-size="14" fill="#1e40af">microservices/</text>
+      <text x="110" y="94" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="14" fill="#64748B">Spring Cloud 集群</text>
+      <text x="0" y="120" font-family="Consolas, Courier New, monospace" font-size="14" fill="#1e40af">docs/</text>
+      <text x="110" y="120" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="14" fill="#64748B">工程文档</text>
+    </g>
+    <path fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" filter="url(#cardShadow)" d="M774,320 H1226 A14,14 0 0 1 1240,334 V496 A14,14 0 0 1 1226,510 H774 A14,14 0 0 1 760,496 V334 A14,14 0 0 1 774,320 Z" />
+    
+  <g transform="translate(785.0, 340.0) scale(1.375)" fill="#0d9488">
+    <path d="M0.792725 12.2929L5.08562 8.00002L0.792725 3.70712L2.20694 2.29291L7.91405 8.00002L2.20694 13.7071L0.792725 12.2929Z" />
+    <path d="M7.00006 15H15.0001V13H7.00006V15Z" />
+  </g>
+    <text x="815" y="357" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="18" font-weight="bold" fill="#1E293B">开发脚本</text>
+    <g transform="translate(785, 375)">
+      <text x="0" y="16" font-family="Consolas, Courier New, monospace" font-size="14" font-weight="bold" fill="#1E293B">npm run dev</text>
+      <text x="185" y="16" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="14" fill="#64748B">Vite + server.js 并发</text>
+      <text x="0" y="42" font-family="Consolas, Courier New, monospace" font-size="14" font-weight="bold" fill="#1E293B">npm run server</text>
+      <text x="185" y="42" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="14" fill="#64748B">仅启动后端</text>
+      <text x="0" y="68" font-family="Consolas, Courier New, monospace" font-size="14" font-weight="bold" fill="#1E293B">npm run build</text>
+      <text x="185" y="68" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="14" fill="#64748B">Web 生产构建</text>
+      <text x="0" y="94" font-family="Consolas, Courier New, monospace" font-size="14" font-weight="bold" fill="#1E293B">npm run scan:fetch</text>
+      <text x="185" y="94" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="14" fill="#64748B">检查是否绕过 apiClient</text>
+      <text x="0" y="120" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="13" fill="#94A3B8">API 文档页：http://localhost:3001/</text>
+    </g>
+  </g>
+  <g id="footer">
+    <text x="1220" y="705" text-anchor="end" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="11" fill="#94A3B8">企业考勤管理系统 · 部署运维</text>
+  </g>
+</svg>

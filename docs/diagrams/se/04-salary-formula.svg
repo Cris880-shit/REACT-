@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 900" width="1920" height="900">
+<defs>
+<filter id="s" x="-5%" y="-5%" width="115%" height="115%"><feDropShadow dx="1" dy="2" stdDeviation="3" flood-color="#00000020"/></filter>
+<marker id="ag" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto"><polygon points="0 0, 10 3.5, 0 7" fill="#059669"/></marker>
+<marker id="ar" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto"><polygon points="0 0, 10 3.5, 0 7" fill="#dc2626"/></marker>
+<marker id="ab" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto"><polygon points="0 0, 10 3.5, 0 7" fill="#2563eb"/></marker>
+</defs>
+<rect width="1920" height="900" fill="#f8fafc"/>
+<text x="960" y="38" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="22" font-weight="bold" fill="#1e293b">企业考勤管理系统 - 薪资计算公式与满勤奖励机制</text>
+<rect x="30" y="55" width="980" height="820" rx="10" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1"/>
+<text x="520" y="80" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="16" fill="#1e40af" font-weight="bold">薪资计算公式</text>
+<rect x="310" y="100" width="420" height="48" rx="8" fill="#1e40af" filter="url(#s)"/>
+<text x="520" y="130" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="16" fill="#ffffff" font-weight="bold">月基本工资 (employees.base_salary)</text>
+<line x1="520" y1="148" x2="520" y2="180" stroke="#1e40af" stroke-width="2"/>
+<line x1="180" y1="180" x2="860" y2="180" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="180" y1="180" x2="180" y2="200" stroke="#059669" stroke-width="1.5"/>
+<line x1="860" y1="180" x2="860" y2="200" stroke="#dc2626" stroke-width="1.5"/>
+<text x="180" y="195" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="14" fill="#059669" font-weight="bold">加项 (+)</text>
+<text x="860" y="195" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="14" fill="#dc2626" font-weight="bold">减项 (-)</text>
+<rect x="40" y="215" width="280" height="72" rx="8" fill="#f0fdf4" stroke="#10b981" stroke-width="1.5" filter="url(#s)"/>
+<text x="180" y="238" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="13" fill="#166534" font-weight="bold">已批加班费</text>
+<text x="180" y="258" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="10" fill="#475569">工作日 x1.0 | 节假日 x2.0</text>
+<text x="180" y="276" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="10" fill="#64748b">flex 类型不计入现金</text>
+<rect x="40" y="300" width="280" height="55" rx="8" fill="#f0fdf4" stroke="#10b981" stroke-width="1.5" filter="url(#s)"/>
+<text x="180" y="322" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="13" fill="#166534" font-weight="bold">满勤奖励 (200-300元)</text>
+<text x="180" y="344" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="10" fill="#475569">基础200 + 连续x20/月 (上限300)</text>
+<rect x="700" y="215" width="290" height="45" rx="8" fill="#fef2f2" stroke="#fca5a5" stroke-width="1.5" filter="url(#s)"/>
+<text x="845" y="243" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="12" fill="#991b1b" font-weight="bold">迟到扣款: 175元 x 迟到次数</text>
+<rect x="700" y="272" width="290" height="45" rx="8" fill="#fef2f2" stroke="#fca5a5" stroke-width="1.5" filter="url(#s)"/>
+<text x="845" y="300" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="12" fill="#991b1b" font-weight="bold">缺勤扣款: 200元 x 缺勤天数</text>
+<rect x="700" y="329" width="290" height="45" rx="8" fill="#fef2f2" stroke="#fca5a5" stroke-width="1.5" filter="url(#s)"/>
+<text x="845" y="357" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="12" fill="#991b1b" font-weight="bold">早退扣款: 175元 x 早退次数</text>
+<rect x="700" y="386" width="290" height="45" rx="8" fill="#fef2f2" stroke="#fca5a5" stroke-width="1.5" filter="url(#s)"/>
+<text x="845" y="414" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="12" fill="#991b1b" font-weight="bold">请假扣款: 150元 x 请假工作日</text>
+<rect x="100" y="450" width="840" height="70" rx="10" fill="#1e293b" filter="url(#s)"/>
+<text x="520" y="476" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="13" fill="#fbbf24" font-weight="bold">预计收入 = 基本工资 + 加班费 + 满勤奖励</text>
+<text x="520" y="502" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="13" fill="#f87171">- 迟到扣款 - 缺勤扣款 - 早退扣款 - 请假扣款</text>
+<line x1="180" y1="355" x2="350" y2="448" stroke="#059669" stroke-width="2" marker-end="url(#ag)"/>
+<line x1="845" y1="431" x2="650" y2="448" stroke="#dc2626" stroke-width="2" marker-end="url(#ar)"/>
+<rect x="250" y="540" width="540" height="40" rx="8" fill="#eff6ff" stroke="#3b82f6" stroke-width="1.5"/>
+<text x="520" y="565" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="12" fill="#1e40af" font-weight="bold">upsert payroll_snapshots (持久化月薪快照)</text>
+<rect x="100" y="600" width="840" height="90" rx="8" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1"/>
+<text x="520" y="622" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="12" fill="#1e293b" font-weight="bold">调用入口</text>
+<text x="520" y="646" font-family="Consolas, monospace" font-size="11" fill="#334155">GET /api/employee/dashboard-insights | GET /api/payroll</text>
+<text x="520" y="670" font-family="Consolas, monospace" font-size="11" fill="#334155">buildMonthlySettlementRows (Excel) | computeMonthlyPayrollBreakdown</text>
+<rect x="1040" y="55" width="850" height="820" rx="10" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1"/>
+<text x="1465" y="80" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="16" fill="#166534" font-weight="bold">满勤判定逻辑</text>
+<rect x="1060" y="100" width="810" height="175" rx="8" fill="#f0fdf4" stroke="#86efac" stroke-width="1.5"/>
+<text x="1465" y="125" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="14" fill="#166534" font-weight="bold">满勤条件 (当月已结束且全部满足)</text>
+<text x="1080" y="150" font-family="Microsoft YaHei, sans-serif" font-size="13" fill="#166534">V  无迟到记录</text>
+<text x="1080" y="175" font-family="Microsoft YaHei, sans-serif" font-size="13" fill="#166534">V  无缺勤记录</text>
+<text x="1080" y="200" font-family="Microsoft YaHei, sans-serif" font-size="13" fill="#166534">V  无异常早退记录</text>
+<text x="1080" y="225" font-family="Microsoft YaHei, sans-serif" font-size="13" fill="#166534">V  无已批准请假</text>
+<text x="1080" y="255" font-family="Microsoft YaHei, sans-serif" font-size="13" fill="#dc2626">X  任一条件不满足: 满勤奖励 = 0</text>
+<rect x="1060" y="290" width="810" height="120" rx="8" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.5"/>
+<text x="1465" y="315" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="14" fill="#1e40af" font-weight="bold">连续满勤计算</text>
+<text x="1080" y="342" font-family="Consolas, monospace" font-size="11" fill="#334155">isMonthFullAttendance(employeeId, month) - 判断当月是否满勤</text>
+<text x="1080" y="368" font-family="Consolas, monospace" font-size="11" fill="#334155">countConsecutiveFullAttendanceMonths(employeeId, month) - 向前追溯连续满勤月数 N</text>
+<text x="1080" y="394" font-family="Consolas, monospace" font-size="11" fill="#334155">fullAttendanceBonus = min(200 + N x 20, 300)</text>
+<rect x="1060" y="425" width="810" height="95" rx="8" fill="#fef3c7" stroke="#fcd34d" stroke-width="1.5"/>
+<text x="1465" y="450" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="13" fill="#92400e" font-weight="bold">满勤奖励示例</text>
+<text x="1080" y="475" font-family="Microsoft YaHei, sans-serif" font-size="12" fill="#475569">第1月: 200 | 第2月: 220 | 第3月: 240 | 第4月: 260 | 第5月: 280 | 第6月+: 300 (上限)</text>
+<text x="1080" y="500" font-family="Microsoft YaHei, sans-serif" font-size="12" fill="#475569">若某月非满勤: 连续中断, 次月从头开始 (200元)</text>
+<rect x="1060" y="535" width="810" height="185" rx="8" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1"/>
+<text x="1465" y="560" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="14" fill="#1e293b" font-weight="bold">核心计算函数链</text>
+<text x="1080" y="585" font-family="Consolas, monospace" font-size="11" fill="#334155">fetchMonthAttendanceRecords() - 获取当月考勤数据</text>
+<text x="1080" y="609" font-family="Consolas, monospace" font-size="11" fill="#334155">summarizeMonthlyAttendanceCharges() - 汇总迟到/缺勤/早退次数</text>
+<text x="1080" y="633" font-family="Consolas, monospace" font-size="11" fill="#334155">countApprovedLeaveWorkdaysInMonth() - 统计已批准请假工作日</text>
+<text x="1080" y="657" font-family="Consolas, monospace" font-size="11" fill="#334155">getMonthApprovedOvertimeCash() - 计算已批加班费</text>
+<text x="1080" y="681" font-family="Consolas, monospace" font-size="11" fill="#334155">calculateFullAttendanceBonus() - 计算满勤奖励 (0-300)</text>
+<text x="1080" y="705" font-family="Consolas, monospace" font-size="11" fill="#334155">computeMonthlyPayrollBreakdown() - 组装完整薪资分解</text>
+<rect x="1060" y="735" width="810" height="120" rx="8" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1"/>
+<text x="1465" y="760" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="13" fill="#1e293b" font-weight="bold">可配置参数 (system_settings 表)</text>
+<text x="1080" y="785" font-family="Consolas, monospace" font-size="11" fill="#64748b">late_deduction: 175 | absence_deduction: 200 | early_leave_deduction: 175</text>
+<text x="1080" y="807" font-family="Consolas, monospace" font-size="11" fill="#64748b">leave_deduction_per_day: 150 | full_attendance_base: 200</text>
+<text x="1080" y="829" font-family="Consolas, monospace" font-size="11" fill="#64748b">full_attendance_step: 20 | full_attendance_max: 300</text>
+<text x="1080" y="851" font-family="Consolas, monospace" font-size="11" fill="#64748b">getPayrollSettings() 读取，支持运营人员后台修改</text>
+</svg>

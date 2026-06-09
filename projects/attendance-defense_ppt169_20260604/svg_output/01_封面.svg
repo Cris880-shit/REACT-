@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <defs>
+    <linearGradient id="coverBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e40af"/>
+      <stop offset="100%" stop-color="#3b82f6"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="80%" cy="20%" r="50%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.1"/>
+      <stop offset="100%" stop-color="#1e40af" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <g id="cover-bg">
+    <rect width="1280" height="720" fill="url(#coverBg)"/>
+    <circle cx="1024" cy="144" r="360" fill="url(#glow)"/>
+    <circle cx="200" cy="600" r="200" fill="#FFFFFF" fill-opacity="0.04"/>
+  </g>
+  <g id="cover-decor">
+    <line x1="640" y1="280" x2="640" y2="280" stroke="#FFFFFF" stroke-opacity="0" stroke-width="2"/>
+    <rect x="440" y="300" width="400" height="2" rx="1" fill="#FFFFFF" fill-opacity="0.3"/>
+    <rect x="490" y="310" width="300" height="2" rx="1" fill="#0d9488" fill-opacity="0.6"/>
+  </g>
+  <g id="cover-title">
+    <text x="640" y="370" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="60" font-weight="bold" fill="#FFFFFF">企业考勤管理系统</text>
+    <text x="640" y="440" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="28" fill="#FFFFFF" fill-opacity="0.85">功能与技术综合展示</text>
+  </g>
+  <g id="cover-footer">
+    <text x="640" y="650" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="18" fill="#FFFFFF" fill-opacity="0.6">2026.06</text>
+  </g>
+</svg>

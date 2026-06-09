@@ -1,0 +1,137 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 900" width="1920" height="900">
+<defs><filter id="s" x="-5%" y="-5%" width="115%" height="115%"><feDropShadow dx="1" dy="2" stdDeviation="3" flood-color="#00000020"/></filter></defs>
+<rect width="1920" height="900" fill="#f8fafc"/>
+<text x="960" y="40" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="24" font-weight="bold" fill="#1e293b">微服务与部署架构图</text>
+<rect x="30" y="62" width="920" height="430" rx="10" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.5"/>
+<text x="490" y="90" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="16" fill="#1e40af" font-weight="bold">单体部署 (主联调路径)</text>
+<rect x="50" y="110" width="880" height="62" rx="6" fill="#ffffff" stroke="#bfdbfe" stroke-width="1.5" filter="url(#s)"/>
+<rect x="50" y="110" width="8" height="62" rx="4" fill="#1e40af"/>
+<text x="70" y="132" font-family="Microsoft YaHei, sans-serif" font-size="13" fill="#1e40af" font-weight="bold">Step 1: npm install</text>
+<text x="70" y="154" font-family="Microsoft YaHei, sans-serif" font-size="11" fill="#64748b">安装所有 Node.js 依赖 (React + Express + SQLite)</text>
+<rect x="50" y="182" width="880" height="62" rx="6" fill="#ffffff" stroke="#bfdbfe" stroke-width="1.5" filter="url(#s)"/>
+<rect x="50" y="182" width="8" height="62" rx="4" fill="#2563eb"/>
+<text x="70" y="204" font-family="Microsoft YaHei, sans-serif" font-size="13" fill="#2563eb" font-weight="bold">Step 2: npm run server (node server.js)</text>
+<text x="70" y="226" font-family="Microsoft YaHei, sans-serif" font-size="11" fill="#64748b">Express 5 启动于 :3001, SQLite company.db 自动建表+种子数据</text>
+<rect x="50" y="254" width="880" height="62" rx="6" fill="#ffffff" stroke="#bfdbfe" stroke-width="1.5" filter="url(#s)"/>
+<rect x="50" y="254" width="8" height="62" rx="4" fill="#1d4ed8"/>
+<text x="70" y="276" font-family="Microsoft YaHei, sans-serif" font-size="13" fill="#1d4ed8" font-weight="bold">Step 3: npm run dev (concurrently)</text>
+<text x="70" y="298" font-family="Microsoft YaHei, sans-serif" font-size="11" fill="#64748b">Vite :5173 + server.js :3001 并发, 浏览器 http://localhost:5173</text>
+<rect x="50" y="326" width="880" height="62" rx="6" fill="#ffffff" stroke="#bfdbfe" stroke-width="1.5" filter="url(#s)"/>
+<rect x="50" y="326" width="8" height="62" rx="4" fill="#1e3a8a"/>
+<text x="70" y="348" font-family="Microsoft YaHei, sans-serif" font-size="13" fill="#1e3a8a" font-weight="bold">Step 4: curl /api/health 验证</text>
+<text x="70" y="370" font-family="Microsoft YaHei, sans-serif" font-size="11" fill="#64748b">返回 {"success":true,"code":200,"data":{"service":"attendance-api"}}</text>
+<rect x="50" y="398" width="880" height="62" rx="6" fill="#ffffff" stroke="#bfdbfe" stroke-width="1.5" filter="url(#s)"/>
+<rect x="50" y="398" width="8" height="62" rx="4" fill="#172554"/>
+<text x="70" y="420" font-family="Microsoft YaHei, sans-serif" font-size="13" fill="#172554" font-weight="bold">演示账号</text>
+<text x="70" y="442" font-family="Microsoft YaHei, sans-serif" font-size="11" fill="#64748b">admin/123456 | 王五/123456 | 钱七/123456(休假中) | 孙八/123456(产假中)</text>
+<rect x="50" y="475" width="880" height="18" rx="3" fill="#fee2e2"/>
+<text x="490" y="488" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="10" fill="#991b1b">Windows端口占用: netstat -ano | findstr :3001 to taskkill /PID xxx /F | 生产注意: JWT密钥/密码哈希/HTTPS</text>
+<rect x="970" y="62" width="920" height="430" rx="10" fill="#faf5ff" stroke="#d8b4fe" stroke-width="1.5"/>
+<text x="1430" y="90" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="16" fill="#7c3aed" font-weight="bold">微服务部署 (可选演示)</text>
+<rect x="990" y="110" width="880" height="42" rx="5" fill="#ffffff" stroke="#e9d5ff" stroke-width="0.5"/>
+<text x="1002" y="128" font-family="Consolas, monospace" font-size="11" fill="#7c3aed" font-weight="bold">docker compose up -d redis nacos</text>
+<text x="1002" y="144" font-family="Microsoft YaHei, sans-serif" font-size="10" fill="#a78bfa">启动 Redis(:6379) + Nacos(:8848), 等待healthy</text>
+<rect x="990" y="160" width="880" height="42" rx="5" fill="#faf5ff" stroke="#e9d5ff" stroke-width="0.5"/>
+<text x="1002" y="178" font-family="Consolas, monospace" font-size="11" fill="#7c3aed" font-weight="bold">cd microservices &amp;&amp; mvn clean package -DskipTests</text>
+<text x="1002" y="194" font-family="Microsoft YaHei, sans-serif" font-size="10" fill="#a78bfa">编译 user/attendance/salary 三个 Spring Boot JAR</text>
+<rect x="990" y="210" width="880" height="42" rx="5" fill="#ffffff" stroke="#e9d5ff" stroke-width="0.5"/>
+<text x="1002" y="228" font-family="Consolas, monospace" font-size="11" fill="#7c3aed" font-weight="bold">java -jar user-service.jar (:8081)</text>
+<text x="1002" y="244" font-family="Microsoft YaHei, sans-serif" font-size="10" fill="#a78bfa">H2 DB, /api/login, /api/employees, /api/leaves/apply</text>
+<rect x="990" y="260" width="880" height="42" rx="5" fill="#faf5ff" stroke="#e9d5ff" stroke-width="0.5"/>
+<text x="1002" y="278" font-family="Consolas, monospace" font-size="11" fill="#7c3aed" font-weight="bold">java -jar attendance-service.jar (:8082)</text>
+<text x="1002" y="294" font-family="Microsoft YaHei, sans-serif" font-size="10" fill="#a78bfa">H2 DB, /api/attendance/punch, /api/requests/correction</text>
+<rect x="990" y="310" width="880" height="42" rx="5" fill="#ffffff" stroke="#e9d5ff" stroke-width="0.5"/>
+<text x="1002" y="328" font-family="Consolas, monospace" font-size="11" fill="#7c3aed" font-weight="bold">java -jar salary-service.jar (:8083)</text>
+<text x="1002" y="344" font-family="Microsoft YaHei, sans-serif" font-size="10" fill="#a78bfa">H2+Redis, /api/payroll/insights, Feign联动重算</text>
+<rect x="990" y="360" width="880" height="42" rx="5" fill="#faf5ff" stroke="#e9d5ff" stroke-width="0.5"/>
+<text x="1002" y="378" font-family="Consolas, monospace" font-size="11" fill="#7c3aed" font-weight="bold">Swagger UI (各服务 /swagger-ui.html)</text>
+<text x="1002" y="394" font-family="Microsoft YaHei, sans-serif" font-size="10" fill="#a78bfa">在线API文档与测试, OpenAPI JSON</text>
+<rect x="990" y="410" width="880" height="42" rx="5" fill="#ffffff" stroke="#e9d5ff" stroke-width="0.5"/>
+<text x="1002" y="428" font-family="Consolas, monospace" font-size="11" fill="#7c3aed" font-weight="bold">Nacos 控制台 (localhost:8848/nacos)</text>
+<text x="1002" y="444" font-family="Microsoft YaHei, sans-serif" font-size="10" fill="#a78bfa">查看3个服务实例注册状态</text>
+<rect x="30" y="515" width="1860" height="145" rx="10" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="960" y="542" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="15" fill="#334155" font-weight="bold">Docker Compose 服务编排 (docker-compose.yml)</text>
+<rect x="50" y="558" width="350" height="85" rx="8" fill="#ffffff" stroke="#dc2626" stroke-width="2" filter="url(#s)"/>
+<rect x="50" y="558" width="350" height="28" rx="8" fill="#dc2626"/>
+<rect x="50" y="578" width="350" height="8" fill="#dc2626"/>
+<text x="225" y="578" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="13" fill="#ffffff" font-weight="bold">redis</text>
+<text x="60" y="608" font-family="Consolas, monospace" font-size="10" fill="#64748b">redis:7-alpine  |  端口: :6379</text>
+<text x="60" y="628" font-family="Microsoft YaHei, sans-serif" font-size="10" fill="#475569">薪资缓存</text>
+<rect x="420" y="558" width="350" height="85" rx="8" fill="#ffffff" stroke="#7c3aed" stroke-width="2" filter="url(#s)"/>
+<rect x="420" y="558" width="350" height="28" rx="8" fill="#7c3aed"/>
+<rect x="420" y="578" width="350" height="8" fill="#7c3aed"/>
+<text x="595" y="578" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="13" fill="#ffffff" font-weight="bold">nacos</text>
+<text x="430" y="608" font-family="Consolas, monospace" font-size="10" fill="#64748b">nacos:v2.3.2  |  端口: :8848</text>
+<text x="430" y="628" font-family="Microsoft YaHei, sans-serif" font-size="10" fill="#475569">注册中心</text>
+<rect x="790" y="558" width="350" height="85" rx="8" fill="#ffffff" stroke="#2563eb" stroke-width="2" filter="url(#s)"/>
+<rect x="790" y="558" width="350" height="28" rx="8" fill="#2563eb"/>
+<rect x="790" y="578" width="350" height="8" fill="#2563eb"/>
+<text x="965" y="578" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="13" fill="#ffffff" font-weight="bold">user-service</text>
+<text x="800" y="608" font-family="Consolas, monospace" font-size="10" fill="#64748b">Spring Boot  |  端口: :8081</text>
+<text x="800" y="628" font-family="Microsoft YaHei, sans-serif" font-size="10" fill="#475569">用户/登录</text>
+<text x="800" y="640" font-family="Microsoft YaHei, sans-serif" font-size="9" fill="#94a3b8">depends_on: nacos (healthy) + redis</text>
+<rect x="1160" y="558" width="350" height="85" rx="8" fill="#ffffff" stroke="#059669" stroke-width="2" filter="url(#s)"/>
+<rect x="1160" y="558" width="350" height="28" rx="8" fill="#059669"/>
+<rect x="1160" y="578" width="350" height="8" fill="#059669"/>
+<text x="1335" y="578" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="13" fill="#ffffff" font-weight="bold">attendance-service</text>
+<text x="1170" y="608" font-family="Consolas, monospace" font-size="10" fill="#64748b">Spring Boot  |  端口: :8082</text>
+<text x="1170" y="628" font-family="Microsoft YaHei, sans-serif" font-size="10" fill="#475569">考勤/补卡</text>
+<text x="1170" y="640" font-family="Microsoft YaHei, sans-serif" font-size="9" fill="#94a3b8">depends_on: nacos (healthy) + redis</text>
+<rect x="1530" y="558" width="350" height="85" rx="8" fill="#ffffff" stroke="#ea580c" stroke-width="2" filter="url(#s)"/>
+<rect x="1530" y="558" width="350" height="28" rx="8" fill="#ea580c"/>
+<rect x="1530" y="578" width="350" height="8" fill="#ea580c"/>
+<text x="1705" y="578" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="13" fill="#ffffff" font-weight="bold">salary-service</text>
+<text x="1540" y="608" font-family="Consolas, monospace" font-size="10" fill="#64748b">Spring Boot  |  端口: :8083</text>
+<text x="1540" y="628" font-family="Microsoft YaHei, sans-serif" font-size="10" fill="#475569">薪资/重算</text>
+<text x="1540" y="640" font-family="Microsoft YaHei, sans-serif" font-size="9" fill="#94a3b8">depends_on: nacos (healthy) + redis</text>
+<rect x="30" y="680" width="1860" height="200" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="960" y="708" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="15" fill="#1e293b" font-weight="bold">单体 vs 微服务 能力对比</text>
+<rect x="50" y="720" width="160" height="26" rx="3" fill="#1e293b"/>
+<rect x="210" y="720" width="820" height="26" rx="3" fill="#1e293b"/>
+<rect x="1030" y="720" width="840" height="26" rx="3" fill="#1e293b"/>
+<text x="130" y="738" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="11" fill="#ffffff" font-weight="bold">对比项</text>
+<text x="620" y="738" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="11" fill="#ffffff" font-weight="bold">单体 server.js (生产级)</text>
+<text x="1450" y="738" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="11" fill="#ffffff" font-weight="bold">微服务集群 (演示)</text>
+<rect x="50" y="750" width="160" height="18" rx="2" fill="#f8fafc"/>
+<rect x="210" y="750" width="820" height="18" rx="2" fill="#f8fafc"/>
+<rect x="1030" y="750" width="840" height="18" rx="2" fill="#f8fafc"/>
+<text x="130" y="763" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="10.5" fill="#334155" font-weight="bold">数据库</text>
+<text x="218" y="763" font-family="Microsoft YaHei, sans-serif" font-size="10.5" fill="#2563eb">SQLite 共享 (company.db)</text>
+<text x="1038" y="763" font-family="Microsoft YaHei, sans-serif" font-size="10.5" fill="#7c3aed">各服务 H2 独立</text>
+<rect x="50" y="768" width="160" height="18" rx="2" fill="#ffffff"/>
+<rect x="210" y="768" width="820" height="18" rx="2" fill="#ffffff"/>
+<rect x="1030" y="768" width="840" height="18" rx="2" fill="#ffffff"/>
+<text x="130" y="781" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="10.5" fill="#334155" font-weight="bold">批量运维</text>
+<text x="218" y="781" font-family="Microsoft YaHei, sans-serif" font-size="10.5" fill="#2563eb">checkIn / late / reset</text>
+<text x="1038" y="781" font-family="Microsoft YaHei, sans-serif" font-size="10.5" fill="#7c3aed">checkIn / absent / reset (行为差异)</text>
+<rect x="50" y="786" width="160" height="18" rx="2" fill="#f8fafc"/>
+<rect x="210" y="786" width="820" height="18" rx="2" fill="#f8fafc"/>
+<rect x="1030" y="786" width="840" height="18" rx="2" fill="#f8fafc"/>
+<text x="130" y="799" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="10.5" fill="#334155" font-weight="bold">申诉/加班/早退</text>
+<text x="218" y="799" font-family="Microsoft YaHei, sans-serif" font-size="10.5" fill="#2563eb">完整实现 (5类申请+5类审批)</text>
+<text x="1038" y="799" font-family="Microsoft YaHei, sans-serif" font-size="10.5" fill="#7c3aed">未拆分实现</text>
+<rect x="50" y="804" width="160" height="18" rx="2" fill="#ffffff"/>
+<rect x="210" y="804" width="820" height="18" rx="2" fill="#ffffff"/>
+<rect x="1030" y="804" width="840" height="18" rx="2" fill="#ffffff"/>
+<text x="130" y="817" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="10.5" fill="#334155" font-weight="bold">满勤/请假扣款</text>
+<text x="218" y="817" font-family="Microsoft YaHei, sans-serif" font-size="10.5" fill="#2563eb">system_settings 参数化 (7项可配置)</text>
+<text x="1038" y="817" font-family="Microsoft YaHei, sans-serif" font-size="10.5" fill="#7c3aed">简化扣款模型</text>
+<rect x="50" y="822" width="160" height="18" rx="2" fill="#f8fafc"/>
+<rect x="210" y="822" width="820" height="18" rx="2" fill="#f8fafc"/>
+<rect x="1030" y="822" width="840" height="18" rx="2" fill="#f8fafc"/>
+<text x="130" y="835" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="10.5" fill="#334155" font-weight="bold">部门出勤看板</text>
+<text x="218" y="835" font-family="Microsoft YaHei, sans-serif" font-size="10.5" fill="#2563eb">ECharts 环形图 + 颜色分级</text>
+<text x="1038" y="835" font-family="Microsoft YaHei, sans-serif" font-size="10.5" fill="#7c3aed">未实现</text>
+<rect x="50" y="840" width="160" height="18" rx="2" fill="#ffffff"/>
+<rect x="210" y="840" width="820" height="18" rx="2" fill="#ffffff"/>
+<rect x="1030" y="840" width="840" height="18" rx="2" fill="#ffffff"/>
+<text x="130" y="853" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="10.5" fill="#334155" font-weight="bold">小程序联调</text>
+<text x="218" y="853" font-family="Microsoft YaHei, sans-serif" font-size="10.5" fill="#2563eb">主路径 (局域网IP)</text>
+<text x="1038" y="853" font-family="Microsoft YaHei, sans-serif" font-size="10.5" fill="#7c3aed">未对接</text>
+<rect x="50" y="858" width="160" height="18" rx="2" fill="#f8fafc"/>
+<rect x="210" y="858" width="820" height="18" rx="2" fill="#f8fafc"/>
+<rect x="1030" y="858" width="840" height="18" rx="2" fill="#f8fafc"/>
+<text x="130" y="871" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="10.5" fill="#334155" font-weight="bold">服务发现</text>
+<text x="218" y="871" font-family="Microsoft YaHei, sans-serif" font-size="10.5" fill="#2563eb">N/A (单体)</text>
+<text x="1038" y="871" font-family="Microsoft YaHei, sans-serif" font-size="10.5" fill="#7c3aed">Nacos 注册中心</text>
+</svg>

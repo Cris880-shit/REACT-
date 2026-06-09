@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <g id="bg"><rect width="1280" height="720" fill="#FFFFFF"/></g>
+  <g id="header">
+    <rect x="0" y="0" width="1280" height="4" fill="#1e40af"/>
+    <text x="80" y="55" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="36" font-weight="bold" fill="#1E293B">角色与功能权限</text>
+    <text x="80" y="82" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="15" fill="#64748B">admin vs employee 权限矩阵 · JWT + RoleGuard 路由隔离 · 中间件双重校验</text>
+  </g>
+  <!-- Admin column -->
+  <g id="col-admin">
+    <rect x="60" y="110" width="560" height="330" rx="12" fill="#EEF2FF" stroke="#3b82f6" stroke-width="1"/>
+    <rect x="60" y="110" width="560" height="48" rx="12" fill="#1e40af"/>
+    <rect x="60" y="146" width="560" height="12" fill="#1e40af"/>
+    <use data-icon="chunk-filled/shield-check" x="85" y="120" width="28" height="28" fill="#FFFFFF"/>
+    <text x="125" y="142" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="22" font-weight="bold" fill="#FFFFFF">管理员 (admin)</text>
+    <g transform="translate(80, 175)">
+      <text x="0" y="24" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="16" fill="#1E293B">• 仪表盘 — 统计卡片 · 状态分布 · 异常催办</text>
+      <text x="0" y="52" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="16" fill="#1E293B">• 部门出勤看板 — ECharts 环形图 · 三级预警</text>
+      <text x="0" y="80" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="16" fill="#1E293B">• 考勤管理 — 查询 / 补卡 / 重置 / 批量运维</text>
+      <text x="0" y="108" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="16" fill="#1E293B">• 审批中心 — 五类待办统一聚合审批</text>
+      <text x="0" y="136" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="16" fill="#1E293B">• 员工/部门管理 — CRUD + 头像</text>
+      <text x="0" y="164" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="16" fill="#1E293B">• 排班设置 — 班次 / 节假日 / 员工班次分配</text>
+      <text x="0" y="192" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="16" fill="#1E293B">• 公告中心 / 月度导出 / 系统设置</text>
+    </g>
+  </g>
+  <!-- Employee column -->
+  <g id="col-employee">
+    <rect x="660" y="110" width="560" height="330" rx="12" fill="#F0FDFA" stroke="#0d9488" stroke-width="1"/>
+    <rect x="660" y="110" width="560" height="48" rx="12" fill="#0d9488"/>
+    <rect x="660" y="146" width="560" height="12" fill="#0d9488"/>
+    <use data-icon="chunk-filled/user" x="685" y="120" width="28" height="28" fill="#FFFFFF"/>
+    <text x="725" y="142" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="22" font-weight="bold" fill="#FFFFFF">普通员工 (employee)</text>
+    <g transform="translate(680, 175)">
+      <text x="0" y="24" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="16" fill="#1E293B">• 上下班打卡 — 班次宽限判定迟到/早退</text>
+      <text x="0" y="52" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="16" fill="#1E293B">• 个人月历 — 含请假覆盖 + 状态 Badge</text>
+      <text x="0" y="80" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="16" fill="#1E293B">• 请假 / 休假 / 补卡 / 早退 / 加班 / 申诉</text>
+      <text x="0" y="108" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="16" fill="#1E293B">• 薪资看板 — 预计收入 + 满勤奖励 + 扣款明细</text>
+      <text x="0" y="136" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="16" fill="#1E293B">• 消息公告 — 审批结果通知 · 未读提醒</text>
+    </g>
+  </g>
+  <!-- Auth section -->
+  <g id="auth-section">
+    <rect x="60" y="465" width="1160" height="200" rx="10" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+    <text x="80" y="495" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="bold" fill="#1e40af">鉴权与隔离机制</text>
+    <g transform="translate(80, 520)">
+      <rect x="0" y="0" width="200" height="36" rx="6" fill="#1e40af"/>
+      <text x="100" y="24" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="15" font-weight="bold" fill="#FFFFFF">authenticateToken</text>
+      <text x="230" y="24" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="16" fill="#475569">无 Token → 401 · JWT Payload 含 id / username / role</text>
+      <rect x="0" y="55" width="160" height="36" rx="6" fill="#0d9488"/>
+      <text x="80" y="79" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="15" font-weight="bold" fill="#FFFFFF">requireAdmin</text>
+      <text x="190" y="79" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="16" fill="#475569">非 admin → 403 · 保护 /api/admin/* 路由</text>
+      <rect x="0" y="110" width="200" height="36" rx="6" fill="#E2E8F0"/>
+      <text x="100" y="134" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="15" font-weight="bold" fill="#475569">RouteGuard + menus.roles</text>
+      <text x="230" y="134" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="16" fill="#475569">前端路由级隔离 · admin 不可访问员工中心 · employee → /employee-dashboard</text>
+    </g>
+  </g>
+  <g id="footer">
+    <text x="1200" y="700" text-anchor="end" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="11" fill="#94A3B8">企业考勤管理系统 · 权限设计</text>
+  </g>
+</svg>

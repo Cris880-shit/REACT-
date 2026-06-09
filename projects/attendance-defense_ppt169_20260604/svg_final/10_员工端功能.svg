@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <defs>
+    <filter id="cardShadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="4" />
+      <feOffset dx="0" dy="2" result="offsetblur" />
+      <feFlood flood-color="#0F172A" flood-opacity="0.05" result="shadowColor" />
+      <feComposite in="shadowColor" in2="offsetblur" operator="in" result="shadow" />
+      <feMerge><feMergeNode in="shadow" /><feMergeNode in="SourceGraphic" /></feMerge>
+    </filter>
+  </defs>
+  <g id="bg"><rect width="1280" height="720" fill="#F8FAFC" /></g>
+  <g id="header">
+    <rect x="0" y="0" width="1280" height="4" fill="#1e40af" />
+    <text x="60" y="55" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="36" font-weight="bold" fill="#1E293B">员工端功能</text>
+    <text x="60" y="82" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="15" fill="#64748B">打卡 · 申请 · 月历 · 薪资看板 · 消息公告 · employee 角色专属</text>
+  </g>
+  
+  <g id="card-punch" filter="url(#cardShadow)">
+    <path fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" d="M57,110 H315 A12,12 0 0 1 327,122 V273 A12,12 0 0 1 315,285 H57 A12,12 0 0 1 45,273 V122 A12,12 0 0 1 57,110 Z" />
+    
+  <g transform="translate(70.0, 130.0) scale(2.0)" fill="#1e40af">
+    <path fill-rule="evenodd" clip-rule="evenodd" d="M8 16C12.4183 16 16 12.4183 16 8C16 3.58172 12.4183 0 8 0C3.58172 0 0 3.58172 0 8C0 12.4183 3.58172 16 8 16ZM7 3V8.41421L10.2929 11.7071L11.7071 10.2929L9 7.58579V3H7Z" />
+  </g>
+    <text x="70" y="185" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="18" font-weight="bold" fill="#1E293B">上下班打卡</text>
+    <text x="70" y="212" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="14" fill="#64748B">结合班次宽限判定迟到/早退</text>
+    <text x="70" y="235" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="13" fill="#94A3B8">POST /api/attendance/clock-in-out</text>
+  </g>
+  <g id="card-calendar" filter="url(#cardShadow)">
+    <path fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" d="M359,110 H617 A12,12 0 0 1 629,122 V273 A12,12 0 0 1 617,285 H359 A12,12 0 0 1 347,273 V122 A12,12 0 0 1 359,110 Z" />
+    
+  <g transform="translate(372.0, 130.0) scale(2.0)" fill="#3b82f6">
+    <path d="M6 0H3V2H1V5H15V2H13V0H10V2H6V0Z" />
+    <path d="M15 7H1V15H15V7Z" />
+  </g>
+    <text x="372" y="185" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="18" font-weight="bold" fill="#1E293B">个人月历</text>
+    <text x="372" y="212" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="14" fill="#64748B">请假覆盖 + 状态 Badge</text>
+    <text x="372" y="235" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="13" fill="#94A3B8">GET /api/attendance/calendar</text>
+  </g>
+  <g id="card-leave" filter="url(#cardShadow)">
+    <path fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" d="M661,110 H919 A12,12 0 0 1 931,122 V273 A12,12 0 0 1 919,285 H661 A12,12 0 0 1 649,273 V122 A12,12 0 0 1 661,110 Z" />
+    
+  <g transform="translate(674.0, 130.0) scale(2.0)" fill="#0d9488">
+    <path d="M7 0H2V16H14V7H7V0Z" />
+    <path d="M9 0V5H14L9 0Z" />
+  </g>
+    <text x="674" y="185" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="18" font-weight="bold" fill="#1E293B">请假 / 休假</text>
+    <text x="674" y="212" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="14" fill="#64748B">常规 t+7天 / 续假模式</text>
+    <text x="674" y="235" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="13" fill="#94A3B8">7工作日提前 · 年假余额校验</text>
+  </g>
+  <g id="card-requests" filter="url(#cardShadow)">
+    <path fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" d="M963,110 H1221 A12,12 0 0 1 1233,122 V273 A12,12 0 0 1 1221,285 H963 A12,12 0 0 1 951,273 V122 A12,12 0 0 1 963,110 Z" />
+    
+  <g transform="translate(976.0, 130.0) scale(2.0)" fill="#8B5CF6">
+    <path d="M3 1H1V3H3V1Z" />
+    <path d="M3 5H1V7H3V5Z" />
+    <path d="M1 9H3V11H1V9Z" />
+    <path d="M3 13H1V15H3V13Z" />
+    <path d="M15 1H5V3H15V1Z" />
+    <path d="M15 5H5V7H15V5Z" />
+    <path d="M5 9H15V11H5V9Z" />
+    <path d="M15 13H5V15H15V13Z" />
+  </g>
+    <text x="976" y="185" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="18" font-weight="bold" fill="#1E293B">补卡 / 早退 / 加班</text>
+    <text x="976" y="212" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="14" fill="#64748B">提交申请 → 进入待审批</text>
+    <text x="976" y="235" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="13" fill="#94A3B8">flex / cash 加班模式</text>
+  </g>
+  <g id="card-appeal" filter="url(#cardShadow)">
+    <path fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" d="M57,310 H315 A12,12 0 0 1 327,322 V473 A12,12 0 0 1 315,485 H57 A12,12 0 0 1 45,473 V322 A12,12 0 0 1 57,310 Z" />
+    
+  <g transform="translate(70.0, 330.0) scale(2.0)" fill="#F59E0B">
+    <path d="M3 5C3 2.23858 5.23858 0 8 0C10.7614 0 13 2.23858 13 5V8L15 10V12H1V10L3 8V5Z" />
+    <path d="M7.99999 16C6.69378 16 5.58254 15.1652 5.1707 14H10.8293C10.4175 15.1652 9.30621 16 7.99999 16Z" />
+  </g>
+    <text x="70" y="385" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="18" font-weight="bold" fill="#1E293B">考勤申诉</text>
+    <text x="70" y="412" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="14" fill="#64748B">仅异常状态可申诉</text>
+    <text x="70" y="435" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="13" fill="#94A3B8">迟到 / 未打卡 / 早退</text>
+  </g>
+  <g id="card-payroll" filter="url(#cardShadow)">
+    <path fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" d="M359,310 H617 A12,12 0 0 1 629,322 V473 A12,12 0 0 1 617,485 H359 A12,12 0 0 1 347,473 V322 A12,12 0 0 1 359,310 Z" />
+    
+  <g transform="translate(372.0, 330.0) scale(2.0)" fill="#10B981">
+    <path d="M16 1H12V15H16V1Z" />
+    <path d="M6 5H10V15H6V5Z" />
+    <path d="M0 9H4V15H0V9Z" />
+  </g>
+    <text x="372" y="385" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="18" font-weight="bold" fill="#1E293B">薪资看板</text>
+    <text x="372" y="412" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="14" fill="#64748B">预计收入 + 满勤奖励 + 扣款</text>
+    <text x="372" y="435" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="13" fill="#94A3B8">GET /api/payroll</text>
+  </g>
+  <g id="card-messages" filter="url(#cardShadow)">
+    <path fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" d="M661,310 H919 A12,12 0 0 1 931,322 V473 A12,12 0 0 1 919,485 H661 A12,12 0 0 1 649,473 V322 A12,12 0 0 1 661,310 Z" />
+    
+  <g transform="translate(674.0, 330.0) scale(2.0)" fill="#EF4444">
+    <path d="M9 0V4H6.24223C6.72086 4.71505 7 5.57493 7 6.5V11H5V6.5C5 5.11929 3.88071 4 2.5 4C1.11929 4 0 5.11929 0 6.5V13H7V16H9V13H16V6.5C16 5.11929 14.8807 4 13.5 4H11V2H13V0H9Z" />
+  </g>
+    <text x="674" y="385" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="18" font-weight="bold" fill="#1E293B">消息公告</text>
+    <text x="674" y="412" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="14" fill="#64748B">审批结果 · 公告 · 催办</text>
+    <text x="674" y="435" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="13" fill="#94A3B8">未读提醒 + 已读标记</text>
+  </g>
+  <g id="card-status" filter="url(#cardShadow)">
+    <path fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" d="M963,310 H1221 A12,12 0 0 1 1233,322 V473 A12,12 0 0 1 1221,485 H963 A12,12 0 0 1 951,473 V322 A12,12 0 0 1 963,310 Z" />
+    
+  <g transform="translate(976.0, 330.0) scale(2.0)" fill="#1e40af">
+    <path fill-rule="evenodd" clip-rule="evenodd" d="M8 16L4.35009 13.3929C2.24773 11.8912 1 9.46667 1 6.88306V3L8 0L15 3V6.88306C15 9.46667 13.7523 11.8912 11.6499 13.3929L8 16ZM12.2071 5.70711L10.7929 4.29289L7 8.08579L5.20711 6.29289L3.79289 7.70711L7 10.9142L12.2071 5.70711Z" />
+  </g>
+    <text x="976" y="385" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="18" font-weight="bold" fill="#1E293B">免打卡状态</text>
+    <text x="976" y="412" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="14" fill="#64748B">ON_LEAVE / PREGNANT</text>
+    <text x="976" y="435" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="13" fill="#94A3B8">日历显示"放假/已准假"</text>
+  </g>
+  <g id="footer">
+    <text x="1220" y="705" text-anchor="end" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="11" fill="#94A3B8">企业考勤管理系统 · 员工端</text>
+  </g>
+</svg>

@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <g id="bg"><rect width="1280" height="720" fill="#FFFFFF"/></g>
+  <g id="header">
+    <rect x="0" y="0" width="1280" height="4" fill="#1e40af"/>
+    <text x="60" y="55" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="36" font-weight="bold" fill="#1E293B">技术选型总览</text>
+    <text x="60" y="82" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="15" fill="#64748B">以轻量高效为原则 · 零配置开箱即用 · 微服务作为演进方向</text>
+  </g>
+  <!-- Table -->
+  <g id="table-area" transform="translate(40, 110)">
+    <!-- Table border -->
+    <rect x="0" y="0" width="1200" height="480" fill="none" stroke="#CBD5E1" stroke-width="2" rx="8"/>
+    <!-- Header row -->
+    <rect x="0" y="0" width="1200" height="48" fill="#1e40af"/>
+    <text x="20" y="30" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="14" font-weight="bold" fill="#FFFFFF">层级</text>
+    <text x="130" y="30" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="14" font-weight="bold" fill="#FFFFFF">选型</text>
+    <text x="380" y="30" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="14" font-weight="bold" fill="#FFFFFF">版本</text>
+    <text x="530" y="30" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="14" font-weight="bold" fill="#FFFFFF">用途</text>
+    <text x="850" y="30" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="14" font-weight="bold" fill="#FFFFFF">选型理由</text>
+    <!-- Vertical lines -->
+    <line x1="120" y1="0" x2="120" y2="480" stroke="#E2E8F0" stroke-width="1"/>
+    <line x1="360" y1="0" x2="360" y2="480" stroke="#E2E8F0" stroke-width="1"/>
+    <line x1="510" y1="0" x2="510" y2="480" stroke="#E2E8F0" stroke-width="1"/>
+    <line x1="830" y1="0" x2="830" y2="480" stroke="#E2E8F0" stroke-width="1"/>
+    <!-- Row 1: Web -->
+    <rect x="0" y="48" width="1200" height="70" fill="#F8FAFC"/>
+    <text x="20" y="90" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="16" font-weight="bold" fill="#1e40af">Web 前端</text>
+    <text x="130" y="80" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="14" fill="#1E293B">React 19 + TypeScript 5.9</text>
+    <text x="130" y="100" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="12" fill="#64748B">Vite 8 + antd 6 + react-router-dom 7</text>
+    <text x="380" y="90" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="13" fill="#1E293B">19 / 5.9 / 8 / 6 / 7</text>
+    <text x="530" y="90" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="13" fill="#1E293B">SPA 管理后台 + 员工端</text>
+    <text x="850" y="80" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="13" fill="#475569">最新技术栈，HMR 极快</text>
+    <text x="850" y="100" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="12" fill="#94A3B8">antd 6 企业级组件开箱即用</text>
+    <line x1="0" y1="118" x2="1200" y2="118" stroke="#E2E8F0" stroke-width="1"/>
+    <!-- Row 2: Charts -->
+    <rect x="0" y="118" width="1200" height="56" fill="#FFFFFF"/>
+    <text x="20" y="152" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="16" font-weight="bold" fill="#1e40af">图表</text>
+    <text x="130" y="152" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="14" fill="#1E293B">ECharts + echarts-for-react</text>
+    <text x="380" y="152" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="13" fill="#1E293B">5.x</text>
+    <text x="530" y="152" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="13" fill="#1E293B">部门出勤看板环形图</text>
+    <text x="850" y="152" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="13" fill="#475569">国产图表库，动态更新+响应式</text>
+    <line x1="0" y1="174" x2="1200" y2="174" stroke="#E2E8F0" stroke-width="1"/>
+    <!-- Row 3: Mini Program -->
+    <rect x="0" y="174" width="1200" height="56" fill="#F8FAFC"/>
+    <text x="20" y="208" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="16" font-weight="bold" fill="#1e40af">小程序</text>
+    <text x="130" y="208" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="14" fill="#1E293B">uni-app Vue3</text>
+    <text x="380" y="208" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="13" fill="#1E293B">3.x</text>
+    <text x="530" y="208" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="13" fill="#1E293B">考勤助手微信小程序</text>
+    <text x="850" y="208" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="13" fill="#475569">一套代码编译多端，社区活跃</text>
+    <line x1="0" y1="230" x2="1200" y2="230" stroke="#E2E8F0" stroke-width="1"/>
+    <!-- Row 4: Backend -->
+    <rect x="0" y="230" width="1200" height="70" fill="#FFFFFF"/>
+    <text x="20" y="272" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="16" font-weight="bold" fill="#1e40af">后端</text>
+    <text x="130" y="262" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="14" fill="#1E293B">Express 5 + better-sqlite3</text>
+    <text x="130" y="282" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="12" fill="#64748B">jsonwebtoken + exceljs + multer</text>
+    <text x="380" y="272" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="13" fill="#1E293B">5 / 11.x</text>
+    <text x="530" y="272" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="13" fill="#1E293B">单体 API 约 80 端点</text>
+    <text x="850" y="262" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="13" fill="#475569">零配置，同步 API 简化事务</text>
+    <text x="850" y="282" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="12" fill="#94A3B8">exceljs 服务端生成月度报表</text>
+    <line x1="0" y1="300" x2="1200" y2="300" stroke="#E2E8F0" stroke-width="1"/>
+    <!-- Row 5: DB -->
+    <rect x="0" y="300" width="1200" height="56" fill="#F8FAFC"/>
+    <text x="20" y="334" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="16" font-weight="bold" fill="#1e40af">数据库</text>
+    <text x="130" y="334" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="14" fill="#1E293B">SQLite (单体) / H2 (微服务)</text>
+    <text x="380" y="334" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="13" fill="#1E293B">3.x / 2.x</text>
+    <text x="530" y="334" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="13" fill="#1E293B">company.db 单文件</text>
+    <text x="850" y="334" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="13" fill="#475569">零安装，单文件部署，事务支持</text>
+    <line x1="0" y1="356" x2="1200" y2="356" stroke="#E2E8F0" stroke-width="1"/>
+    <!-- Row 6: Auth -->
+    <rect x="0" y="356" width="1200" height="56" fill="#FFFFFF"/>
+    <text x="20" y="390" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="16" font-weight="bold" fill="#1e40af">鉴权</text>
+    <text x="130" y="390" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="14" fill="#1E293B">jsonwebtoken (JWT)</text>
+    <text x="380" y="390" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="13" fill="#1E293B">9.x</text>
+    <text x="530" y="390" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="13" fill="#1E293B">无状态鉴权 · 多端统一</text>
+    <text x="850" y="390" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="13" fill="#475569">Bearer Token 7天，中间件链校验</text>
+    <line x1="0" y1="412" x2="1200" y2="412" stroke="#E2E8F0" stroke-width="1"/>
+    <!-- Row 7: Microservices -->
+    <rect x="0" y="412" width="1200" height="68" fill="#F8FAFC"/>
+    <text x="20" y="446" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="16" font-weight="bold" fill="#0d9488">微服务</text>
+    <text x="130" y="446" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="14" fill="#1E293B">Spring Boot + Spring Cloud</text>
+    <text x="380" y="446" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="13" fill="#1E293B">3.x / 2023</text>
+    <text x="530" y="446" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="13" fill="#1E293B">Nacos + OpenFeign + Redis</text>
+    <text x="850" y="446" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="13" fill="#475569">演示服务注册发现与跨服务调用</text>
+  </g>
+  <g id="footer">
+    <text x="1220" y="705" text-anchor="end" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="11" fill="#94A3B8">企业考勤管理系统 · 技术选型</text>
+  </g>
+</svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <g id="bg"><rect width="1280" height="720" fill="#FFFFFF" /></g>
+  <g id="header">
+    <rect x="0" y="0" width="1280" height="4" fill="#1e40af" />
+    <text x="60" y="55" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="36" font-weight="bold" fill="#1E293B">前端与 API 架构</text>
+    <text x="60" y="82" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="15" fill="#64748B">React 模块划分 · 约 80 端点 · 10 业务域 · 统一 apiClient.ts</text>
+  </g>
+  
+  <g id="diagram-top">
+    <path fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1" d="M40,100 H1240 A10,10 0 0 1 1250,110 V315 A10,10 0 0 1 1240,325 H40 A10,10 0 0 1 30,315 V110 A10,10 0 0 1 40,100 Z" />
+    <image href="../images/02-react-frontend-modules.svg" x="50" y="108" width="1180" height="210" preserveAspectRatio="xMidYMid meet" />
+  </g>
+  
+  <g id="diagram-bottom">
+    <path fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1" d="M40,340 H1240 A10,10 0 0 1 1250,350 V555 A10,10 0 0 1 1240,565 H40 A10,10 0 0 1 30,555 V350 A10,10 0 0 1 40,340 Z" />
+    <image href="../images/03-monolith-api-domains.svg" x="50" y="348" width="1180" height="210" preserveAspectRatio="xMidYMid meet" />
+  </g>
+  
+  <g id="key-points">
+    <path fill="#EEF2FF" d="M38,580 H1242 A8,8 0 0 1 1250,588 V612 A8,8 0 0 1 1242,620 H38 A8,8 0 0 1 30,612 V588 A8,8 0 0 1 38,580 Z" />
+    <text x="640" y="606" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="15" fill="#1e40af">
+      10 业务域：认证 · 员工/部门 · 考勤 · 看板 · 申请 · 审批 · 薪资 · 消息/公告 · 报表 · 健康检查  |  统一入口 apiClient.ts → JWT Bearer · 401/403 自动处理
+    </text>
+  </g>
+  <g id="footer">
+    <text x="1220" y="705" text-anchor="end" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="11" fill="#94A3B8">企业考勤管理系统 · 前端与API架构</text>
+  </g>
+</svg>

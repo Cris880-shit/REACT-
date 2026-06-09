@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 900" width="1920" height="900">
+<defs>
+<filter id="s" x="-5%" y="-5%" width="115%" height="115%"><feDropShadow dx="1" dy="2" stdDeviation="3" flood-color="#00000020"/></filter>
+</defs>
+<rect width="1920" height="900" fill="#f8fafc"/>
+<text x="960" y="40" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="24" font-weight="bold" fill="#1e293b">企业考勤管理系统 - 用例图</text>
+<rect x="60" y="65" width="1800" height="620" rx="12" fill="none" stroke="#3b82f6" stroke-width="2" stroke-dasharray="8,4"/>
+<text x="80" y="88" font-family="Microsoft YaHei, sans-serif" font-size="15" fill="#1e40af" font-weight="bold">企业考勤管理系统</text>
+<circle cx="180" cy="160" r="14" fill="none" stroke="#1e40af" stroke-width="2"/>
+<line x1="180" y1="174" x2="180" y2="210" stroke="#1e40af" stroke-width="2"/>
+<line x1="150" y1="188" x2="210" y2="188" stroke="#1e40af" stroke-width="2"/>
+<line x1="180" y1="210" x2="160" y2="245" stroke="#1e40af" stroke-width="2"/>
+<line x1="180" y1="210" x2="200" y2="245" stroke="#1e40af" stroke-width="2"/>
+<text x="180" y="265" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="14" fill="#1e40af" font-weight="bold">管理员</text>
+<circle cx="1740" cy="160" r="14" fill="none" stroke="#059669" stroke-width="2"/>
+<line x1="1740" y1="174" x2="1740" y2="210" stroke="#059669" stroke-width="2"/>
+<line x1="1710" y1="188" x2="1770" y2="188" stroke="#059669" stroke-width="2"/>
+<line x1="1740" y1="210" x2="1720" y2="245" stroke="#059669" stroke-width="2"/>
+<line x1="1740" y1="210" x2="1760" y2="245" stroke="#059669" stroke-width="2"/>
+<text x="1740" y="265" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="14" fill="#059669" font-weight="bold">员工</text>
+<circle cx="960" cy="750" r="14" fill="none" stroke="#7c3aed" stroke-width="2"/>
+<line x1="960" y1="764" x2="960" y2="795" stroke="#7c3aed" stroke-width="2"/>
+<line x1="930" y1="778" x2="990" y2="778" stroke="#7c3aed" stroke-width="2"/>
+<line x1="960" y1="795" x2="940" y2="815" stroke="#7c3aed" stroke-width="2"/>
+<line x1="960" y1="795" x2="980" y2="815" stroke="#7c3aed" stroke-width="2"/>
+<text x="960" y="838" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="12" fill="#7c3aed" font-weight="bold">外部系统 (timor.tech / 微信)</text>
+<ellipse cx="320" cy="110" rx="125" ry="24" fill="#eff6ff" stroke="#3b82f6" stroke-width="1.5" filter="url(#s)"/>
+<text x="320" y="114" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="11" fill="#1e40af">登录系统</text>
+<ellipse cx="320" cy="170" rx="125" ry="24" fill="#eff6ff" stroke="#3b82f6" stroke-width="1.5" filter="url(#s)"/>
+<text x="320" y="174" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="11" fill="#1e40af">仪表盘查看</text>
+<ellipse cx="320" cy="225" rx="125" ry="24" fill="#eff6ff" stroke="#3b82f6" stroke-width="1.5" filter="url(#s)"/>
+<text x="320" y="229" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="11" fill="#1e40af">考勤管理</text>
+<ellipse cx="320" cy="245" rx="125" ry="24" fill="#eff6ff" stroke="#3b82f6" stroke-width="1.5" filter="url(#s)"/>
+<text x="320" y="249" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="9" fill="#64748b">(批量运维/补卡/重置)</text>
+<ellipse cx="320" cy="295" rx="125" ry="24" fill="#eff6ff" stroke="#3b82f6" stroke-width="1.5" filter="url(#s)"/>
+<text x="320" y="299" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="11" fill="#1e40af">审批管理</text>
+<ellipse cx="320" cy="315" rx="125" ry="24" fill="#eff6ff" stroke="#3b82f6" stroke-width="1.5" filter="url(#s)"/>
+<text x="320" y="319" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="9" fill="#64748b">(请假/补卡/申诉/早退/加班)</text>
+<ellipse cx="320" cy="365" rx="125" ry="24" fill="#eff6ff" stroke="#3b82f6" stroke-width="1.5" filter="url(#s)"/>
+<text x="320" y="369" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="11" fill="#1e40af">员工与部门 CRUD</text>
+<ellipse cx="320" cy="420" rx="125" ry="24" fill="#eff6ff" stroke="#3b82f6" stroke-width="1.5" filter="url(#s)"/>
+<text x="320" y="424" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="11" fill="#1e40af">排班设置</text>
+<ellipse cx="320" cy="475" rx="125" ry="24" fill="#eff6ff" stroke="#3b82f6" stroke-width="1.5" filter="url(#s)"/>
+<text x="320" y="479" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="11" fill="#1e40af">公告发布与已读统计</text>
+<ellipse cx="320" cy="530" rx="125" ry="24" fill="#eff6ff" stroke="#3b82f6" stroke-width="1.5" filter="url(#s)"/>
+<text x="320" y="534" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="11" fill="#1e40af">月度 Excel 导出</text>
+<ellipse cx="320" cy="585" rx="125" ry="24" fill="#eff6ff" stroke="#3b82f6" stroke-width="1.5" filter="url(#s)"/>
+<text x="320" y="589" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="11" fill="#1e40af">系统设置</text>
+<ellipse cx="1600" cy="110" rx="130" ry="24" fill="#f0fdf4" stroke="#10b981" stroke-width="1.5" filter="url(#s)"/>
+<text x="1600" y="114" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="11" fill="#166534">上下班打卡</text>
+<ellipse cx="1600" cy="165" rx="130" ry="24" fill="#f0fdf4" stroke="#10b981" stroke-width="1.5" filter="url(#s)"/>
+<text x="1600" y="169" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="11" fill="#166534">请假申请 (常规/续假)</text>
+<ellipse cx="1600" cy="220" rx="130" ry="24" fill="#f0fdf4" stroke="#10b981" stroke-width="1.5" filter="url(#s)"/>
+<text x="1600" y="224" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="11" fill="#166534">休假/补卡/早退/加班申请</text>
+<ellipse cx="1600" cy="275" rx="130" ry="24" fill="#f0fdf4" stroke="#10b981" stroke-width="1.5" filter="url(#s)"/>
+<text x="1600" y="279" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="11" fill="#166534">考勤申诉</text>
+<ellipse cx="1600" cy="330" rx="130" ry="24" fill="#f0fdf4" stroke="#10b981" stroke-width="1.5" filter="url(#s)"/>
+<text x="1600" y="334" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="11" fill="#166534">个人月历查看</text>
+<ellipse cx="1600" cy="385" rx="130" ry="24" fill="#f0fdf4" stroke="#10b981" stroke-width="1.5" filter="url(#s)"/>
+<text x="1600" y="389" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="11" fill="#166534">薪资看板</text>
+<ellipse cx="1600" cy="440" rx="130" ry="24" fill="#f0fdf4" stroke="#10b981" stroke-width="1.5" filter="url(#s)"/>
+<text x="1600" y="444" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="11" fill="#166534">消息公告查看</text>
+<ellipse cx="1600" cy="495" rx="130" ry="24" fill="#f0fdf4" stroke="#10b981" stroke-width="1.5" filter="url(#s)"/>
+<text x="1600" y="499" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="11" fill="#166534">GPS 打卡 (小程序)</text>
+<ellipse cx="750" cy="660" rx="135" ry="24" fill="#faf5ff" stroke="#7c3aed" stroke-width="1.5" filter="url(#s)"/>
+<text x="750" y="664" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="12" fill="#6b21a8">timor.tech 历法同步</text>
+<ellipse cx="1170" cy="660" rx="135" ry="24" fill="#faf5ff" stroke="#7c3aed" stroke-width="1.5" filter="url(#s)"/>
+<text x="1170" y="664" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="12" fill="#6b21a8">微信登录绑定</text>
+<line x1="208" y1="165" x2="195" y2="110" stroke="#93c5fd" stroke-width="1.2"/>
+<line x1="208" y1="165" x2="195" y2="170" stroke="#93c5fd" stroke-width="1.2"/>
+<line x1="208" y1="165" x2="195" y2="225" stroke="#93c5fd" stroke-width="1.2"/>
+<line x1="208" y1="165" x2="195" y2="295" stroke="#93c5fd" stroke-width="1.2"/>
+<line x1="208" y1="165" x2="195" y2="365" stroke="#93c5fd" stroke-width="1.2"/>
+<line x1="208" y1="165" x2="195" y2="420" stroke="#93c5fd" stroke-width="1.2"/>
+<line x1="208" y1="165" x2="195" y2="475" stroke="#93c5fd" stroke-width="1.2"/>
+<line x1="208" y1="165" x2="195" y2="530" stroke="#93c5fd" stroke-width="1.2"/>
+<line x1="208" y1="165" x2="195" y2="585" stroke="#93c5fd" stroke-width="1.2"/>
+<line x1="1712" y1="165" x2="1725" y2="110" stroke="#86efac" stroke-width="1.2"/>
+<line x1="1712" y1="165" x2="1725" y2="165" stroke="#86efac" stroke-width="1.2"/>
+<line x1="1712" y1="165" x2="1725" y2="220" stroke="#86efac" stroke-width="1.2"/>
+<line x1="1712" y1="165" x2="1725" y2="275" stroke="#86efac" stroke-width="1.2"/>
+<line x1="1712" y1="165" x2="1725" y2="330" stroke="#86efac" stroke-width="1.2"/>
+<line x1="1712" y1="165" x2="1725" y2="385" stroke="#86efac" stroke-width="1.2"/>
+<line x1="1712" y1="165" x2="1725" y2="440" stroke="#86efac" stroke-width="1.2"/>
+<line x1="1712" y1="165" x2="1725" y2="495" stroke="#86efac" stroke-width="1.2"/>
+<line x1="927" y1="740" x2="885" y2="684" stroke="#a78bfa" stroke-width="1.2"/>
+<line x1="993" y1="740" x2="1035" y2="684" stroke="#a78bfa" stroke-width="1.2"/>
+<rect x="60" y="700" width="340" height="55" rx="6" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<text x="75" y="722" font-family="Microsoft YaHei, sans-serif" font-size="12" fill="#1e293b" font-weight="bold">图例</text>
+<ellipse cx="130" cy="738" rx="28" ry="12" fill="#eff6ff" stroke="#3b82f6" stroke-width="1"/>
+<text x="175" y="742" font-family="Microsoft YaHei, sans-serif" font-size="10" fill="#475569">管理员</text>
+<ellipse cx="280" cy="738" rx="28" ry="12" fill="#f0fdf4" stroke="#10b981" stroke-width="1"/>
+<text x="325" y="742" font-family="Microsoft YaHei, sans-serif" font-size="10" fill="#475569">员工</text>
+</svg>

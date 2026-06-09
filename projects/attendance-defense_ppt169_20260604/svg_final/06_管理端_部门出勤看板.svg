@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <defs>
+    <filter id="cardShadow" x="-15%" y="-15%" width="130%" height="130%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="5" />
+      <feOffset dx="0" dy="3" result="offsetblur" />
+      <feFlood flood-color="#0F172A" flood-opacity="0.05" result="shadowColor" />
+      <feComposite in="shadowColor" in2="offsetblur" operator="in" result="shadow" />
+      <feMerge><feMergeNode in="shadow" /><feMergeNode in="SourceGraphic" /></feMerge>
+    </filter>
+  </defs>
+  <g id="bg"><rect width="1280" height="720" fill="#F8FAFC" /></g>
+  <g id="header">
+    <rect x="0" y="0" width="1280" height="4" fill="#1e40af" />
+    <text x="60" y="55" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="36" font-weight="bold" fill="#1E293B">管理端 · 部门出勤看板</text>
+    <text x="60" y="82" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="15" fill="#64748B">ECharts 环形图 · echarts-for-react · 三级颜色预警 · 批量运维后 refreshKey 联动刷新</text>
+  </g>
+  
+  
+  <g id="donut-rd" filter="url(#cardShadow)">
+    <path fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" d="M59,110 H311 A14,14 0 0 1 325,124 V376 A14,14 0 0 1 311,390 H59 A14,14 0 0 1 45,376 V124 A14,14 0 0 1 59,110 Z" />
+    <text x="185" y="140" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="18" font-weight="bold" fill="#1E293B">研发部</text>
+    <g transform="translate(185, 295)">
+      <circle cx="0" cy="-40" r="60" fill="none" stroke="#E2E8F0" stroke-width="16" />
+      <circle cx="0" cy="-40" r="60" fill="none" stroke="#10B981" stroke-width="16" stroke-dasharray="339.3 37.7" stroke-linecap="round" />
+      <text x="0" y="-45" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="22" font-weight="bold" fill="#10B981">90%</text>
+      <text x="0" y="-22" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="13" fill="#64748B">9/10 到岗</text>
+    </g>
+    <path fill="#10B981" d="M67,360 H75 A2,2 0 0 1 77,362 V370 A2,2 0 0 1 75,372 H67 A2,2 0 0 1 65,370 V362 A2,2 0 0 1 67,360 Z" />
+    <text x="83" y="372" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="13" fill="#F59E0B">＜95% 橙色预警</text>
+  </g>
+  
+  <g id="donut-mkt" filter="url(#cardShadow)">
+    <path fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" d="M359,110 H611 A14,14 0 0 1 625,124 V376 A14,14 0 0 1 611,390 H359 A14,14 0 0 1 345,376 V124 A14,14 0 0 1 359,110 Z" />
+    <text x="485" y="140" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="18" font-weight="bold" fill="#1E293B">市场部</text>
+    <g transform="translate(485, 295)">
+      <circle cx="0" cy="-40" r="60" fill="none" stroke="#E2E8F0" stroke-width="16" />
+      <circle cx="0" cy="-40" r="60" fill="none" stroke="#10B981" stroke-width="16" stroke-dasharray="377 0" stroke-linecap="round" />
+      <text x="0" y="-45" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="22" font-weight="bold" fill="#10B981">100%</text>
+      <text x="0" y="-22" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="13" fill="#10B981">6/6 到岗 · 绿色</text>
+    </g>
+  </g>
+  
+  <g id="donut-sales" filter="url(#cardShadow)">
+    <path fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" d="M659,110 H911 A14,14 0 0 1 925,124 V376 A14,14 0 0 1 911,390 H659 A14,14 0 0 1 645,376 V124 A14,14 0 0 1 659,110 Z" />
+    <text x="785" y="140" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="18" font-weight="bold" fill="#1E293B">销售部</text>
+    <g transform="translate(785, 295)">
+      <circle cx="0" cy="-40" r="60" fill="none" stroke="#E2E8F0" stroke-width="16" />
+      <circle cx="0" cy="-40" r="60" fill="none" stroke="#EF4444" stroke-width="16" stroke-dasharray="282.7 94.2" stroke-linecap="round" />
+      <text x="0" y="-45" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="22" font-weight="bold" fill="#EF4444">75%</text>
+      <text x="0" y="-22" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="13" fill="#EF4444">6/8 到岗 · 红色预警</text>
+    </g>
+  </g>
+  
+  <g id="donut-fin" filter="url(#cardShadow)">
+    <path fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" d="M959,110 H1211 A14,14 0 0 1 1225,124 V376 A14,14 0 0 1 1211,390 H959 A14,14 0 0 1 945,376 V124 A14,14 0 0 1 959,110 Z" />
+    <text x="1085" y="140" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="18" font-weight="bold" fill="#1E293B">财务部</text>
+    <g transform="translate(1085, 295)">
+      <circle cx="0" cy="-40" r="60" fill="none" stroke="#E2E8F0" stroke-width="16" />
+      <circle cx="0" cy="-40" r="60" fill="none" stroke="#10B981" stroke-width="16" stroke-dasharray="377 0" stroke-linecap="round" />
+      <text x="0" y="-45" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="22" font-weight="bold" fill="#10B981">100%</text>
+      <text x="0" y="-22" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="13" fill="#10B981">4/4 到岗 · 绿色</text>
+    </g>
+  </g>
+  
+  <g id="info-section">
+    <path fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" filter="url(#cardShadow)" d="M59,410 H1211 A14,14 0 0 1 1225,424 V656 A14,14 0 0 1 1211,670 H59 A14,14 0 0 1 45,656 V424 A14,14 0 0 1 59,410 Z" />
+    <text x="75" y="445" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="bold" fill="#1E293B">实现细节</text>
+    <g transform="translate(75, 470)">
+      <text x="0" y="20" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="16" fill="#475569">数据接口：</text>
+      <text x="110" y="20" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="16" font-weight="bold" fill="#1E293B">GET /api/dashboard/department-attendance?date=YYYY-MM-DD</text>
+      <text x="0" y="55" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="16" fill="#475569">返回格式：</text>
+      <text x="110" y="55" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="16" fill="#1E293B">[{ department, normal, total, attendanceRate }]</text>
+      <text x="0" y="90" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="16" fill="#475569">预警规则：</text>
+      <path fill="#10B981" d="M113,75 H123 A3,3 0 0 1 126,78 V88 A3,3 0 0 1 123,91 H113 A3,3 0 0 1 110,88 V78 A3,3 0 0 1 113,75 Z" />
+      <text x="132" y="89" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="15" fill="#1E293B">100% 绿色</text>
+      <path fill="#F59E0B" d="M243,75 H253 A3,3 0 0 1 256,78 V88 A3,3 0 0 1 253,91 H243 A3,3 0 0 1 240,88 V78 A3,3 0 0 1 243,75 Z" />
+      <text x="262" y="89" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="15" fill="#1E293B">&lt;95% 橙色</text>
+      <path fill="#EF4444" d="M373,75 H383 A3,3 0 0 1 386,78 V88 A3,3 0 0 1 383,91 H373 A3,3 0 0 1 370,88 V78 A3,3 0 0 1 373,75 Z" />
+      <text x="392" y="89" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="15" fill="#1E293B">&lt;80% 红色</text>
+      <text x="0" y="125" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="16" fill="#475569">联动机制：</text>
+      <text x="110" y="125" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="16" fill="#1E293B">批量运维后 refreshKey++ → ECharts 动画更新 → 环形图 + 颜色实时刷新</text>
+      <text x="0" y="160" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="16" fill="#475569">挂载位置：</text>
+      <text x="110" y="160" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="16" fill="#1E293B">Dashboard 页面 + AttendanceManagement 表格上方（单日模式）</text>
+    </g>
+  </g>
+  <g id="footer">
+    <text x="1220" y="705" text-anchor="end" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="11" fill="#94A3B8">企业考勤管理系统 · 部门出勤看板</text>
+  </g>
+</svg>

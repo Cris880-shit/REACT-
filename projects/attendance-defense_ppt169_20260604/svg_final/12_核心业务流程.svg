@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <g id="bg"><rect width="1280" height="720" fill="#FFFFFF" /></g>
+  <g id="header">
+    <rect x="0" y="0" width="1280" height="4" fill="#1e40af" />
+    <text x="60" y="55" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="36" font-weight="bold" fill="#1E293B">核心业务流程</text>
+    <text x="60" y="82" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="15" fill="#64748B">打卡 → 申请 → 审批 → 薪资 → 报表 · 全链路闭环</text>
+  </g>
+  
+  <g id="diagram-area">
+    <path fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1" d="M40,100 H1240 A10,10 0 0 1 1250,110 V510 A10,10 0 0 1 1240,520 H40 A10,10 0 0 1 30,510 V110 A10,10 0 0 1 40,100 Z" />
+    <image href="../images/05-core-business-flows.svg" x="50" y="110" width="1180" height="400" preserveAspectRatio="xMidYMid meet" />
+  </g>
+  
+  <g id="flow-chain">
+    <path fill="#EEF2FF" d="M40,540 H1240 A10,10 0 0 1 1250,550 V590 A10,10 0 0 1 1240,600 H40 A10,10 0 0 1 30,590 V550 A10,10 0 0 1 40,540 Z" />
+    <text x="640" y="578" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="17" fill="#1e40af">
+      员工打卡 → 异常触发申请（补卡/申诉）→ 管理员审批 → 考勤数据修正 → 月末薪资计算（含扣款+满勤）→ 月度 Excel 报表导出
+    </text>
+  </g>
+  <g id="footer">
+    <text x="1220" y="705" text-anchor="end" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="11" fill="#94A3B8">企业考勤管理系统 · 核心业务流程</text>
+  </g>
+</svg>

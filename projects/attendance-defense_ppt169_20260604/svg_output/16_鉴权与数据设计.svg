@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <defs>
+    <filter id="cardShadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="4"/>
+      <feOffset dx="0" dy="2" result="offsetblur"/>
+      <feFlood flood-color="#0F172A" flood-opacity="0.05" result="shadowColor"/>
+      <feComposite in="shadowColor" in2="offsetblur" operator="in" result="shadow"/>
+      <feMerge><feMergeNode in="shadow"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <g id="bg"><rect width="1280" height="720" fill="#F8FAFC"/></g>
+  <g id="header">
+    <rect x="0" y="0" width="1280" height="4" fill="#1e40af"/>
+    <text x="60" y="55" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="36" font-weight="bold" fill="#1E293B">鉴权与数据设计</text>
+    <text x="60" y="82" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="15" fill="#64748B">JWT 7天 · authenticateToken + requireAdmin · 18张核心表 · 审批状态机 · 薪资公式</text>
+  </g>
+  <!-- Left: Auth -->
+  <g id="auth-section">
+    <rect x="40" y="105" width="590" height="260" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" filter="url(#cardShadow)"/>
+    <rect x="40" y="105" width="590" height="44" rx="12" fill="#1e40af"/>
+    <rect x="40" y="135" width="590" height="14" fill="#1e40af"/>
+    <use data-icon="chunk-filled/lock-closed" x="65" y="115" width="26" height="26" fill="#FFFFFF"/>
+    <text x="100" y="135" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="bold" fill="#FFFFFF">JWT 鉴权体系</text>
+    <g transform="translate(60, 170)">
+      <rect x="0" y="0" width="160" height="32" rx="6" fill="#EEF2FF"/>
+      <text x="80" y="22" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="13" font-weight="bold" fill="#1e40af">Bearer Token</text>
+      <text x="180" y="22" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="14" fill="#475569">7 天有效期 · localStorage.token</text>
+      <rect x="0" y="42" width="180" height="32" rx="6" fill="#EEF2FF"/>
+      <text x="90" y="64" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="13" font-weight="bold" fill="#1e40af">authenticateToken</text>
+      <text x="200" y="64" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="14" fill="#475569">无 Token → 401 · 解析 JWT → req.user</text>
+      <rect x="0" y="84" width="160" height="32" rx="6" fill="#FEE2E2"/>
+      <text x="80" y="106" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="13" font-weight="bold" fill="#EF4444">requireAdmin</text>
+      <text x="180" y="106" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="14" fill="#475569">非 admin → 403 · 保护 /api/admin/*</text>
+      <rect x="0" y="126" width="220" height="32" rx="6" fill="#F0FDFA"/>
+      <text x="110" y="148" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="13" font-weight="bold" fill="#0d9488">双登录入口</text>
+      <text x="240" y="148" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="14" fill="#475569">Web: /api/login · 小程序: /api/mp/login</text>
+    </g>
+  </g>
+  <!-- Right: DB Schema -->
+  <g id="db-section">
+    <rect x="650" y="105" width="590" height="260" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" filter="url(#cardShadow)"/>
+    <rect x="650" y="105" width="590" height="44" rx="12" fill="#0d9488"/>
+    <rect x="650" y="135" width="590" height="14" fill="#0d9488"/>
+    <use data-icon="chunk-filled/database" x="675" y="115" width="26" height="26" fill="#FFFFFF"/>
+    <text x="710" y="135" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="bold" fill="#FFFFFF">18 张核心表</text>
+    <g transform="translate(670, 170)">
+      <text x="0" y="16" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="14" fill="#1E293B">主数据：</text>
+      <text x="70" y="16" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="14" fill="#475569">employees · departments</text>
+      <text x="0" y="42" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="14" fill="#1E293B">考勤：</text>
+      <text x="56" y="42" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="14" fill="#475569">attendance</text>
+      <text x="0" y="68" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="14" fill="#1E293B">排班：</text>
+      <text x="56" y="68" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="14" fill="#475569">shifts · employee_shifts · holidays · holiday_calendars</text>
+      <text x="0" y="94" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="14" fill="#1E293B">审批：</text>
+      <text x="56" y="94" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="14" fill="#475569">leave_requests · correction_requests · appeals · early_leave · overtime</text>
+      <text x="0" y="120" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="14" fill="#1E293B">薪资：</text>
+      <text x="56" y="120" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="14" fill="#475569">payroll_snapshots · leave_balances · system_settings</text>
+      <text x="0" y="146" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="14" fill="#1E293B">行政：</text>
+      <text x="56" y="146" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="14" fill="#475569">notices · notice_reads · employee_messages · audit_logs</text>
+    </g>
+  </g>
+  <!-- Bottom: 状态机 + 薪资公式 -->
+  <g id="bottom-section">
+    <rect x="40" y="385" width="590" height="160" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" filter="url(#cardShadow)"/>
+    <text x="60" y="418" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="18" font-weight="bold" fill="#1E293B">审批状态机</text>
+    <g transform="translate(60, 440)">
+      <rect x="0" y="0" width="120" height="36" rx="18" fill="#F59E0B"/>
+      <text x="60" y="24" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="15" font-weight="bold" fill="#FFFFFF">pending</text>
+      <text x="155" y="24" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="24" fill="#64748B">→</text>
+      <rect x="190" y="0" width="120" height="36" rx="18" fill="#10B981"/>
+      <text x="250" y="24" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="15" font-weight="bold" fill="#FFFFFF">approved</text>
+      <text x="345" y="24" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="15" fill="#64748B">or</text>
+      <rect x="380" y="0" width="120" height="36" rx="18" fill="#EF4444"/>
+      <text x="440" y="24" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="15" font-weight="bold" fill="#FFFFFF">rejected</text>
+      <text x="60" y="75" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="14" fill="#64748B">通过后：事务回写 attendance + 写入 employee_messages</text>
+    </g>
+    <rect x="650" y="385" width="590" height="160" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" filter="url(#cardShadow)"/>
+    <text x="670" y="418" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="18" font-weight="bold" fill="#1e40af">薪资计算公式</text>
+    <g transform="translate(670, 440)">
+      <text x="0" y="16" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="14" fill="#1E293B">预计收入 = 基本工资 + 加班费 + 满勤奖励</text>
+      <text x="0" y="40" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="14" fill="#EF4444">− 迟到(175元/次) − 缺勤(200元/次) − 早退(175元/次) − 请假(150元/工作日)</text>
+      <text x="0" y="70" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="14" fill="#1E293B">满勤奖励：200元/月 · 连续满勤 +20元/月 · 上限 300元</text>
+      <text x="0" y="96" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="14" fill="#64748B">computeMonthlyPayrollBreakdown() → upsert payroll_snapshots</text>
+    </g>
+  </g>
+  <g id="footer">
+    <text x="1220" y="705" text-anchor="end" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="11" fill="#94A3B8">企业考勤管理系统 · 鉴权与数据设计</text>
+  </g>
+</svg>

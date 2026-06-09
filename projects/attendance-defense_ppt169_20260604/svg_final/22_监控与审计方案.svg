@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <defs>
+    <filter id="cardShadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="4" />
+      <feOffset dx="0" dy="2" result="offsetblur" />
+      <feFlood flood-color="#0F172A" flood-opacity="0.05" result="shadowColor" />
+      <feComposite in="shadowColor" in2="offsetblur" operator="in" result="shadow" />
+      <feMerge><feMergeNode in="shadow" /><feMergeNode in="SourceGraphic" /></feMerge>
+    </filter>
+  </defs>
+  <g id="bg"><rect width="1280" height="720" fill="#F8FAFC" /></g>
+  <g id="header">
+    <rect x="0" y="0" width="1280" height="4" fill="#1e40af" />
+    <text x="60" y="55" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="36" font-weight="bold" fill="#1E293B">监控与审计方案</text>
+    <text x="60" y="82" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="15" fill="#64748B">应用内观测体系 · audit_logs 审计 · /api/health 存活探测 · 多端异常诊断</text>
+  </g>
+  
+  <g id="panel-audit" filter="url(#cardShadow)">
+    <path fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" d="M52,105 H418 A12,12 0 0 1 430,117 V323 A12,12 0 0 1 418,335 H52 A12,12 0 0 1 40,323 V117 A12,12 0 0 1 52,105 Z" />
+    <path fill="#1e40af" d="M52,105 H418 A12,12 0 0 1 430,117 V137 A12,12 0 0 1 418,149 H52 A12,12 0 0 1 40,137 V117 A12,12 0 0 1 52,105 Z" />
+    <rect x="40" y="135" width="390" height="14" fill="#1e40af" />
+    
+  <g transform="translate(65.0, 115.0) scale(1.5)" fill="#FFFFFF">
+    <path fill-rule="evenodd" clip-rule="evenodd" d="M0 8L3.07945 4.30466C4.29638 2.84434 6.09909 2 8 2C9.90091 2 11.7036 2.84434 12.9206 4.30466L16 8L12.9206 11.6953C11.7036 13.1557 9.90091 14 8 14C6.09909 14 4.29638 13.1557 3.07945 11.6953L0 8ZM8 11C9.65685 11 11 9.65685 11 8C11 6.34315 9.65685 5 8 5C6.34315 5 5 6.34315 5 8C5 9.65685 6.34315 11 8 11Z" />
+  </g>
+    <text x="100" y="134" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="18" font-weight="bold" fill="#FFFFFF">审计日志 audit_logs</text>
+    <g transform="translate(60, 165)">
+      <text x="0" y="18" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="14" fill="#475569">已记录 12 种动作码：</text>
+      <text x="0" y="44" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="13" fill="#1E293B">publish_notice · send_reminder</text>
+      <text x="0" y="66" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="13" fill="#1E293B">export_monthly_attendance_report</text>
+      <text x="0" y="88" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="13" fill="#1E293B">batch_checkIn / batch_late / batch_reset</text>
+      <text x="0" y="110" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="13" fill="#1E293B">manual_update · handle_appeal</text>
+      <text x="0" y="132" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="13" fill="#1E293B">approve/reject_early_leave · overtime</text>
+      <text x="0" y="158" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="12" fill="#94A3B8">字段：operator · action · details(before/after)</text>
+    </g>
+  </g>
+  <g id="panel-health" filter="url(#cardShadow)">
+    <path fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" d="M457,105 H823 A12,12 0 0 1 835,117 V323 A12,12 0 0 1 823,335 H457 A12,12 0 0 1 445,323 V117 A12,12 0 0 1 457,105 Z" />
+    <path fill="#0d9488" d="M457,105 H823 A12,12 0 0 1 835,117 V137 A12,12 0 0 1 823,149 H457 A12,12 0 0 1 445,137 V117 A12,12 0 0 1 457,105 Z" />
+    <rect x="445" y="135" width="390" height="14" fill="#0d9488" />
+    
+  <g transform="translate(470.0, 115.0) scale(1.5)" fill="#FFFFFF">
+    <path d="M15.4141 4.91424L5.99991 14.3285L0.585693 8.91424L3.41412 6.08582L5.99991 8.6716L12.5857 2.08582L15.4141 4.91424Z" />
+  </g>
+    <text x="505" y="134" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="18" font-weight="bold" fill="#FFFFFF">健康检查 / 存活探测</text>
+    <g transform="translate(465, 165)">
+      <text x="0" y="18" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="14" fill="#1E293B">接口：GET /api/health</text>
+      <path fill="#F1F5F9" d="M6,34 H334 A6,6 0 0 1 340,40 V98 A6,6 0 0 1 334,104 H6 A6,6 0 0 1 0,98 V40 A6,6 0 0 1 6,34 Z" />
+      <text x="15" y="56" font-family="Consolas, Courier New, monospace" font-size="13" fill="#1e40af">{</text>
+      <text x="30" y="74" font-family="Consolas, Courier New, monospace" font-size="13" fill="#1e40af">"success": true,</text>
+      <text x="30" y="92" font-family="Consolas, Courier New, monospace" font-size="13" fill="#1e40af">"data": { "service": "attendance-api" }</text>
+      <text x="15" y="110" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="13" fill="#64748B">本机：localhost:3001/api/health</text>
+      <text x="15" y="132" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="13" fill="#64748B">局域网：&lt;WLAN-IP&gt;:3001/api/health</text>
+      <text x="15" y="154" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="13" fill="#64748B">端口排查：netstat -ano | findstr :3001</text>
+    </g>
+  </g>
+  <g id="panel-web" filter="url(#cardShadow)">
+    <path fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" d="M862,105 H1228 A12,12 0 0 1 1240,117 V323 A12,12 0 0 1 1228,335 H862 A12,12 0 0 1 850,323 V117 A12,12 0 0 1 862,105 Z" />
+    <path fill="#3b82f6" d="M862,105 H1228 A12,12 0 0 1 1240,117 V137 A12,12 0 0 1 1228,149 H862 A12,12 0 0 1 850,137 V117 A12,12 0 0 1 862,105 Z" />
+    <rect x="850" y="135" width="390" height="14" fill="#3b82f6" />
+    
+  <g transform="translate(875.0, 115.0) scale(1.5)" fill="#FFFFFF">
+    <path fill-rule="evenodd" clip-rule="evenodd" d="M0 2H16V12H10V13L12 15V16H4V15L6 13V12H0V2ZM2 4H14V10H2V4Z" />
+  </g>
+    <text x="910" y="134" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="18" font-weight="bold" fill="#FFFFFF">Web 端异常处理</text>
+    <g transform="translate(870, 165)">
+      <text x="0" y="18" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="14" fill="#475569">apiClient.ts 全局拦截</text>
+      <path fill="#FEE2E2" d="M4,32 H336 A4,4 0 0 1 340,36 V56 A4,4 0 0 1 336,60 H4 A4,4 0 0 1 0,56 V36 A4,4 0 0 1 4,32 Z" />
+      <text x="15" y="52" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="13" fill="#EF4444">401/403 → 清 Token · dispatch auth-expired</text>
+      <path fill="#FEF3C7" d="M4,72 H336 A4,4 0 0 1 340,76 V96 A4,4 0 0 1 336,100 H4 A4,4 0 0 1 0,96 V76 A4,4 0 0 1 4,72 Z" />
+      <text x="15" y="92" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="13" fill="#F59E0B">4xx/5xx → message.error 全局提示</text>
+      <path fill="#F1F5F9" d="M4,112 H336 A4,4 0 0 1 340,116 V136 A4,4 0 0 1 336,140 H4 A4,4 0 0 1 0,136 V116 A4,4 0 0 1 4,112 Z" />
+      <text x="15" y="132" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="13" fill="#64748B">silent: true → 跳过 message（轮询）</text>
+      <text x="0" y="162" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="12" fill="#94A3B8">网络失败 → catch → message.error</text>
+    </g>
+  </g>
+  
+  <g id="panel-mp" filter="url(#cardShadow)">
+    <path fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" d="M52,355 H618 A12,12 0 0 1 630,367 V518 A12,12 0 0 1 618,530 H52 A12,12 0 0 1 40,518 V367 A12,12 0 0 1 52,355 Z" />
+    <path fill="#8B5CF6" d="M52,355 H618 A12,12 0 0 1 630,367 V387 A12,12 0 0 1 618,399 H52 A12,12 0 0 1 40,387 V367 A12,12 0 0 1 52,355 Z" />
+    <rect x="40" y="385" width="590" height="14" fill="#8B5CF6" />
+    
+  <g transform="translate(65.0, 365.0) scale(1.5)" fill="#FFFFFF">
+    <path fill-rule="evenodd" clip-rule="evenodd" d="M4 0C2.89543 0 2 0.895431 2 2V14C2 15.1046 2.89543 16 4 16H12C13.1046 16 14 15.1046 14 14V2C14 0.895431 13.1046 0 12 0H4ZM12 3H4V13H12V3Z" />
+  </g>
+    <text x="100" y="384" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="18" font-weight="bold" fill="#FFFFFF">小程序异常诊断</text>
+    <g transform="translate(60, 415)">
+      <text x="0" y="18" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="14" fill="#475569">request:fail / timeout → IP、防火墙、后端未启动、未重新编译</text>
+      <text x="0" y="44" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="14" fill="#475569">HTTP 400 + JSON → 已到达后端，检查参数与账号密码</text>
+      <text x="0" y="70" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="14" fill="#475569">"管理员请使用 Web 端登录" → admin 误用小程序，换员工账号</text>
+      <text x="0" y="96" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="14" fill="#475569">normalizeApiPayload：统一兼容 {code,data} 与扁平 JSON 格式</text>
+    </g>
+  </g>
+  <g id="panel-alert" filter="url(#cardShadow)">
+    <path fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" d="M662,355 H1228 A12,12 0 0 1 1240,367 V518 A12,12 0 0 1 1228,530 H662 A12,12 0 0 1 650,518 V367 A12,12 0 0 1 662,355 Z" />
+    <path fill="#EF4444" d="M662,355 H1228 A12,12 0 0 1 1240,367 V387 A12,12 0 0 1 1228,399 H662 A12,12 0 0 1 650,387 V367 A12,12 0 0 1 662,355 Z" />
+    <rect x="650" y="385" width="590" height="14" fill="#EF4444" />
+    
+  <g transform="translate(675.0, 365.0) scale(1.5)" fill="#FFFFFF">
+    <path d="M3 5C3 2.23858 5.23858 0 8 0C10.7614 0 13 2.23858 13 5V8L15 10V12H1V10L3 8V5Z" />
+    <path d="M7.99999 16C6.69378 16 5.58254 15.1652 5.1707 14H10.8293C10.4175 15.1652 9.30621 16 7.99999 16Z" />
+  </g>
+    <text x="710" y="384" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="18" font-weight="bold" fill="#FFFFFF">告警分级（建议）</text>
+    <g transform="translate(670, 415)">
+      <path fill="#EF4444" d="M6,0 H44 A6,6 0 0 1 50,6 V18 A6,6 0 0 1 44,24 H6 A6,6 0 0 1 0,18 V6 A6,6 0 0 1 6,0 Z" />
+      <text x="25" y="17" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="12" font-weight="bold" fill="#FFFFFF">P0</text>
+      <text x="65" y="17" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="14" fill="#1E293B">/api/health 不可用、DB 损坏 → 立即重启</text>
+      <path fill="#F59E0B" d="M6,35 H44 A6,6 0 0 1 50,41 V53 A6,6 0 0 1 44,59 H6 A6,6 0 0 1 0,53 V41 A6,6 0 0 1 6,35 Z" />
+      <text x="25" y="52" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="12" font-weight="bold" fill="#FFFFFF">P1</text>
+      <text x="65" y="52" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="14" fill="#1E293B">登录/打卡 5xx 持续 → 1 小时内响应</text>
+      <path fill="#3b82f6" d="M6,70 H44 A6,6 0 0 1 50,76 V88 A6,6 0 0 1 44,94 H6 A6,6 0 0 1 0,88 V76 A6,6 0 0 1 6,70 Z" />
+      <text x="25" y="87" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="12" font-weight="bold" fill="#FFFFFF">P2</text>
+      <text x="65" y="87" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="14" fill="#1E293B">月结导出失败 → 下一工作日</text>
+      <path fill="#94A3B8" d="M6,105 H44 A6,6 0 0 1 50,111 V123 A6,6 0 0 1 44,129 H6 A6,6 0 0 1 0,123 V111 A6,6 0 0 1 6,105 Z" />
+      <text x="25" y="122" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="12" font-weight="bold" fill="#FFFFFF">P3</text>
+      <text x="65" y="122" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="14" fill="#1E293B">小程序 timeout 频发 → 检查 IP 与编译</text>
+    </g>
+  </g>
+  <g id="footer">
+    <text x="1220" y="705" text-anchor="end" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="11" fill="#94A3B8">企业考勤管理系统 · 监控审计</text>
+  </g>
+</svg>

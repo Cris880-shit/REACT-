@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <defs>
+    <linearGradient id="endBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e40af" />
+      <stop offset="100%" stop-color="#3b82f6" />
+    </linearGradient>
+    <radialGradient id="glow" cx="80%" cy="20%" r="50%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.08" />
+      <stop offset="100%" stop-color="#1e40af" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <g id="end-bg">
+    <rect width="1280" height="720" fill="url(#endBg)" />
+    <circle cx="1024" cy="144" r="360" fill="url(#glow)" />
+    <circle cx="200" cy="550" r="250" fill="#FFFFFF" fill-opacity="0.03" />
+  </g>
+  <g id="end-decor">
+    <path fill="#FFFFFF" fill-opacity="0.25" d="M491,280 H789 A1,1 0 0 1 790,281 V281 A1,1 0 0 1 789,282 H491 A1,1 0 0 1 490,281 V281 A1,1 0 0 1 491,280 Z" />
+    <path fill="#0d9488" fill-opacity="0.5" d="M541,292 H739 A1,1 0 0 1 740,293 V293 A1,1 0 0 1 739,294 H541 A1,1 0 0 1 540,293 V293 A1,1 0 0 1 541,292 Z" />
+  </g>
+  <g id="end-title">
+    <text x="640" y="360" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="56" font-weight="bold" fill="#FFFFFF">感谢聆听</text>
+    <text x="640" y="440" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="28" fill="#FFFFFF" fill-opacity="0.85">欢迎提问</text>
+  </g>
+  <g id="end-info">
+    <text x="640" y="540" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="18" fill="#FFFFFF" fill-opacity="0.5">企业考勤管理系统 · 功能与技术综合展示</text>
+    <text x="640" y="570" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="15" fill="#FFFFFF" fill-opacity="0.35">2026.06</text>
+  </g>
+</svg>

@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <defs>
+    <filter id="cardShadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="4"/>
+      <feOffset dx="0" dy="2" result="offsetblur"/>
+      <feFlood flood-color="#0F172A" flood-opacity="0.05" result="shadowColor"/>
+      <feComposite in="shadowColor" in2="offsetblur" operator="in" result="shadow"/>
+      <feMerge><feMergeNode in="shadow"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <g id="bg"><rect width="1280" height="720" fill="#F8FAFC"/></g>
+  <g id="header">
+    <rect x="0" y="0" width="1280" height="4" fill="#1e40af"/>
+    <text x="60" y="55" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="36" font-weight="bold" fill="#1E293B">管理端 · 组织与行政</text>
+    <text x="60" y="82" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="15" fill="#64748B">员工/部门管理 · 排班历法 · 公告 · 月度导出 · 系统设置</text>
+  </g>
+  <!-- Icon grid 2x4 -->
+  <g id="icon-grid">
+    <!-- Row 1 -->
+    <g id="card-employee" filter="url(#cardShadow)">
+      <rect x="45" y="110" width="282" height="175" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+      <use data-icon="chunk-filled/users" x="70" y="130" width="32" height="32" fill="#1e40af"/>
+      <text x="70" y="185" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="18" font-weight="bold" fill="#1E293B">员工管理</text>
+      <text x="70" y="212" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="14" fill="#64748B">CRUD · 搜索 · 头像上传</text>
+      <text x="70" y="235" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="13" fill="#94A3B8">multer → uploads/avatars/</text>
+    </g>
+    <g id="card-dept" filter="url(#cardShadow)">
+      <rect x="347" y="110" width="282" height="175" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+      <use data-icon="chunk-filled/building" x="372" y="130" width="32" height="32" fill="#3b82f6"/>
+      <text x="372" y="185" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="18" font-weight="bold" fill="#1E293B">部门管理</text>
+      <text x="372" y="212" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="14" fill="#64748B">部门 CRUD · 所属员工</text>
+    </g>
+    <g id="card-shift" filter="url(#cardShadow)">
+      <rect x="649" y="110" width="282" height="175" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+      <use data-icon="chunk-filled/calendar" x="674" y="130" width="32" height="32" fill="#0d9488"/>
+      <text x="674" y="185" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="18" font-weight="bold" fill="#1E293B">排班设置</text>
+      <text x="674" y="212" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="14" fill="#64748B">班次 · 宽限分钟 · 节假日</text>
+      <text x="674" y="235" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="13" fill="#94A3B8">employee_shifts 分配</text>
+    </g>
+    <g id="card-calendar" filter="url(#cardShadow)">
+      <rect x="951" y="110" width="282" height="175" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+      <use data-icon="chunk-filled/globe" x="976" y="130" width="32" height="32" fill="#8B5CF6"/>
+      <text x="976" y="185" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="18" font-weight="bold" fill="#1E293B">历法同步</text>
+      <text x="976" y="212" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="14" fill="#64748B">timor.tech API</text>
+      <text x="976" y="235" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="13" fill="#94A3B8">→ holiday_calendars 表</text>
+    </g>
+    <!-- Row 2 -->
+    <g id="card-notice" filter="url(#cardShadow)">
+      <rect x="45" y="310" width="282" height="175" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+      <use data-icon="chunk-filled/bell" x="70" y="330" width="32" height="32" fill="#F59E0B"/>
+      <text x="70" y="385" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="18" font-weight="bold" fill="#1E293B">公告中心</text>
+      <text x="70" y="412" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="14" fill="#64748B">发布公告 · 已读统计</text>
+      <text x="70" y="435" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="13" fill="#94A3B8">notices + notice_reads</text>
+    </g>
+    <g id="card-export" filter="url(#cardShadow)">
+      <rect x="347" y="310" width="282" height="175" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+      <use data-icon="chunk-filled/file" x="372" y="330" width="32" height="32" fill="#10B981"/>
+      <text x="372" y="385" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="18" font-weight="bold" fill="#1E293B">月度导出</text>
+      <text x="372" y="412" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="14" fill="#64748B">ExcelJS 生成 .xlsx</text>
+      <text x="372" y="435" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="13" fill="#94A3B8">含扣款 · 满勤 · 请假列</text>
+    </g>
+    <g id="card-settings" filter="url(#cardShadow)">
+      <rect x="649" y="310" width="282" height="175" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+      <use data-icon="chunk-filled/cog" x="674" y="330" width="32" height="32" fill="#64748B"/>
+      <text x="674" y="385" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="18" font-weight="bold" fill="#1E293B">系统设置</text>
+      <text x="674" y="412" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="14" fill="#64748B">全局上下班时间</text>
+      <text x="674" y="435" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="13" fill="#94A3B8">system_settings 表</text>
+    </g>
+    <g id="card-audit" filter="url(#cardShadow)">
+      <rect x="951" y="310" width="282" height="175" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+      <use data-icon="chunk-filled/shield-check" x="976" y="330" width="32" height="32" fill="#1e40af"/>
+      <text x="976" y="385" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="18" font-weight="bold" fill="#1E293B">审计追踪</text>
+      <text x="976" y="412" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="14" fill="#64748B">audit_logs 操作记录</text>
+      <text x="976" y="435" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="13" fill="#94A3B8">operator · action · details</text>
+    </g>
+  </g>
+  <!-- Bottom note -->
+  <g id="bottom-note">
+    <rect x="45" y="510" width="1190" height="50" rx="10" fill="#EEF2FF"/>
+    <text x="640" y="542" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="15" fill="#1e40af">所有组织行政操作均记录在 audit_logs 表中，支持操作追溯</text>
+  </g>
+  <g id="footer">
+    <text x="1220" y="705" text-anchor="end" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="11" fill="#94A3B8">企业考勤管理系统 · 组织行政</text>
+  </g>
+</svg>

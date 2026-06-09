@@ -1,0 +1,152 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 900" width="1920" height="900">
+<defs><filter id="s" x="-5%" y="-5%" width="115%" height="115%"><feDropShadow dx="1" dy="2" stdDeviation="3" flood-color="#00000020"/></filter></defs>
+<rect width="1920" height="900" fill="#f8fafc"/>
+<text x="960" y="40" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="24" font-weight="bold" fill="#1e293b">单体 API 业务域 (server.js :3001)</text>
+<rect x="30" y="60" width="1860" height="40" rx="6" fill="#1e293b"/>
+<text x="960" y="85" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="13" fill="#ffffff">中间件链: CORS | express.json() | 请求日志 | authenticateToken (JWT) | requireAdmin | 全局错误兜底 app.use(err)</text>
+<rect x="30" y="115" width="366" height="190" rx="8" fill="#ffffff" stroke="#2563eb" stroke-width="2" filter="url(#s)"/>
+<rect x="30" y="115" width="366" height="34" rx="8" fill="#2563eb"/>
+<rect x="30" y="141" width="366" height="8" fill="#2563eb"/>
+<text x="213" y="137" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="14" fill="#ffffff" font-weight="bold">认证与用户</text>
+<rect x="36" y="163" width="354" height="24" rx="3" fill="#f8fafc"/>
+<text x="44" y="179" font-family="Consolas, monospace" font-size="9.5" fill="#334155">POST /api/login</text>
+<rect x="36" y="191" width="354" height="24" rx="3" fill="#ffffff"/>
+<text x="44" y="207" font-family="Consolas, monospace" font-size="9.5" fill="#334155">POST /api/mp/login (仅employee)</text>
+<rect x="36" y="219" width="354" height="24" rx="3" fill="#f8fafc"/>
+<text x="44" y="235" font-family="Consolas, monospace" font-size="9.5" fill="#334155">GET/POST/PUT /api/employees</text>
+<rect x="36" y="247" width="354" height="24" rx="3" fill="#ffffff"/>
+<text x="44" y="263" font-family="Consolas, monospace" font-size="9.5" fill="#334155">GET/POST /api/departments</text>
+<rect x="36" y="275" width="354" height="24" rx="3" fill="#f8fafc"/>
+<text x="44" y="291" font-family="Consolas, monospace" font-size="9.5" fill="#334155">头像上传 (multer)</text>
+<rect x="406" y="115" width="366" height="190" rx="8" fill="#ffffff" stroke="#059669" stroke-width="2" filter="url(#s)"/>
+<rect x="406" y="115" width="366" height="34" rx="8" fill="#059669"/>
+<rect x="406" y="141" width="366" height="8" fill="#059669"/>
+<text x="589" y="137" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="14" fill="#ffffff" font-weight="bold">考勤</text>
+<rect x="412" y="163" width="354" height="24" rx="3" fill="#f8fafc"/>
+<text x="420" y="179" font-family="Consolas, monospace" font-size="9.5" fill="#334155">GET /api/attendance (按日/部门)</text>
+<rect x="412" y="191" width="354" height="24" rx="3" fill="#ffffff"/>
+<text x="420" y="207" font-family="Consolas, monospace" font-size="9.5" fill="#334155">POST clock-in-out / clockIn</text>
+<rect x="412" y="219" width="354" height="24" rx="3" fill="#f8fafc"/>
+<text x="420" y="235" font-family="Consolas, monospace" font-size="9.5" fill="#334155">POST batch-action (批量运维)</text>
+<rect x="412" y="247" width="354" height="24" rx="3" fill="#ffffff"/>
+<text x="420" y="263" font-family="Consolas, monospace" font-size="9.5" fill="#334155">GET today-summary / calendar</text>
+<rect x="412" y="275" width="354" height="24" rx="3" fill="#f8fafc"/>
+<text x="420" y="291" font-family="Consolas, monospace" font-size="9.5" fill="#334155">POST manual-record / update</text>
+<rect x="782" y="115" width="366" height="190" rx="8" fill="#ffffff" stroke="#7c3aed" stroke-width="2" filter="url(#s)"/>
+<rect x="782" y="115" width="366" height="34" rx="8" fill="#7c3aed"/>
+<rect x="782" y="141" width="366" height="8" fill="#7c3aed"/>
+<text x="965" y="137" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="14" fill="#ffffff" font-weight="bold">审批</text>
+<rect x="788" y="163" width="354" height="24" rx="3" fill="#f8fafc"/>
+<text x="796" y="179" font-family="Consolas, monospace" font-size="9.5" fill="#334155">GET admin/approvals/pending</text>
+<rect x="788" y="191" width="354" height="24" rx="3" fill="#ffffff"/>
+<text x="796" y="207" font-family="Consolas, monospace" font-size="9.5" fill="#334155">POST applications/:kind/:id/handle</text>
+<rect x="788" y="219" width="354" height="24" rx="3" fill="#f8fafc"/>
+<text x="796" y="235" font-family="Consolas, monospace" font-size="9.5" fill="#334155">POST employee/overtime</text>
+<rect x="788" y="247" width="354" height="24" rx="3" fill="#ffffff"/>
+<text x="796" y="263" font-family="Consolas, monospace" font-size="9.5" fill="#334155">POST admin/appeals/:id/handle</text>
+<rect x="788" y="275" width="354" height="24" rx="3" fill="#f8fafc"/>
+<text x="796" y="291" font-family="Consolas, monospace" font-size="9.5" fill="#334155">POST admin/early-leave/:id/handle</text>
+<rect x="1158" y="115" width="366" height="190" rx="8" fill="#ffffff" stroke="#ea580c" stroke-width="2" filter="url(#s)"/>
+<rect x="1158" y="115" width="366" height="34" rx="8" fill="#ea580c"/>
+<rect x="1158" y="141" width="366" height="8" fill="#ea580c"/>
+<text x="1341" y="137" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="14" fill="#ffffff" font-weight="bold">薪资</text>
+<rect x="1164" y="163" width="354" height="24" rx="3" fill="#f8fafc"/>
+<text x="1172" y="179" font-family="Consolas, monospace" font-size="9.5" fill="#334155">GET /api/payroll (历史薪资)</text>
+<rect x="1164" y="191" width="354" height="24" rx="3" fill="#ffffff"/>
+<text x="1172" y="207" font-family="Consolas, monospace" font-size="9.5" fill="#334155">GET employee/dashboard-insights</text>
+<rect x="1164" y="219" width="354" height="24" rx="3" fill="#f8fafc"/>
+<text x="1172" y="235" font-family="Consolas, monospace" font-size="9.5" fill="#334155">computeMonthlyPayrollBreakdown</text>
+<rect x="1164" y="247" width="354" height="24" rx="3" fill="#ffffff"/>
+<text x="1172" y="263" font-family="Consolas, monospace" font-size="9.5" fill="#334155">GET vacation/balance</text>
+<rect x="1164" y="275" width="354" height="24" rx="3" fill="#f8fafc"/>
+<text x="1172" y="291" font-family="Consolas, monospace" font-size="9.5" fill="#334155">payroll_snapshots upsert</text>
+<rect x="1534" y="115" width="366" height="190" rx="8" fill="#ffffff" stroke="#dc2626" stroke-width="2" filter="url(#s)"/>
+<rect x="1534" y="115" width="366" height="34" rx="8" fill="#dc2626"/>
+<rect x="1534" y="141" width="366" height="8" fill="#dc2626"/>
+<text x="1717" y="137" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="14" fill="#ffffff" font-weight="bold">报表与导出</text>
+<rect x="1540" y="163" width="354" height="24" rx="3" fill="#f8fafc"/>
+<text x="1548" y="179" font-family="Consolas, monospace" font-size="9.5" fill="#334155">GET admin/reports/export</text>
+<rect x="1540" y="191" width="354" height="24" rx="3" fill="#ffffff"/>
+<text x="1548" y="207" font-family="Consolas, monospace" font-size="9.5" fill="#334155">buildMonthlySettlementExcel</text>
+<rect x="1540" y="219" width="354" height="24" rx="3" fill="#f8fafc"/>
+<text x="1548" y="235" font-family="Consolas, monospace" font-size="9.5" fill="#334155">ExcelJS:冻结表头/条件着色</text>
+<rect x="1540" y="247" width="354" height="24" rx="3" fill="#ffffff"/>
+<text x="1548" y="263" font-family="Consolas, monospace" font-size="9.5" fill="#334155">按部门过滤</text>
+<rect x="1540" y="275" width="354" height="24" rx="3" fill="#f8fafc"/>
+<text x="1548" y="291" font-family="Consolas, monospace" font-size="9.5" fill="#334155">24列月度结转表</text>
+<rect x="30" y="315" width="366" height="190" rx="8" fill="#ffffff" stroke="#0891b2" stroke-width="2" filter="url(#s)"/>
+<rect x="30" y="315" width="366" height="34" rx="8" fill="#0891b2"/>
+<rect x="30" y="341" width="366" height="8" fill="#0891b2"/>
+<text x="213" y="337" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="14" fill="#ffffff" font-weight="bold">行政公告</text>
+<rect x="36" y="363" width="354" height="24" rx="3" fill="#f8fafc"/>
+<text x="44" y="379" font-family="Consolas, monospace" font-size="9.5" fill="#334155">GET/POST admin/notices</text>
+<rect x="36" y="391" width="354" height="24" rx="3" fill="#ffffff"/>
+<text x="44" y="407" font-family="Consolas, monospace" font-size="9.5" fill="#334155">GET notices/active</text>
+<rect x="36" y="419" width="354" height="24" rx="3" fill="#f8fafc"/>
+<text x="44" y="435" font-family="Consolas, monospace" font-size="9.5" fill="#334155">POST reminders (催办)</text>
+<rect x="36" y="447" width="354" height="24" rx="3" fill="#ffffff"/>
+<text x="44" y="463" font-family="Consolas, monospace" font-size="9.5" fill="#334155">notice_reads 已读追踪</text>
+<rect x="36" y="475" width="354" height="24" rx="3" fill="#f8fafc"/>
+<text x="44" y="491" font-family="Consolas, monospace" font-size="9.5" fill="#334155">EmployeeNoticeLayer覆盖</text>
+<rect x="406" y="315" width="366" height="190" rx="8" fill="#ffffff" stroke="#4f46e5" stroke-width="2" filter="url(#s)"/>
+<rect x="406" y="315" width="366" height="34" rx="8" fill="#4f46e5"/>
+<rect x="406" y="341" width="366" height="8" fill="#4f46e5"/>
+<text x="589" y="337" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="14" fill="#ffffff" font-weight="bold">排班历法</text>
+<rect x="412" y="363" width="354" height="24" rx="3" fill="#f8fafc"/>
+<text x="420" y="379" font-family="Consolas, monospace" font-size="9.5" fill="#334155">shifts CRUD (班次维护)</text>
+<rect x="412" y="391" width="354" height="24" rx="3" fill="#ffffff"/>
+<text x="420" y="407" font-family="Consolas, monospace" font-size="9.5" fill="#334155">employee_shifts 员工绑定</text>
+<rect x="412" y="419" width="354" height="24" rx="3" fill="#f8fafc"/>
+<text x="420" y="435" font-family="Consolas, monospace" font-size="9.5" fill="#334155">holidays 节假日维护</text>
+<rect x="412" y="447" width="354" height="24" rx="3" fill="#ffffff"/>
+<text x="420" y="463" font-family="Consolas, monospace" font-size="9.5" fill="#334155">holiday_calendars 历法同步</text>
+<rect x="412" y="475" width="354" height="24" rx="3" fill="#f8fafc"/>
+<text x="420" y="491" font-family="Consolas, monospace" font-size="9.5" fill="#334155">timor.tech 在线历法接口</text>
+<rect x="782" y="315" width="366" height="190" rx="8" fill="#ffffff" stroke="#db2777" stroke-width="2" filter="url(#s)"/>
+<rect x="782" y="315" width="366" height="34" rx="8" fill="#db2777"/>
+<rect x="782" y="341" width="366" height="8" fill="#db2777"/>
+<text x="965" y="337" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="14" fill="#ffffff" font-weight="bold">消息</text>
+<rect x="788" y="363" width="354" height="24" rx="3" fill="#f8fafc"/>
+<text x="796" y="379" font-family="Consolas, monospace" font-size="9.5" fill="#334155">GET /api/messages</text>
+<rect x="788" y="391" width="354" height="24" rx="3" fill="#ffffff"/>
+<text x="796" y="407" font-family="Consolas, monospace" font-size="9.5" fill="#334155">POST messages/:id/read</text>
+<rect x="788" y="419" width="354" height="24" rx="3" fill="#f8fafc"/>
+<text x="796" y="435" font-family="Consolas, monospace" font-size="9.5" fill="#334155">employee_messages表</text>
+<rect x="788" y="447" width="354" height="24" rx="3" fill="#ffffff"/>
+<text x="796" y="463" font-family="Consolas, monospace" font-size="9.5" fill="#334155">审批结果推送通知</text>
+<rect x="788" y="475" width="354" height="24" rx="3" fill="#f8fafc"/>
+<text x="796" y="491" font-family="Consolas, monospace" font-size="9.5" fill="#334155">insertEmployeeNotification</text>
+<rect x="1158" y="315" width="366" height="190" rx="8" fill="#ffffff" stroke="#57534e" stroke-width="2" filter="url(#s)"/>
+<rect x="1158" y="315" width="366" height="34" rx="8" fill="#57534e"/>
+<rect x="1158" y="341" width="366" height="8" fill="#57534e"/>
+<text x="1341" y="337" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="14" fill="#ffffff" font-weight="bold">审计</text>
+<rect x="1164" y="363" width="354" height="24" rx="3" fill="#f8fafc"/>
+<text x="1172" y="379" font-family="Consolas, monospace" font-size="9.5" fill="#334155">writeAuditLog</text>
+<rect x="1164" y="391" width="354" height="24" rx="3" fill="#ffffff"/>
+<text x="1172" y="407" font-family="Consolas, monospace" font-size="9.5" fill="#334155">audit_logs 操作记录</text>
+<rect x="1164" y="419" width="354" height="24" rx="3" fill="#f8fafc"/>
+<text x="1172" y="435" font-family="Consolas, monospace" font-size="9.5" fill="#334155">批量/导出/审批动作</text>
+<rect x="1164" y="447" width="354" height="24" rx="3" fill="#ffffff"/>
+<text x="1172" y="463" font-family="Consolas, monospace" font-size="9.5" fill="#334155">operator + action字段</text>
+<rect x="1164" y="475" width="354" height="24" rx="3" fill="#f8fafc"/>
+<text x="1172" y="491" font-family="Consolas, monospace" font-size="9.5" fill="#334155">before/after JSON详情</text>
+<rect x="1534" y="315" width="366" height="190" rx="8" fill="#ffffff" stroke="#ca8a04" stroke-width="2" filter="url(#s)"/>
+<rect x="1534" y="315" width="366" height="34" rx="8" fill="#ca8a04"/>
+<rect x="1534" y="341" width="366" height="8" fill="#ca8a04"/>
+<text x="1717" y="337" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="14" fill="#ffffff" font-weight="bold">系统配置</text>
+<rect x="1540" y="363" width="354" height="24" rx="3" fill="#f8fafc"/>
+<text x="1548" y="379" font-family="Consolas, monospace" font-size="9.5" fill="#334155">system_settings CRUD</text>
+<rect x="1540" y="391" width="354" height="24" rx="3" fill="#ffffff"/>
+<text x="1548" y="407" font-family="Consolas, monospace" font-size="9.5" fill="#334155">上下班时间配置</text>
+<rect x="1540" y="419" width="354" height="24" rx="3" fill="#f8fafc"/>
+<text x="1548" y="435" font-family="Consolas, monospace" font-size="9.5" fill="#334155">扣款/满勤参数管理</text>
+<rect x="1540" y="447" width="354" height="24" rx="3" fill="#ffffff"/>
+<text x="1548" y="463" font-family="Consolas, monospace" font-size="9.5" fill="#334155">历法同步开关</text>
+<rect x="1540" y="475" width="354" height="24" rx="3" fill="#f8fafc"/>
+<text x="1548" y="491" font-family="Consolas, monospace" font-size="9.5" fill="#334155">getPayrollSettings()</text>
+<rect x="30" y="530" width="1860" height="75" rx="10" fill="#ecfdf5" stroke="#6ee7b7" stroke-width="2"/>
+<text x="960" y="558" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="15" fill="#065f46" font-weight="bold">SQLite company.db (better-sqlite3 同步驱动)</text>
+<text x="960" y="582" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="11" fill="#475569">employees | attendance | shifts | holidays | leave_requests | correction_requests | attendance_appeals | early_leave_requests | overtime_requests | payroll_snapshots | leave_balances | notices | notice_reads | employee_messages | audit_logs | system_settings | holiday_calendars | departments</text>
+<rect x="30" y="625" width="1860" height="40" rx="6" fill="#fef3c7" stroke="#fcd34d" stroke-width="1"/>
+<text x="960" y="650" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="12" fill="#92400e">约80个API端点 | 事务保障 db.transaction() | SQL参数化防注入 | JWT 7天有效期 | 错误分级: 400/401/403/5xx | 幂等审批防重复</text>
+</svg>

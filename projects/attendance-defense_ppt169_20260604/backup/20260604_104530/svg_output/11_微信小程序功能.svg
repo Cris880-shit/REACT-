@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <defs>
+    <filter id="cardShadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="4"/>
+      <feOffset dx="0" dy="2" result="offsetblur"/>
+      <feFlood flood-color="#0F172A" flood-opacity="0.05" result="shadowColor"/>
+      <feComposite in="shadowColor" in2="offsetblur" operator="in" result="shadow"/>
+      <feMerge><feMergeNode in="shadow"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <g id="bg"><rect width="1280" height="720" fill="#F8FAFC"/></g>
+  <g id="header">
+    <rect x="0" y="0" width="1280" height="4" fill="#1e40af"/>
+    <text x="60" y="55" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="36" font-weight="bold" fill="#1E293B">微信小程序功能</text>
+    <text x="60" y="82" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="15" fill="#64748B">uni-app Vue3 · GPS 打卡 · 管理控制台 · 网络容错</text>
+  </g>
+  <!-- Left: 功能卡片 3x2 -->
+  <g id="mp-cards">
+    <g id="mp-login" filter="url(#cardShadow)">
+      <rect x="45" y="110" width="360" height="140" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+      <use data-icon="chunk-filled/key" x="70" y="132" width="28" height="28" fill="#1e40af"/>
+      <text x="110" y="153" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="18" font-weight="bold" fill="#1E293B">登录鉴权</text>
+      <text x="70" y="185" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="14" fill="#64748B">工号密码 + 可选微信 code 绑定</text>
+      <text x="70" y="210" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="13" fill="#94A3B8">POST /api/mp/login · admin → 403</text>
+    </g>
+    <g id="mp-punch" filter="url(#cardShadow)">
+      <rect x="425" y="110" width="360" height="140" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+      <use data-icon="chunk-filled/map-pin" x="450" y="132" width="28" height="28" fill="#10B981"/>
+      <text x="490" y="153" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="18" font-weight="bold" fill="#1E293B">GPS 打卡</text>
+      <text x="450" y="185" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="14" fill="#64748B">位置信息 + POST /api/attendance/clockIn</text>
+      <text x="450" y="210" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="13" fill="#94A3B8">免打卡状态自动提示</text>
+    </g>
+    <g id="mp-msg" filter="url(#cardShadow)">
+      <rect x="805" y="110" width="430" height="140" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+      <use data-icon="chunk-filled/bell" x="830" y="132" width="28" height="28" fill="#F59E0B"/>
+      <text x="870" y="153" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="18" font-weight="bold" fill="#1E293B">消息 Tab</text>
+      <text x="830" y="185" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="14" fill="#64748B">GET /api/messages 动态列表 · 审批结果实时推送</text>
+      <text x="830" y="210" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="13" fill="#94A3B8">页面：pages/message/message</text>
+    </g>
+    <g id="mp-profile" filter="url(#cardShadow)">
+      <rect x="45" y="270" width="360" height="140" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+      <use data-icon="chunk-filled/user" x="70" y="292" width="28" height="28" fill="#3b82f6"/>
+      <text x="110" y="313" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="18" font-weight="bold" fill="#1E293B">个人中心</text>
+      <text x="70" y="345" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="14" fill="#64748B">假期余额 · 历史月份薪资</text>
+      <text x="70" y="370" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="13" fill="#94A3B8">pages/profile/profile</text>
+    </g>
+    <g id="mp-admin" filter="url(#cardShadow)">
+      <rect x="425" y="270" width="360" height="140" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+      <use data-icon="chunk-filled/desktop" x="450" y="292" width="28" height="28" fill="#0d9488"/>
+      <text x="490" y="313" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="18" font-weight="bold" fill="#1E293B">管理控制台</text>
+      <text x="450" y="345" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="14" fill="#64748B">批量运维 · 审批中心 · 部门考勤折叠面板</text>
+      <text x="450" y="370" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="13" fill="#94A3B8">pages/admin/index · Tab 角标</text>
+    </g>
+    <g id="mp-network" filter="url(#cardShadow)">
+      <rect x="805" y="270" width="430" height="140" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+      <use data-icon="chunk-filled/wifi" x="830" y="292" width="28" height="28" fill="#EF4444"/>
+      <text x="870" y="313" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="18" font-weight="bold" fill="#1E293B">网络容错</text>
+      <text x="830" y="345" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="14" fill="#64748B">8s 超时 · createNetworkError · showNetworkErrorModal</text>
+      <text x="830" y="370" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="13" fill="#94A3B8">normalizeApiPayload 兼容 {code,data} 与扁平 JSON</text>
+    </g>
+  </g>
+  <!-- Bottom: 技术亮点 -->
+  <g id="bottom-section">
+    <rect x="45" y="430" width="1190" height="235" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" filter="url(#cardShadow)"/>
+    <text x="75" y="465" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="bold" fill="#1E293B">小程序技术栈与网络架构</text>
+    <g transform="translate(75, 490)">
+      <rect x="0" y="0" width="170" height="36" rx="6" fill="#EEF2FF"/>
+      <text x="85" y="24" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="14" font-weight="bold" fill="#1e40af">uni-app Vue3 框架</text>
+      <text x="200" y="24" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="15" fill="#475569">一套代码，编译到微信小程序</text>
+      <rect x="0" y="50" width="190" height="36" rx="6" fill="#F0FDFA"/>
+      <text x="95" y="74" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="14" font-weight="bold" fill="#0d9488">utils/auth.js 网络层</text>
+      <text x="220" y="74" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="15" fill="#475569">REQUEST_TIMEOUT_MS=8000 · 统一 JSON.stringify · content-type: application/json</text>
+      <rect x="0" y="100" width="180" height="36" rx="6" fill="#FEF3C7"/>
+      <text x="90" y="124" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="14" font-weight="bold" fill="#F59E0B">config.js 配置</text>
+      <text x="210" y="124" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="15" fill="#475569">API_BASE_URL = WLAN IPv4:3001 · 禁止 localhost</text>
+      <rect x="0" y="150" width="150" height="36" rx="6" fill="#F1F5F9"/>
+      <text x="75" y="174" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="14" font-weight="bold" fill="#64748B">微信 code 绑定</text>
+      <text x="180" y="174" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="15" fill="#475569">employees.wx_openid · jscode2session · 开发环境失败不阻断</text>
+    </g>
+  </g>
+  <g id="footer">
+    <text x="1220" y="705" text-anchor="end" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="11" fill="#94A3B8">企业考勤管理系统 · 微信小程序</text>
+  </g>
+</svg>

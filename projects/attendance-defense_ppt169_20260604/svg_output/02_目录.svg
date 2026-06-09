@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <g id="bg">
+    <rect width="1280" height="720" fill="#FFFFFF"/>
+  </g>
+  <g id="header">
+    <rect x="0" y="0" width="1280" height="4" fill="#1e40af"/>
+    <text x="80" y="65" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="36" font-weight="bold" fill="#1E293B">目录</text>
+    <rect x="80" y="75" width="50" height="4" rx="2" fill="#3b82f6"/>
+  </g>
+  <g id="toc-items">
+    <g id="toc-part1">
+      <rect x="100" y="130" width="350" height="60" rx="10" fill="#EEF2FF"/>
+      <text x="120" y="168" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="22" font-weight="bold" fill="#1e40af">第一部分</text>
+      <text x="260" y="168" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="22" fill="#1E293B">功能展示</text>
+      <text x="1120" y="168" text-anchor="end" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="16" fill="#64748B">P03 – P12</text>
+    </g>
+    <g id="toc-sub1">
+      <text x="130" y="215" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="17" fill="#475569">系统功能总览 · 角色权限 · 仪表盘 · 部门看板 · 考勤运维 · 审批中心 · 组织行政 · 员工端 · 小程序 · 核心流程</text>
+    </g>
+    <g id="toc-part2">
+      <rect x="100" y="265" width="350" height="60" rx="10" fill="#F0FDFA"/>
+      <text x="120" y="303" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="22" font-weight="bold" fill="#0d9488">第二部分</text>
+      <text x="260" y="303" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="22" fill="#1E293B">架构设计</text>
+      <text x="1120" y="303" text-anchor="end" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="16" fill="#64748B">P13 – P16</text>
+    </g>
+    <g id="toc-sub2">
+      <text x="130" y="350" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="17" fill="#475569">总体架构 · 前端与API · 小程序与微服务 · 鉴权与数据设计</text>
+    </g>
+    <g id="toc-part3">
+      <rect x="100" y="400" width="350" height="60" rx="10" fill="#EEF2FF"/>
+      <text x="120" y="438" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="22" font-weight="bold" fill="#1e40af">第三部分</text>
+      <text x="260" y="438" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="22" fill="#1E293B">技术选型</text>
+      <text x="1120" y="438" text-anchor="end" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="16" fill="#64748B">P17 – P18</text>
+    </g>
+    <g id="toc-sub3">
+      <text x="130" y="485" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="17" fill="#475569">技术选型总览 · 关键选型说明</text>
+    </g>
+    <g id="toc-part4">
+      <rect x="100" y="535" width="350" height="60" rx="10" fill="#EEF2FF"/>
+      <text x="120" y="573" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="22" font-weight="bold" fill="#1e40af">第四/五部分</text>
+      <text x="290" y="573" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="22" fill="#1E293B">部署运维 · 监控审计 · 展望</text>
+      <text x="1120" y="573" text-anchor="end" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="16" fill="#64748B">P19 – P24</text>
+    </g>
+    <g id="toc-sub4">
+      <text x="130" y="620" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="17" fill="#475569">环境启动 · 演示账号 · 小程序联调 · 监控审计 · 改进方向 · Q&amp;A</text>
+    </g>
+  </g>
+  <g id="footer">
+    <text x="1200" y="700" text-anchor="end" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="11" fill="#94A3B8">企业考勤管理系统 · 答辩演示</text>
+  </g>
+</svg>

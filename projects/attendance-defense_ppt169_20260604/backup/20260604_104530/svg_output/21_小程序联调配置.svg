@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <defs>
+    <filter id="cardShadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="4"/>
+      <feOffset dx="0" dy="2" result="offsetblur"/>
+      <feFlood flood-color="#0F172A" flood-opacity="0.05" result="shadowColor"/>
+      <feComposite in="shadowColor" in2="offsetblur" operator="in" result="shadow"/>
+      <feMerge><feMergeNode in="shadow"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <g id="bg"><rect width="1280" height="720" fill="#F8FAFC"/></g>
+  <g id="header">
+    <rect x="0" y="0" width="1280" height="4" fill="#1e40af"/>
+    <text x="60" y="55" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="36" font-weight="bold" fill="#1E293B">小程序联调配置</text>
+    <text x="60" y="82" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="15" fill="#64748B">局域网 IP · 域名校验关闭 · HBuilderX 重新编译 · 关键：不能用 localhost</text>
+  </g>
+  <!-- Steps -->
+  <g id="steps">
+    <rect x="40" y="105" width="700" height="500" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" filter="url(#cardShadow)"/>
+    <text x="70" y="140" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="22" font-weight="bold" fill="#1E293B">四步完成联调</text>
+    <g transform="translate(70, 165)">
+      <!-- Step 1 -->
+      <circle cx="22" cy="22" r="20" fill="#1e40af"/>
+      <text x="22" y="28" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="18" font-weight="bold" fill="#FFFFFF">1</text>
+      <text x="60" y="20" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="17" font-weight="bold" fill="#1E293B">配置 API 地址</text>
+      <text x="60" y="44" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="14" fill="#64748B">编辑 考勤助手/utils/config.js</text>
+      <text x="60" y="66" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="14" fill="#64748B">API_BASE_URL 设为本机 WLAN IPv4</text>
+      <rect x="60" y="78" width="500" height="28" rx="4" fill="#F1F5F9"/>
+      <text x="75" y="97" font-family="Consolas, Courier New, monospace" font-size="13" fill="#1e40af">const API_BASE_URL = 'http://192.168.x.x:3001'</text>
+      <!-- Step 2 -->
+      <circle cx="22" cy="140" r="20" fill="#3b82f6"/>
+      <text x="22" y="146" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="18" font-weight="bold" fill="#FFFFFF">2</text>
+      <text x="60" y="138" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="17" font-weight="bold" fill="#1E293B">HBuilderX 导入</text>
+      <text x="60" y="162" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="14" fill="#64748B">导入 考勤助手/ 项目文件夹</text>
+      <text x="60" y="184" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="14" fill="#64748B">运行 → 微信开发者工具</text>
+      <!-- Step 3 -->
+      <circle cx="22" cy="240" r="20" fill="#F59E0B"/>
+      <text x="22" y="246" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="18" font-weight="bold" fill="#FFFFFF">3</text>
+      <text x="60" y="238" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="17" font-weight="bold" fill="#1E293B">关闭域名校验</text>
+      <text x="60" y="262" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="14" fill="#64748B">微信开发者工具 → 详情 → 本地设置</text>
+      <text x="60" y="284" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="14" fill="#64748B">勾选：不校验合法域名、web-view（业务域名）</text>
+      <!-- Step 4 -->
+      <circle cx="22" cy="340" r="20" fill="#EF4444"/>
+      <text x="22" y="346" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="18" font-weight="bold" fill="#FFFFFF">4</text>
+      <text x="60" y="338" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="17" font-weight="bold" fill="#1E293B">重新编译</text>
+      <text x="60" y="362" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="14" fill="#64748B">修改 config.js 后必须重新编译才能生效</text>
+      <text x="60" y="388" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="13" fill="#94A3B8">取消自动编译时也需要手动重新编译</text>
+    </g>
+  </g>
+  <!-- Right: Key notes + diagnosis -->
+  <g id="right-section">
+    <rect x="760" y="105" width="480" height="235" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" filter="url(#cardShadow)"/>
+    <text x="790" y="140" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="bold" fill="#1E293B">关键注意事项</text>
+    <g transform="translate(790, 165)">
+      <rect x="0" y="0" width="12" height="12" rx="2" fill="#EF4444"/>
+      <text x="22" y="12" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="15" font-weight="bold" fill="#EF4444">禁止使用 localhost</text>
+      <text x="22" y="38" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="14" fill="#64748B">小程序运行在手机/模拟器上，localhost 指向设备自身</text>
+      <rect x="0" y="58" width="12" height="12" rx="2" fill="#F59E0B"/>
+      <text x="22" y="70" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="15" font-weight="bold" fill="#F59E0B">同一 WiFi</text>
+      <text x="22" y="96" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="14" fill="#64748B">手机/模拟器与 PC 必须在同一局域网</text>
+      <rect x="0" y="116" width="12" height="12" rx="2" fill="#3b82f6"/>
+      <text x="22" y="128" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="15" font-weight="bold" fill="#3b82f6">Windows 防火墙</text>
+      <text x="22" y="154" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="14" fill="#64748B">确保 3001 端口未被防火墙阻止</text>
+    </g>
+    <rect x="760" y="355" width="480" height="200" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" filter="url(#cardShadow)"/>
+    <text x="790" y="390" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="bold" fill="#1E293B">诊断方法</text>
+    <g transform="translate(790, 415)">
+      <text x="0" y="16" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="15" fill="#475569">1. PC 端验证局域网可达：</text>
+      <rect x="0" y="30" width="400" height="28" rx="4" fill="#F1F5F9"/>
+      <text x="15" y="49" font-family="Consolas, Courier New, monospace" font-size="13" fill="#1e40af">curl http://192.168.x.x:3001/api/health</text>
+      <text x="0" y="80" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="15" fill="#475569">2. 小程序登录验证账号密码正确</text>
+      <text x="0" y="108" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="15" fill="#475569">3. 开发者工具 Console 检查网络请求</text>
+      <text x="0" y="136" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="15" fill="#475569">4. 8s 超时 = 网络不通，检查 IP 与防火墙</text>
+    </g>
+  </g>
+  <g id="footer">
+    <text x="1220" y="705" text-anchor="end" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="11" fill="#94A3B8">企业考勤管理系统 · 小程序联调</text>
+  </g>
+</svg>

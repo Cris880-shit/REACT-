@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <g id="bg"><rect width="1280" height="720" fill="#FFFFFF"/></g>
+  <g id="header">
+    <rect x="0" y="0" width="1280" height="4" fill="#1e40af"/>
+    <text x="80" y="55" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="36" font-weight="bold" fill="#1E293B">系统功能总览</text>
+    <text x="80" y="82" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="15" fill="#64748B">三端能力一览：Web 管理端 · Web 员工端 · 微信小程序</text>
+  </g>
+  <!-- Card 1: Web管理端 -->
+  <g id="card-admin">
+    <rect x="60" y="110" width="370" height="540" rx="14" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+    <rect x="60" y="110" width="370" height="56" rx="14" fill="#1e40af"/>
+    <rect x="60" y="152" width="370" height="14" fill="#1e40af"/>
+    <use data-icon="chunk-filled/desktop" x="85" y="122" width="32" height="32" fill="#FFFFFF"/>
+    <text x="128" y="145" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="22" font-weight="bold" fill="#FFFFFF">Web 管理端</text>
+    <text x="250" y="145" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="15" fill="#FFFFFF" fill-opacity="0.8">admin</text>
+    <g transform="translate(80, 180)">
+      <text x="0" y="24" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="16" fill="#1E293B">• 仪表盘：统计卡片 + 状态分布 + 异常催办</text>
+      <text x="0" y="56" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="16" fill="#1E293B">• 部门出勤看板：ECharts 环形图 + 三级预警</text>
+      <text x="0" y="88" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="16" fill="#1E293B">• 考勤管理：查询 / 补卡 / 重置 / 批量运维</text>
+      <text x="0" y="120" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="16" fill="#1E293B">• 审批中心：五类待办统一聚合审批</text>
+      <text x="0" y="152" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="16" fill="#1E293B">• 员工/部门管理：CRUD + 头像上传</text>
+      <text x="0" y="184" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="16" fill="#1E293B">• 排班设置：班次 / 节假日 / 员工分配</text>
+      <text x="0" y="216" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="16" fill="#1E293B">• 历法同步：timor.tech 法定节假日</text>
+      <text x="0" y="248" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="16" fill="#1E293B">• 公告中心：发布 + 已读统计</text>
+      <text x="0" y="280" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="16" fill="#1E293B">• 月度导出：ExcelJS 含扣款/满勤列</text>
+      <text x="0" y="312" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="16" fill="#1E293B">• 系统设置：全局上下班时间</text>
+    </g>
+  </g>
+  <!-- Card 2: Web员工端 -->
+  <g id="card-employee">
+    <rect x="455" y="110" width="370" height="540" rx="14" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+    <rect x="455" y="110" width="370" height="56" rx="14" fill="#3b82f6"/>
+    <rect x="455" y="152" width="370" height="14" fill="#3b82f6"/>
+    <use data-icon="chunk-filled/user" x="480" y="122" width="32" height="32" fill="#FFFFFF"/>
+    <text x="523" y="145" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="22" font-weight="bold" fill="#FFFFFF">Web 员工端</text>
+    <text x="645" y="145" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="15" fill="#FFFFFF" fill-opacity="0.8">employee</text>
+    <g transform="translate(475, 180)">
+      <text x="0" y="24" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="16" fill="#1E293B">• 上下班打卡：班次宽限判定迟到/早退</text>
+      <text x="0" y="56" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="16" fill="#1E293B">• 个人月历：含请假覆盖 + 状态 Badge</text>
+      <text x="0" y="88" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="16" fill="#1E293B">• 请假申请：常规(t+7天) / 续假模式</text>
+      <text x="0" y="120" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="16" fill="#1E293B">• 休假申请：7工作日提前 + 年假余额校验</text>
+      <text x="0" y="152" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="16" fill="#1E293B">• 补卡 / 早退 / 加班 / 考勤申诉</text>
+      <text x="0" y="184" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="16" fill="#1E293B">• 薪资看板：预计收入 + 满勤奖励 + 扣款明细</text>
+      <text x="0" y="216" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="16" fill="#1E293B">• 消息公告：审批结果通知 + 未读提醒</text>
+    </g>
+  </g>
+  <!-- Card 3: 微信小程序 -->
+  <g id="card-mp">
+    <rect x="850" y="110" width="370" height="540" rx="14" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+    <rect x="850" y="110" width="370" height="56" rx="14" fill="#0d9488"/>
+    <rect x="850" y="152" width="370" height="14" fill="#0d9488"/>
+    <use data-icon="chunk-filled/mobile" x="875" y="122" width="32" height="32" fill="#FFFFFF"/>
+    <text x="918" y="145" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="22" font-weight="bold" fill="#FFFFFF">微信小程序</text>
+    <text x="1040" y="145" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="15" fill="#FFFFFF" fill-opacity="0.8">uni-app</text>
+    <g transform="translate(870, 180)">
+      <text x="0" y="24" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="16" fill="#1E293B">• 登录：工号密码 + 可选微信 code 绑定</text>
+      <text x="0" y="56" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="16" fill="#1E293B">• 员工打卡：GPS 定位打卡</text>
+      <text x="0" y="88" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="16" fill="#1E293B">• 消息 Tab：动态消息列表</text>
+      <text x="0" y="120" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="16" fill="#1E293B">• 个人中心：假期余额 + 历史薪资</text>
+      <text x="0" y="152" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="16" fill="#1E293B">• 管理控制台：批量运维 / 审批 / 部门看板</text>
+      <text x="0" y="184" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="16" fill="#1E293B">• Tab 角标：待审批数量提醒</text>
+      <text x="0" y="216" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="16" fill="#1E293B">• 网络容错：8s 超时 + 错误 Modal</text>
+      <text x="0" y="248" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="16" fill="#1E293B">• normalizeApiPayload 统一响应解析</text>
+    </g>
+  </g>
+  <g id="footer">
+    <text x="1200" y="700" text-anchor="end" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="11" fill="#94A3B8">企业考勤管理系统 · 功能展示</text>
+  </g>
+</svg>

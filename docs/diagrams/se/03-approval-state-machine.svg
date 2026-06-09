@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 900" width="1920" height="900">
+<defs>
+<filter id="s" x="-5%" y="-5%" width="115%" height="115%"><feDropShadow dx="1" dy="2" stdDeviation="3" flood-color="#00000020"/></filter>
+<marker id="ar" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto"><polygon points="0 0, 10 3.5, 0 7" fill="#64748b"/></marker>
+</defs>
+<rect width="1920" height="900" fill="#f8fafc"/>
+<text x="960" y="38" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="22" font-weight="bold" fill="#1e293b">企业考勤管理系统 - 审批状态机</text>
+<circle cx="300" cy="95" r="8" fill="#1e293b"/>
+<line x1="300" y1="103" x2="300" y2="130" stroke="#1e293b" stroke-width="1.5" marker-end="url(#ar)"/>
+<rect x="230" y="135" width="140" height="50" rx="25" fill="#fef3c7" stroke="#f59e0b" stroke-width="2.5" filter="url(#s)"/>
+<text x="300" y="166" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="15" fill="#92400e" font-weight="bold">pending</text>
+<line x1="370" y1="160" x2="450" y2="160" stroke="#f59e0b" stroke-width="1.5" marker-end="url(#ar)"/>
+<text x="410" y="150" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="9" fill="#64748b">管理员操作</text>
+<polygon points="510,110 560,160 510,210 460,160" fill="#ffffff" stroke="#64748b" stroke-width="1.5"/>
+<text x="510" y="164" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="10" fill="#475569">审批?</text>
+<line x1="560" y1="140" x2="680" y2="140" stroke="#059669" stroke-width="2" marker-end="url(#ar)"/>
+<text x="620" y="130" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="10" fill="#059669" font-weight="bold">approve</text>
+<rect x="680" y="115" width="140" height="50" rx="25" fill="#dcfce7" stroke="#10b981" stroke-width="2.5" filter="url(#s)"/>
+<text x="750" y="146" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="15" fill="#166534" font-weight="bold">approved</text>
+<line x1="560" y1="180" x2="680" y2="230" stroke="#dc2626" stroke-width="2" marker-end="url(#ar)"/>
+<text x="620" y="212" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="10" fill="#dc2626" font-weight="bold">reject</text>
+<rect x="680" y="210" width="140" height="50" rx="25" fill="#fef2f2" stroke="#ef4444" stroke-width="2.5" filter="url(#s)"/>
+<text x="750" y="241" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="15" fill="#991b1b" font-weight="bold">rejected</text>
+<text x="900" y="100" font-family="Microsoft YaHei, sans-serif" font-size="14" fill="#1e293b" font-weight="bold">5 类申请与审批后回写</text>
+<rect x="900" y="125" width="240" height="28" rx="6" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
+<text x="915" y="143" font-family="Consolas, monospace" font-size="10" fill="#2563eb" font-weight="bold">leave_requests</text>
+<text x="1150" y="143" font-family="Microsoft YaHei, sans-serif" font-size="10" fill="#475569">标记请假区间，更新 leave_requests</text>
+<rect x="900" y="158" width="240" height="28" rx="6" fill="#f0fdf4" stroke="#059669" stroke-width="1.5"/>
+<text x="915" y="176" font-family="Consolas, monospace" font-size="10" fill="#059669" font-weight="bold">correction_requests</text>
+<text x="1150" y="176" font-family="Microsoft YaHei, sans-serif" font-size="10" fill="#475569">回写 attendance 表 (修正打卡记录)</text>
+<rect x="900" y="191" width="240" height="28" rx="6" fill="#fff7ed" stroke="#ea580c" stroke-width="1.5"/>
+<text x="915" y="209" font-family="Consolas, monospace" font-size="10" fill="#ea580c" font-weight="bold">attendance_appeals</text>
+<text x="1150" y="209" font-family="Microsoft YaHei, sans-serif" font-size="10" fill="#475569">回写 attendance 表 (修正异常状态)</text>
+<rect x="900" y="224" width="240" height="28" rx="6" fill="#faf5ff" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="915" y="242" font-family="Consolas, monospace" font-size="10" fill="#7c3aed" font-weight="bold">early_leave_requests</text>
+<text x="1150" y="242" font-family="Microsoft YaHei, sans-serif" font-size="10" fill="#475569">记录早退，更新 early_leave_requests</text>
+<rect x="900" y="257" width="240" height="28" rx="6" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/>
+<text x="915" y="275" font-family="Consolas, monospace" font-size="10" fill="#dc2626" font-weight="bold">overtime_requests</text>
+<text x="1150" y="275" font-family="Microsoft YaHei, sans-serif" font-size="10" fill="#475569">记录加班 flex/cash，更新 overtime_requests</text>
+<rect x="50" y="310" width="1820" height="180" rx="10" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="960" y="335" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="15" fill="#1e293b" font-weight="bold">审批通过后的统一后置操作</text>
+<rect x="80" y="355" width="560" height="55" rx="8" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.5"/>
+<text x="360" y="378" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="13" fill="#1e40af" font-weight="bold">INSERT employee_messages</text>
+<text x="360" y="398" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="10" fill="#64748b">通知员工审批结果 (已通过/已拒绝)</text>
+<rect x="670" y="355" width="560" height="55" rx="8" fill="#f0fdf4" stroke="#86efac" stroke-width="1.5"/>
+<text x="950" y="378" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="13" fill="#166534" font-weight="bold">writeAuditLog</text>
+<text x="950" y="398" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="10" fill="#64748b">操作审计 (operator + action + before/after JSON)</text>
+<rect x="1260" y="355" width="580" height="55" rx="8" fill="#fef3c7" stroke="#fcd34d" stroke-width="1.5"/>
+<text x="1550" y="378" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="13" fill="#92400e" font-weight="bold">回写业务目标表</text>
+<text x="1550" y="398" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="10" fill="#64748b">根据 kind 参数动态选择 (leave/correction/appeal/early_leave/overtime)</text>
+<rect x="80" y="425" width="1760" height="50" rx="8" fill="#fef2f2" stroke="#fca5a5" stroke-width="1.5"/>
+<text x="960" y="445" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="13" fill="#dc2626" font-weight="bold">幂等保护</text>
+<text x="960" y="465" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="11" fill="#991b1b">双重检查: 预检 status !== pending 拒绝 + UPDATE WHERE status=pending (changes===0 也拒绝) | 重复操作返回「该申请已被处理」</text>
+<rect x="50" y="510" width="1820" height="50" rx="10" fill="#1e293b"/>
+<text x="960" y="540" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="13" fill="#ffffff">审批入口 POST /api/applications/:kind/:id/handle?action=approve|reject | kind: leave|correction|appeal|early_leave|overtime | 事务保障: db.transaction()</text>
+<rect x="50" y="580" width="1820" height="80" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<text x="960" y="605" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="13" fill="#1e293b" font-weight="bold">完整审批流程</text>
+<text x="100" y="635" font-family="Microsoft YaHei, sans-serif" font-size="11" fill="#475569">1. 员工提交申请 INSERT status=pending</text>
+<text x="390" y="635" font-family="Microsoft YaHei, sans-serif" font-size="11" fill="#475569">2. 管理员 GET /api/admin/approvals/pending</text>
+<text x="680" y="635" font-family="Microsoft YaHei, sans-serif" font-size="11" fill="#475569">3. POST :kind/:id/handle?action=approve|reject</text>
+<text x="970" y="635" font-family="Microsoft YaHei, sans-serif" font-size="11" fill="#475569">4. 预检 + UPDATE WHERE status=pending</text>
+<text x="1260" y="635" font-family="Microsoft YaHei, sans-serif" font-size="11" fill="#475569">5. 事务: 更新业务表 + 写入消息 + 审计日志</text>
+<text x="1550" y="635" font-family="Microsoft YaHei, sans-serif" font-size="11" fill="#475569">6. 员工端实时获取审批结果</text>
+</svg>

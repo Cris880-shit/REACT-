@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <g id="bg"><rect width="1280" height="720" fill="#FFFFFF" /></g>
+  <g id="header">
+    <rect x="0" y="0" width="1280" height="4" fill="#1e40af" />
+    <text x="60" y="55" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="36" font-weight="bold" fill="#1E293B">小程序与微服务</text>
+    <text x="60" y="82" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="15" fill="#64748B">小程序页面结构 · 微服务拓扑（Nacos + Feign + Redis）</text>
+  </g>
+  
+  <g id="diagram-top">
+    <path fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1" d="M40,100 H1240 A10,10 0 0 1 1250,110 V310 A10,10 0 0 1 1240,320 H40 A10,10 0 0 1 30,310 V110 A10,10 0 0 1 40,100 Z" />
+    <image href="../images/04-miniprogram-structure.svg" x="50" y="108" width="1180" height="205" preserveAspectRatio="xMidYMid meet" />
+  </g>
+  
+  <g id="diagram-bottom">
+    <path fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1" d="M40,335 H1240 A10,10 0 0 1 1250,345 V545 A10,10 0 0 1 1240,555 H40 A10,10 0 0 1 30,545 V345 A10,10 0 0 1 40,335 Z" />
+    <image href="../images/06-microservices-and-deploy.svg" x="50" y="343" width="1180" height="205" preserveAspectRatio="xMidYMid meet" />
+  </g>
+  
+  <g id="key-points">
+    <path fill="#EEF2FF" d="M40,570 H610 A10,10 0 0 1 620,580 V665 A10,10 0 0 1 610,675 H40 A10,10 0 0 1 30,665 V580 A10,10 0 0 1 40,570 Z" />
+    <text x="50" y="595" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="16" font-weight="bold" fill="#1e40af">小程序页面</text>
+    <text x="50" y="620" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="14" fill="#475569">login → index(打卡) / message(消息) / profile(我的) / admin(管理)</text>
+    <text x="50" y="645" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="14" fill="#475569">uni-app Vue3 · 8s 超时 · normalizeApiPayload</text>
+    <path fill="#F0FDFA" d="M670,570 H1240 A10,10 0 0 1 1250,580 V665 A10,10 0 0 1 1240,675 H670 A10,10 0 0 1 660,665 V580 A10,10 0 0 1 670,570 Z" />
+    <text x="680" y="595" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="16" font-weight="bold" fill="#0d9488">微服务集群</text>
+    <text x="680" y="620" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="14" fill="#475569">user:8081 · attendance:8082 · salary:8083 (H2+Redis)</text>
+    <text x="680" y="645" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="14" fill="#475569">Nacos:8848 · Feign 联动：审批→薪资重算 · Redis TTL 24h</text>
+  </g>
+  <g id="footer">
+    <text x="1220" y="705" text-anchor="end" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="11" fill="#94A3B8">企业考勤管理系统 · 小程序与微服务</text>
+  </g>
+</svg>

@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <defs>
+    <filter id="cardShadow" x="-15%" y="-15%" width="130%" height="130%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="6"/>
+      <feOffset dx="0" dy="4" result="offsetblur"/>
+      <feFlood flood-color="#0F172A" flood-opacity="0.06" result="shadowColor"/>
+      <feComposite in="shadowColor" in2="offsetblur" operator="in" result="shadow"/>
+      <feMerge><feMergeNode in="shadow"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <g id="bg"><rect width="1280" height="720" fill="#F8FAFC"/></g>
+  <g id="header">
+    <rect x="0" y="0" width="1280" height="4" fill="#1e40af"/>
+    <text x="60" y="55" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="36" font-weight="bold" fill="#1E293B">管理端 · 仪表盘</text>
+    <text x="60" y="82" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="15" fill="#64748B">admin 登录首页 · 全局考勤概览</text>
+  </g>
+  <!-- chart-plot-area: KPI cards 2x2 grid -->
+  <!-- KPI Card 1: 员工总数 -->
+  <g id="kpi-1" filter="url(#cardShadow)">
+    <rect x="60" y="110" width="560" height="150" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+    <rect x="76" y="130" width="6" height="60" rx="3" fill="#1e40af"/>
+    <use data-icon="chunk-filled/users" x="100" y="145" width="28" height="28" fill="#1e40af"/>
+    <text x="140" y="165" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="16" fill="#64748B">员工总数</text>
+    <text x="100" y="235" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="48" font-weight="bold" fill="#0F172A">48</text>
+    <text x="200" y="235" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="18" fill="#64748B">人</text>
+  </g>
+  <!-- KPI Card 2: 今日到岗率 -->
+  <g id="kpi-2" filter="url(#cardShadow)">
+    <rect x="660" y="110" width="560" height="150" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+    <rect x="676" y="130" width="6" height="60" rx="3" fill="#10B981"/>
+    <use data-icon="chunk-filled/chart-pie" x="700" y="145" width="28" height="28" fill="#10B981"/>
+    <text x="740" y="165" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="16" fill="#64748B">今日到岗率</text>
+    <text x="700" y="235" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="48" font-weight="bold" fill="#0F172A">96.2</text>
+    <text x="810" y="235" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="18" fill="#64748B">%</text>
+    <text x="840" y="235" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="14" fill="#10B981">正常</text>
+  </g>
+  <!-- KPI Card 3: 部门数量 -->
+  <g id="kpi-3" filter="url(#cardShadow)">
+    <rect x="60" y="285" width="560" height="150" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+    <rect x="76" y="305" width="6" height="60" rx="3" fill="#3b82f6"/>
+    <use data-icon="chunk-filled/building" x="100" y="320" width="28" height="28" fill="#3b82f6"/>
+    <text x="140" y="340" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="16" fill="#64748B">部门数量</text>
+    <text x="100" y="410" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="48" font-weight="bold" fill="#0F172A">8</text>
+    <text x="160" y="410" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="18" fill="#64748B">个</text>
+  </g>
+  <!-- KPI Card 4: 异常人数 -->
+  <g id="kpi-4" filter="url(#cardShadow)">
+    <rect x="660" y="285" width="560" height="150" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+    <rect x="676" y="305" width="6" height="60" rx="3" fill="#F59E0B"/>
+    <use data-icon="chunk-filled/alarm-clock" x="700" y="320" width="28" height="28" fill="#F59E0B"/>
+    <text x="740" y="340" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="16" fill="#64748B">异常预警</text>
+    <text x="700" y="410" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="48" font-weight="bold" fill="#0F172A">3</text>
+    <text x="760" y="410" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="18" fill="#64748B">人</text>
+    <text x="790" y="410" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="14" fill="#EF4444">需催办</text>
+  </g>
+  <!-- Right section: 功能描述 -->
+  <g id="right-section">
+    <rect x="60" y="460" width="560" height="200" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" filter="url(#cardShadow)"/>
+    <text x="85" y="495" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="bold" fill="#1E293B">考勤状态分布</text>
+    <g transform="translate(85, 520)">
+      <rect x="0" y="0" width="12" height="12" rx="2" fill="#10B981"/>
+      <text x="20" y="12" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="15" fill="#475569">正常 38人</text>
+      <rect x="160" y="0" width="12" height="12" rx="2" fill="#F59E0B"/>
+      <text x="180" y="12" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="15" fill="#475569">迟到 2人</text>
+      <rect x="320" y="0" width="12" height="12" rx="2" fill="#EF4444"/>
+      <text x="340" y="12" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="15" fill="#475569">缺勤 1人</text>
+      <rect x="0" y="30" width="12" height="12" rx="2" fill="#3b82f6"/>
+      <text x="20" y="42" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="15" fill="#475569">请假 5人</text>
+      <rect x="160" y="30" width="12" height="12" rx="2" fill="#8B5CF6"/>
+      <text x="180" y="42" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="15" fill="#475569">早退 0人</text>
+      <rect x="0" y="60" width="12" height="12" rx="2" fill="#94A3B8"/>
+      <text x="20" y="72" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="15" fill="#475569">免打卡 (休假/产假) 2人</text>
+    </g>
+  </g>
+  <g id="right-features">
+    <rect x="660" y="460" width="560" height="200" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" filter="url(#cardShadow)"/>
+    <text x="685" y="495" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="bold" fill="#1E293B">核心操作</text>
+    <g transform="translate(685, 520)">
+      <text x="0" y="24" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="16" fill="#1E293B">• 异常预警列表：展示当日异常考勤记录</text>
+      <text x="0" y="54" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="16" fill="#1E293B">• 一键催办：向异常员工发送提醒通知</text>
+      <text x="0" y="84" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="16" fill="#1E293B">• 部门人数占比：各系人数分布可视化</text>
+      <text x="0" y="114" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="16" fill="#1E293B">• 实时联动：跳转考勤管理+审批中心</text>
+    </g>
+  </g>
+  <g id="footer">
+    <text x="1220" y="705" text-anchor="end" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="11" fill="#94A3B8">企业考勤管理系统 · 仪表盘</text>
+  </g>
+</svg>
